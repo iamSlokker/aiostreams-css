@@ -16,17 +16,17 @@ html[data-tv]{
 [data-ui=settings-tab] *{transition:none!important}
 &[data-in-rows] [data-ui=top-tabs]{transform:none!important}
 [data-focus=own]:focus-visible [data-focus-frame]{outline-color:#fff!important}
-[data-ui=hero-rows] [data-ui=poster-card-text]{display:none!important}
-[data-ui=hero-rows] [data-ui=media-row]{--poster-text:0rem!important}
-[data-ui=hero-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
-[data-ui=hero-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
-[data-ui=hero-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
-[data-ui=hero-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
-[data-ui=hero-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
-[data-ui=hero-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
-[data-ui=hero-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
-[data-ui=hero-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
-[data-ui=hero-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
+[data-ui=home-rows] [data-ui=poster-card-text]{display:none!important}
+[data-ui=home-rows] [data-ui=media-row]{--poster-text:0rem!important}
+[data-ui=home-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
+[data-ui=home-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
+[data-ui=home-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
+[data-ui=home-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
+[data-ui=home-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
+[data-ui=home-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+[data-ui=home-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
+[data-ui=home-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
+[data-ui=home-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
 [data-ui=hero-backdrop]{animation-duration:.01s!important;transition-duration:.01s!important}
 [data-ui=hero-art] [data-ui=backdrop-frame]{-webkit-mask-image:none!important;mask-image:none!important}
 &[data-nav=tv-top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
@@ -50,17 +50,17 @@ html[data-host=desktop]:not([data-tv]){
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item]:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]:focus-visible{color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(0 0 0/.6),0 0 0 5px #fff!important}
 &[data-in-rows] [data-ui=top-tabs]{transform:none!important}
-[data-ui=hero-rows] [data-ui=poster-card-text]{display:none!important}
-[data-ui=hero-rows] [data-ui=media-row]{--poster-text:0rem!important}
-[data-ui=hero-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
-[data-ui=hero-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
-[data-ui=hero-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
-[data-ui=hero-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
-[data-ui=hero-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
-[data-ui=hero-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
-[data-ui=hero-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
-[data-ui=hero-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
-[data-ui=hero-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
+[data-ui=home-rows] [data-ui=poster-card-text]{display:none!important}
+[data-ui=home-rows] [data-ui=media-row]{--poster-text:0rem!important}
+[data-ui=home-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
+[data-ui=home-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
+[data-ui=home-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
+[data-ui=home-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
+[data-ui=home-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
+[data-ui=home-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+[data-ui=home-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
+[data-ui=home-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
+[data-ui=home-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
 &[data-nav=top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
@@ -91,7 +91,7 @@ html[data-tv]{
 [data-ui=hero-shade]:not(:last-child){-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%)!important}
 [data-ui=hero-shade]:last-child{-webkit-mask-image:none!important;mask-image:none!important;height:100%!important;background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
 [data-ui=media-row-title]{text-shadow:0 1px 4px rgb(0 0 0/.8)}
-[data-ui=hero][data-follow] [data-ui=hero-logo]{max-height:6.5rem!important;width:auto!important;object-fit:contain}
+[data-ui=hero] [data-ui=hero-logo]{max-height:6.5rem!important;width:auto!important;object-fit:contain}
 }
 html[data-tv] [data-ui=hero-rows],html[data-host=desktop]:not([data-tv]) [data-ui=hero-rows]{container-type:size}
 html[data-tv] [data-ui=home-rows],html[data-host=desktop]:not([data-tv]) [data-ui=home-rows]{gap:0!important}
@@ -902,3 +902,19 @@ html[data-host=desktop][data-nav=sidebar]:not([data-tv]){
 }
 /* Settings > Browsing > Under posters: the theme never shows the title/year captions under posters (the poster art already carries genre and year). */
 :is(html[data-tv],html[data-host=desktop]) [data-ui=poster-card-text]{display:none!important}
+/* Settings > Browsing > Hero = "Rotates through featured titles" (the app's default) gets the same home as "Follows the selected card": the hero
+   keeps the same height, its art and shades reach the bottom of the screen behind the rows, and the rows sit in their own scroll area below
+   it, one at a time with snapping. The hero still rotates on its own timer (that is the app's behaviour), but without the dots. PC only for now. */
+html[data-host=desktop]:not([data-tv]) [data-page]:has([data-ui=hero]:not([data-follow]) [data-ui=hero-dots]){
+padding-bottom:0!important;
+div:has(>[data-ui=hero]){padding-bottom:0!important}
+[data-ui=hero]{height:calc(55dvh + var(--top-bar,0px)*.3)!important;overflow:visible!important}
+[data-ui=hero-art]{inset:0 0 auto -2.5rem!important;height:100dvh!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=hero-shade]{inset:0 0 auto -2.5rem!important;height:100dvh!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=backdrop-frame]{max-width:calc(100vh*2.6)!important}
+[data-ui=hero-shade]+[data-ui=hero-shade]{background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
+[data-ui=hero-dots]{display:none!important}
+[data-ui=home-rows]{height:calc(100dvh - 55dvh - var(--top-bar,0px)*.3);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;scroll-snap-type:y mandatory;container-type:size;padding-top:0!important;margin:0 -30px 0 -30px!important;padding-inline:30px 0!important}
+[data-ui=home-rows]>*{margin:0!important}
+[data-ui=home-rows] [data-ui=media-row]{min-height:100cqh;margin:0!important;padding-bottom:30px!important;scroll-snap-align:start;display:flex!important;flex-direction:column;justify-content:center;box-sizing:border-box}
+}
