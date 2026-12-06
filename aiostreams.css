@@ -813,7 +813,7 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 [data-ui=item-meta] [data-ui=score]{height:30px;padding:0 11px 0 8px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);gap:6px}
 /* Cast, layout T3c: the first 4 people as pills, a small round photo and the name. */
 [data-ui=item-body]>[data-row=cast]{order:6;align-self:flex-start;max-width:min(720px,56vw);margin-top:6px!important}
-[data-row=cast] .UI-Carousel__root>div:first-child{display:none!important}
+[data-row=cast] .UI-Carousel__root>div:first-child,[data-row=cast] [data-ui=media-row-title]{display:none!important}
 [data-row=cast] .UI-Carousel__content{overflow:visible!important;margin:0!important;padding:0!important}
 [data-row=cast] .UI-Carousel__root{padding:0!important;margin:0!important}
 [data-row=cast] .UI-Carousel__innerContent{flex-wrap:wrap!important;margin:0!important;padding:0!important;transform:none!important;align-items:center;gap:10px!important}
