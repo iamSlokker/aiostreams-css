@@ -1,0 +1,1010 @@
+/* GENERATED from aiostreams.css by tools/build-web.sh - do not edit. Web app on a computer only. */
+html[data-tv]{
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item]{transform:none!important;padding-inline:1.1rem!important;color:rgb(255 255 255/.8)!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item]:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]:focus-visible{color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(0 0 0/.6),0 0 0 5px #fff!important}
+[data-ui=item-backdrop],[data-ui=hero-backdrops]{animation:none!important}
+[data-page],[data-ui=media-row-item]>div{animation:none!important;opacity:1!important;transform:none!important}
+[data-ui=card-grid]>div{animation:none!important}
+[data-ui=poster-card]:is(:hover,:focus-within) [data-ui=artwork],[data-ui=wide-card]:is(:hover,:focus-within) [data-ui=artwork]{transform:none!important}
+[data-ui=poster-card-animated]{display:none!important}
+[data-ui=art-wash] canvas{display:none!important}
+[data-ui=art-wash]{background-color:var(--art-tint)!important}
+[data-ui=settings-panel]{animation:none!important;opacity:1!important;transform:none!important}
+:is([data-ui=settings-card-body],[data-ui=settings-tab-group],[data-ui=settings-tabs]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background-image:none!important}
+[data-ui=settings-tab] *{transition:none!important}
+&[data-in-rows] [data-ui=top-tabs]{transform:none!important}
+[data-focus=own]:focus-visible [data-focus-frame]{outline-color:#fff!important}
+[data-ui=home-rows] [data-ui=poster-card-text]{display:none!important}
+[data-ui=home-rows] [data-ui=media-row]{--poster-text:0rem!important}
+[data-ui=home-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
+[data-ui=home-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
+[data-ui=home-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
+[data-ui=home-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
+[data-ui=home-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
+[data-ui=home-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+[data-ui=home-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
+[data-ui=home-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
+[data-ui=home-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
+[data-ui=hero-backdrop]{animation-duration:.01s!important;transition-duration:.01s!important}
+[data-ui=hero-art] [data-ui=backdrop-frame]{-webkit-mask-image:none!important;mask-image:none!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-end][data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
+/* The bar stays full width: the app measures it and moves tab buttons that do not fit into the avatar menu. The single glass pill is drawn behind the buttons with anchor positioning. */
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-end]{anchor-name:--aio-bar-end}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem;height:3.75rem;padding:0!important;justify-content:center;border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+}
+html[data-host=browser]:not([data-tv]){
+[data-ui=media-row][data-shape=poster] [data-ui=media-row-item]{flex:0 0 15rem!important;max-width:15rem!important}
+[data-ui=card-grid][data-shape=poster]{grid-template-columns:repeat(auto-fill,minmax(15rem,1fr))!important}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item]{transform:none!important;padding-inline:1.1rem!important;color:rgb(255 255 255/.8)!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item]:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]:focus-visible{color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(0 0 0/.6),0 0 0 5px #fff!important}
+&[data-in-rows] [data-ui=top-tabs]{transform:none!important}
+[data-ui=home-rows] [data-ui=poster-card-text]{display:none!important}
+[data-ui=home-rows] [data-ui=media-row]{--poster-text:0rem!important}
+[data-ui=home-rows] [data-ui=media-row-item]{padding-inline-start:.5rem!important}
+[data-ui=home-rows] .UI-Carousel__innerContent{margin-inline-start:-.5rem!important}
+[data-ui=home-rows] [data-ui=wide-card] [data-focus=own]{position:relative}
+[data-ui=home-rows] [data-ui=wide-card-image]::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.3) 5rem,transparent 8rem)}
+[data-ui=home-rows] [data-ui=wide-card-image] [data-ui=progress-bar]{z-index:2}
+[data-ui=home-rows] [data-ui=wide-card-text]{position:absolute;left:.8rem;right:.8rem;bottom:1rem;z-index:3;align-items:flex-end;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+[data-ui=home-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
+[data-ui=home-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
+[data-ui=home-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
+[data-ui=hero-backdrop]{animation-duration:.01s!important;transition-duration:.01s!important}
+&[data-nav=top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-end][data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
+/* The bar stays full width: the app measures it and moves tab buttons that do not fit into the avatar menu. The single glass pill is drawn behind the buttons with anchor positioning. */
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-end]{anchor-name:--aio-bar-end}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem;height:3.75rem;padding:0!important;justify-content:center;border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+[data-ui=hero-art] [data-ui=backdrop-frame]{-webkit-mask-image:none!important;mask-image:none!important}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden]){position:static!important}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){position:static!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account][data-name]{position:absolute!important}
+[data-ui=hero-shade]:not(:last-child){-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%)!important}
+[data-ui=hero-shade]:last-child{-webkit-mask-image:none!important;mask-image:none!important;height:100%!important;background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
+[data-ui=media-row-title]{text-shadow:0 1px 4px rgb(0 0 0/.8)}
+&[data-nav=top] [data-ui=top-tabs] [data-name=account]>span:first-child{width:auto!important}
+&[data-nav=top] [data-ui=top-tabs] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
+}
+html[data-tv]{
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden]){position:static!important}
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){position:static!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account][data-name]{position:absolute!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-name=account]>span:first-child{width:auto!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
+[data-ui=hero-shade]:not(:last-child){-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%)!important}
+[data-ui=hero-shade]:last-child{-webkit-mask-image:none!important;mask-image:none!important;height:100%!important;background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
+[data-ui=media-row-title]{text-shadow:0 1px 4px rgb(0 0 0/.8)}
+[data-ui=hero] [data-ui=hero-logo]{max-height:6.5rem!important;width:auto!important;object-fit:contain}
+}
+html[data-tv] [data-ui=hero-rows],html[data-host=browser]:not([data-tv]) [data-ui=hero-rows]{container-type:size}
+html[data-tv] [data-ui=home-rows],html[data-host=browser]:not([data-tv]) [data-ui=home-rows]{gap:0!important}
+html[data-tv] [data-ui=hero-rows] [data-ui=media-row],html[data-host=browser]:not([data-tv]) [data-ui=hero-rows] [data-ui=media-row]{min-height:calc(100dvh - var(--hero-h));min-height:100cqh;margin:0!important;scroll-snap-align:start}
+/* The app fades the top 32px of the rows area, which dimmed the row title; the area already clips rows as they scroll, so the fade goes.
+   Each row is centred in the space below the hero (landscape rows are shorter than poster rows). */
+:is(html[data-tv],html[data-host=browser]) [data-ui=hero-rows]{-webkit-mask-image:none!important;mask-image:none!important}
+:is(html[data-tv],html[data-host=browser]) [data-ui=hero-rows] [data-ui=media-row]{display:flex!important;flex-direction:column;justify-content:center;box-sizing:border-box}
+html[data-host=browser]:not([data-tv]){
+[data-ui=hero-rows]{scroll-snap-type:y mandatory}
+}
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-page]{
+[data-ui=item-backdrop]{height:100vh!important;left:calc(100% - 100vw)!important;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent)!important;mask-image:linear-gradient(to bottom,#000 62%,transparent)!important}
+[data-ui=backdrop-frame]{width:100%!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=item-backdrop-shade][data-name=side]{display:block!important;background:linear-gradient(90deg,rgb(7 7 9/.92),rgb(7 7 9/.62) 32%,transparent 62%)!important}
+[data-ui=item-backdrop-shade][data-name=bottom]{height:55%!important}
+}
+:is(html[data-tv],html[data-host=browser]){
+[data-ui=item-trailer]>div:first-child>div:first-child{background:linear-gradient(to right,var(--background),transparent 55%)!important}
+[data-ui=item-trailer]>div:first-child>div:nth-child(2){height:30%!important}
+&:has([data-ui=item-page]) [data-ui=page-background][style*="url(%23s)"]{-webkit-mask-image:linear-gradient(to right,#000,rgba(0,0,0,.85) 22%,transparent 55%),linear-gradient(to bottom,transparent 72%,#000)!important;mask-image:linear-gradient(to right,#000,rgba(0,0,0,.85) 22%,transparent 55%),linear-gradient(to bottom,transparent 72%,#000)!important}
+[data-ui=item-trailer-hint]{left:40%!important;justify-content:flex-end!important}
+}
+/* Title page trailer: about 5 s after it starts, the layout and the shade fade out and the trailer plays alone.
+   It comes back when the focus moves (arrow keys) or the mouse is over the info column, then fades again. */
+@keyframes aio-imm-a{0%,75%{opacity:1}100%{opacity:0}}
+@keyframes aio-imm-b{0%,75%{opacity:1}100%{opacity:0}}
+:is(html[data-tv],html[data-host=browser]):has([data-ui=item-page] [data-ui=item-trailer-hint][aria-hidden=false]){
+:is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation:aio-imm-a 6.5s ease-in forwards!important}
+&:has([data-ui=item-page] :focus-visible:nth-child(even)) :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation-name:aio-imm-b!important}
+&:has([data-ui=item-header]:hover,[data-ui=item-page] [data-row=cast]:hover,[data-ui=item-page] [data-ui=section][data-name=details]:hover) :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation:none!important}
+}
+html[data-tv]:has([data-ui=item-page] [data-ui=item-trailer-hint][aria-hidden=false]){
+[data-ui=top-tabs]{animation:aio-imm-a 6.5s ease-in forwards!important}
+&:has([data-ui=item-page] :focus-visible:nth-child(even)) [data-ui=top-tabs]{animation-name:aio-imm-b!important}
+}
+html[data-tv] [data-ui=item-page] [data-ui=item-body] [data-ui=media-row-nav]{display:none!important}
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-page]{
+[data-ui=item-body]{padding-top:8px!important;display:flex;flex-direction:column;gap:26px}
+[data-ui=item-body]>*{margin-top:0!important;margin-bottom:0!important}
+[data-ui=item-header]{flex-direction:column!important;align-items:flex-start!important;gap:12px!important;max-width:500px}
+[data-ui=item-heading]{display:contents!important}
+[data-ui=item-header]>div:has(>[data-ui=item-heading]){display:flex!important;flex-direction:column;align-items:flex-start;gap:12px}
+[data-ui=item-header]>div:has(>[data-ui=item-heading])>*{margin:0!important}
+[data-ui=item-heading]>*{margin:0!important}
+[data-ui=item-poster]{display:none!important}
+[data-ui=item-logo]{max-height:100px!important;max-width:340px!important;order:1}
+[data-ui=item-meta]{order:2;font-size:14px;font-weight:600}
+[data-ui=item-meta] [data-ui=score]~[data-ui=score]~[data-ui=score]~[data-ui=score]{display:none!important}
+[data-ui=item-genres]{order:3;gap:0!important}
+[data-ui=item-genre]{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;font-size:14px!important;font-weight:600!important;color:#d6d6dc!important;height:auto!important}
+[data-ui=item-genre]+[data-ui=item-genre]::before{content:"\2022";margin:0 .55rem;color:#77777f}
+[data-ui=item-actions]{order:4;gap:10px!important;margin:2px 0!important}
+[data-ui=overview]{order:5;font-size:14.5px!important;line-height:1.55!important}
+[data-ui=overview]>p{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+[data-ui=item-action]:is([data-name=party],[data-name=play-on],[data-name=favourite],[data-name=rating],[data-name=drop]),[data-ui=item-actions-divider],[data-ui=external-links]{display:none!important}
+[data-ui=item-action][data-name=play]{height:44px!important;padding:0 24px!important;border-radius:999px!important;background:#fff!important;color:#0a0a0f!important;font-weight:700!important}
+:is([data-ui=item-action]:not([data-name=play]),[data-ui=download-button]){width:44px!important;height:44px!important;min-width:0!important;padding:0!important;border-radius:50%!important;justify-content:center!important;background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.18)!important;font-size:0!important}
+[data-ui=item-action][data-name=trailer] .UI-Button__icon{margin:0!important;font-size:1.1rem}
+:is([data-ui=item-action],[data-ui=download-button]) svg{font-size:1.15rem}
+[data-ui=media-row]:has([data-ui=person-card]) [data-ui=media-row-item]:nth-child(n+7 of [data-ui=media-row-item]){display:none!important}
+[data-ui=item-body]>[data-ui=media-row]:has([data-ui=person-card])~[data-ui=media-row]:has([data-ui=person-card]){display:none!important}
+[data-ui=media-row]:has([data-ui=person-card]) [data-ui=media-row-item]{flex-basis:5.6rem!important}
+[data-ui=person-card-image]{width:3.6rem!important;height:3.6rem!important}
+:is([data-ui=person-card-name],[data-ui=person-card-role]){-webkit-line-clamp:1!important}
+[data-ui=person-card-name]{margin-top:.35rem!important}
+[data-ui=media-row-title]{font-size:1.05rem!important}
+[data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item]{flex:0 0 calc((100vw - 4.5rem)/10)!important;max-width:none!important}
+[data-row=similar] [data-ui=media-row-item]{transition:opacity .25s ease}
+[data-row=similar]:not(:hover,:focus-within) [data-ui=media-row-item]{opacity:.4}
+[data-ui=poster-card-text]{display:none!important}
+[data-ui=section][data-name=episodes]>*{margin-top:0!important}
+[data-ui=season-poster]>:not([data-ui=season-name]):not([data-ui=season-indicator]){display:none!important}
+[data-ui=media-row]:has([data-ui=season-poster]) [data-ui=media-row-item]{flex-basis:auto!important}
+[data-ui=media-row]:has([data-ui=season-poster]) [data-ui=media-row-title]{display:none!important}
+/* Episodes, layout E1: seasons as pills (white = current), a row of 16:9 cards with the text under the picture. */
+[data-ui=season-poster]{width:auto!important;padding:8px 16px!important;border-radius:999px;background:rgba(255,255,255,.08);transition:background-color .15s,color .15s;display:inline-flex!important;align-items:center;justify-content:center}
+[data-ui=season-poster] [data-ui=season-name]{margin:0!important;font-size:14px!important;font-weight:600!important;color:#c9c9d1!important}
+[data-ui=season-poster][aria-selected=true]{background:#fff}
+[data-ui=season-poster][aria-selected=true] [data-ui=season-name]{color:#0b0b0f!important}
+[data-ui=season-poster]:focus-visible{outline:none!important;box-shadow:0 0 0 3px #070707,0 0 0 5px #fff}
+[data-ui=season-indicator]{display:none!important}
+[data-ui=media-row]:has([data-ui=season-poster]) [data-ui=media-row-item]{padding-left:8px!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item]{flex-basis:18.5rem!important}
+[data-ui=episode-card]>*{margin-top:0!important}
+[data-ui=episode-image]{border-radius:12px!important;--tw-ring-color:transparent!important}
+[data-ui=episode-image] [data-ui=watched-badge]{background:#fff!important;color:#0b0b0f!important;box-shadow:0 2px 8px rgba(0,0,0,.4)!important}
+[data-ui=episode-image] [data-ui=progress-bar]{left:10px!important;right:10px!important;bottom:10px!important;height:4px!important;border-radius:2px;overflow:hidden;background:rgba(255,255,255,.25)!important}
+[data-ui=episode-image] [data-ui=progress-bar-fill]{background:#fff!important;border-radius:2px}
+[data-ui=episode-head]{padding:10px 0 0!important}
+[data-ui=episode-title]{font-size:15px!important;font-weight:700!important}
+[data-ui=episode-meta]{margin-top:2px!important;font-size:12px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=episode-synopsis]{margin-top:4px!important;padding:0!important;font-size:12.5px!important;line-height:1.45!important;-webkit-line-clamp:2!important;color:#a4a4ad!important}
+[data-ui=episode-card]:has([data-ui=episode-title]:focus-visible) [data-ui=episode-image]{box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.18),0 14px 30px rgba(0,0,0,.5);filter:brightness(1.1)}
+}
+/* Versions list, layout V1: a side sheet on the right, no filter bar. TV and desktop. */
+.UI-Modal__overlay:has([data-ui=dialog][data-name=versions]){
+background:rgba(0,0,0,.55)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+>div{display:flex!important;justify-content:flex-end!important;align-items:stretch!important;padding:0!important}
+}
+@keyframes aio-sheet-in{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+[data-ui=dialog][data-name=versions]{
+width:clamp(480px,42vw,640px)!important;max-width:none!important;height:100vh!important;height:100dvh!important;max-height:none!important;margin:0!important;
+border:0!important;border-left:1px solid rgba(255,255,255,.08)!important;border-radius:28px 0 0 28px!important;
+background:rgba(22,22,27,.94)!important;box-shadow:-24px 0 60px rgba(0,0,0,.5)!important;overflow:hidden;
+display:grid!important;grid-template-columns:max-content minmax(0,1fr) auto auto;grid-template-rows:auto auto auto auto auto minmax(0,1fr);
+grid-template-areas:"title title b1 b2" "year count b1 b2" "hint hint hint hint" "start start start start" "quick quick quick quick" "list list list list";
+column-gap:0;row-gap:0;padding:0!important;
+&[data-state=open]{animation:aio-sheet-in .22s ease-out!important}
+[data-ui=art-wash],[data-ui=versions-banner],.UI-BasicField__field:has([data-ui=versions-filter]),:not([data-ui]):has(>.UI-BasicField__field [data-ui=versions-filter]){display:none!important}
+.UI-Modal__header,[data-ui=versions-header],[data-ui=versions-header]>div:not([data-ui]):not(.UI-BasicField__field){display:contents!important}
+.UI-Modal__title{grid-area:title;align-self:end;padding:26px 0 0 26px;font-size:24px!important;font-weight:800!important;line-height:1.2!important;letter-spacing:-.01em}
+.UI-Modal__description{grid-area:year;padding:4px 0 0 26px;margin:0!important;font-size:15px!important;color:#9a9aa3!important}
+[data-ui=versions-count]{grid-area:count;padding:4px 0 0 0;margin:0!important;font-size:15px!important;color:#9a9aa3!important;white-space:nowrap}
+.UI-Modal__header:has(.UI-Modal__description)~[data-ui=versions-header] [data-ui=versions-count]::before{content:"\00a0\00b7\00a0"}
+[data-ui=versions-action]{align-self:center;width:44px!important;height:44px!important;padding:0!important;border-radius:50%!important;background:rgba(255,255,255,.08)!important;font-size:18px!important}
+[data-ui=versions-action] span:not(.UI-Button__icon):not(:has(svg)){display:none!important}
+[data-ui=versions-action] .UI-Button__icon{margin:0!important}
+[data-ui=versions-action][data-name=details]{grid-area:b1;margin-right:10px}
+[data-ui=versions-action][data-name=search-again]{grid-area:b2;margin-right:22px}
+[data-ui=versions-download-hint]{grid-area:hint;padding:10px 26px 0}
+[data-ui=versions-start]{grid-area:start;margin:14px 26px 0}
+[data-ui=versions-quick]{grid-area:quick;margin:12px 22px 0!important}
+[data-ui=versions-list]{grid-area:list;border:0!important;padding:16px 22px 28px!important;scroll-padding:16px 0;>*+*{margin-top:10px!important}}
+[data-ui=version]{border-radius:16px!important;border:1px solid rgba(255,255,255,.07)!important;background:rgba(255,255,255,.045)!important;transition:box-shadow .15s,background .15s}
+[data-ui=version]:has([data-ui=version-play]:focus-visible),[data-ui=version]:hover{background:rgba(255,255,255,.09)!important;box-shadow:0 0 0 3px #fff}
+[data-ui=version-play]{gap:14px!important;padding:14px 16px!important;align-items:flex-start!important;&:focus-visible{box-shadow:none!important;--tw-ring-shadow:0 0 #0000!important}}
+[data-ui=version-play-icon]{display:flex!important;width:40px!important;height:40px!important;background:rgba(255,255,255,.1)!important;color:#fff!important}
+[data-ui=version]:has([data-ui=version-play]:focus-visible) [data-ui=version-play-icon]{background:#fff!important;color:#000!important}
+[data-ui=version-name]{font-size:17px!important;font-weight:700!important;line-height:1.3!important}
+[data-ui=version-description]{margin-top:4px!important;font-size:13px!important;line-height:1.55!important;color:#c4c4cc!important}
+}
+html[data-tv] [data-ui=dialog][data-name=versions]>button:last-child{display:none!important}
+html:not([data-tv]) [data-ui=dialog][data-name=versions]{
+[data-ui=versions-action][data-name=search-again]{margin-right:64px}
+padding-top:30px!important;
+>button:last-child{top:58px!important;right:20px!important}
+}
+
+/* Player: P2 minimal HUD with the M1 middle trio, then the app's own pause screen styled as P3. TV and desktop. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=player-controls]{
+[data-ui=player-middle]{gap:34px!important}
+[data-ui=player-middle-button]{display:flex!important;width:60px!important;height:60px!important;font-size:26px!important;color:#fff!important;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.05)),rgba(20,20,26,.45)!important;border:1px solid rgba(255,255,255,.18)!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 12px 36px rgba(0,0,0,.35)!important;outline:none!important;transition:opacity .3s,background-color .15s,color .15s,box-shadow .15s!important}
+[data-ui=player-middle-button][data-name=play]{width:92px!important;height:92px!important;font-size:38px!important}
+[data-ui=player-middle-button]:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important;border-color:#fff!important;box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 6px rgba(255,255,255,.18)!important}
+[data-ui=player-bottom-bar] [data-ui=player-button]:is([data-name=play],[data-name=back],[data-name=forward],[data-name=previous],[data-name=next]){display:none!important}
+[data-ui=player-bottom-bar]{display:flex!important;flex-direction:column;padding:90px 48px 24px!important}
+[data-ui=player-bottom-bar]>div:last-child{order:-1;justify-content:flex-end;margin-bottom:10px}
+[data-ui=player-bottom-bar]>div:last-child>.ms-auto{margin-left:0!important}
+[data-ui=player-info]{padding:0 2px 2px!important}
+[data-ui=player-time]{color:#fff!important;font-weight:600}
+[data-ui=player-ends]{color:#a4a4ad!important}
+[data-ui=seek-bar-track]{height:3px!important;background:rgba(255,255,255,.22)!important}
+[data-ui=seek-bar-progress]{background:#fff!important}
+[data-ui=seek-bar-buffered]{background:rgba(255,255,255,.3)!important}
+[data-ui=seek-bar-thumb]{width:12px!important;height:12px!important;background:#fff!important}
+[data-ui=player-button]{color:rgba(255,255,255,.88)!important}
+[data-ui=play-flash]{display:none!important}
+[data-ui=player-title]{position:fixed;left:50px;bottom:112px;color:#fff;max-width:42vw;font-size:15px!important}
+[data-ui=player-title] [data-name=name]{font-size:24px;font-weight:700;line-height:1.2}
+[data-ui=player-title] [data-name=detail]{order:-1;font-size:14px!important;font-weight:600;color:rgba(255,255,255,.72)!important}
+[data-ui=player-title]{display:flex!important;flex-direction:column}
+[data-ui=pause-screen]{background:rgba(0,0,0,.45)!important}
+[data-ui=pause-screen]>div:last-child{max-width:min(40rem,60vw)!important;padding-left:max(3.5rem,6vw)!important}
+[data-ui=pause-logo]{max-height:120px!important;max-width:340px!important}
+[data-ui=pause-episode-title]{font-size:20px!important}
+[data-ui=pause-overview]{font-size:16px!important;line-height:1.55!important;color:#d6d6dc!important;-webkit-line-clamp:3!important}
+[data-ui=pause-screen]>div:last-child::after{content:"PAUSED";display:inline-flex;margin-top:18px;padding:7px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);font-size:12px;font-weight:700;letter-spacing:.16em;color:#d0d0d8}
+&:has([data-ui=pause-screen][data-visible]){
+[data-ui=player-top-bar],[data-ui=player-bottom-bar]{opacity:1!important;background:none!important;z-index:2}
+[data-ui=player-top-bar]>:not([data-ui=player-top-end]),[data-ui=player-top-end]>:not([data-ui=player-clock]),[data-ui=player-bottom-bar]>div:last-child,[data-ui=seek-bar-thumb],[data-ui=player-ends]{opacity:0!important}
+}
+}
+
+/* Settings, layout N5: one floating glass sheet; plain category list on the left, centred section title, compact cards, search at the top right. TV and desktop. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=page-body]:has(>.UI-Tabs__root [data-ui=settings-tabs]){
+width:min(1180px,calc(100% - 96px))!important;max-width:none!important;margin:18px auto 48px!important;padding:26px 34px 34px!important;box-sizing:border-box;
+border-radius:26px;background:rgba(12,12,16,.74);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(30px);backdrop-filter:blur(30px);box-shadow:0 30px 80px rgba(0,0,0,.55);
+[data-ui=page-title]{font-size:24px!important;font-weight:800!important;line-height:1.2!important;margin:0!important}
+>.UI-Tabs__root{grid-template-columns:200px minmax(0,1fr)!important;gap:36px!important;margin-top:18px!important}
+>.UI-Tabs__root>div:first-child{position:static!important;align-self:stretch!important;max-height:none!important}
+.UI-BasicField__field:has(>.UI-Input__inputContainer [data-ui=settings-search]){margin-bottom:14px!important}
+[data-ui=settings-search]{height:38px!important;border-radius:10px!important;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.1)!important}
+[data-ui=settings-tabs]{position:sticky;top:90px;max-height:calc(100vh - 120px);padding:0!important}
+[data-ui=settings-tabs]>*+*{margin-top:10px!important}
+[data-ui=settings-tab-group]{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+[data-ui=settings-tab-group]>p{padding:0 10px 4px!important;font-size:11px!important;font-weight:700!important;letter-spacing:.14em!important;color:#9a9aa3!important}
+[data-ui=settings-tab]{width:100%;gap:12px!important;padding:7px 10px!important;border-radius:10px!important;font-size:14px!important;font-weight:500!important;color:#a4a4ad!important;background:none!important;outline:none!important}
+[data-ui=settings-tab]>span.absolute{display:none!important}
+[data-ui=settings-tab][data-state=active]{color:#fff!important;font-weight:700!important}
+[data-ui=settings-tab][data-state=active]::after{content:"";margin-left:auto;width:6px;height:6px;border-radius:50%;background:#fff;flex:none}
+[data-ui=settings-tab]:is(:focus-visible,:hover){background:rgba(255,255,255,.1)!important;color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+[data-ui=settings-donate]{opacity:.7}
+[data-ui=settings-header]{position:absolute;top:22px;left:50%;transform:translateX(-50%);flex-direction:column!important;justify-content:center;text-align:center;gap:2px!important;margin:0!important;white-space:nowrap}
+[data-ui=settings-header]>div:first-child{display:none!important}
+[data-ui=settings-header] [data-ui=section-title]{font-size:19px!important;font-weight:700!important}
+[data-ui=settings-header-description]{font-size:12.5px!important;color:#9a9aa3!important}
+[data-ui=settings-card-title]{font-size:16px!important;font-weight:700!important}
+[data-ui=settings-card-description]{font-size:12.5px!important;color:#9a9aa3!important}
+[data-ui=settings-card-body]{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:14px!important;box-shadow:none!important}
+[data-ui=settings-card-body]>*+*{border-top-width:1px!important;border-color:rgba(255,255,255,.07)!important}
+[data-ui=settings-card-item]{padding:10px 14px!important;transition:background-color .15s,box-shadow .15s}
+[data-ui=settings-card-item]:hover{background:rgba(255,255,255,.04)!important}
+[data-ui=settings-card-item]:has(:focus-visible){background:rgba(255,255,255,.08)!important;box-shadow:inset 0 0 0 2px #fff;border-radius:14px}
+[data-ui=settings-card-item] .UI-BasicField__field:hover{background:none!important}
+[data-ui=settings-card-item] :is(.UI-Switch__label,.UI-BasicField__fieldLabel,p.font-semibold){font-size:14.5px!important;font-weight:600!important}
+[role=switch]::after{display:none!important}
+[role=switch]{border-color:transparent!important}
+[role=switch][data-state=checked]{background:#fff!important}
+[role=switch][data-state=checked]>span{background:#0b0b0f!important}
+[role=switch][data-state=unchecked]{background:rgba(255,255,255,.16)!important}
+[role=switch][data-state=unchecked]>span{background:rgba(255,255,255,.75)!important}
+[data-ui=settings-card-item] .UI-Button__root{background:rgba(255,255,255,.1)!important;border-color:transparent!important;color:#fff!important}
+}
+
+/* Player on TV: the app does not draw the middle buttons there and moving its play button breaks D-pad navigation.
+   So the bottom play stays where it is (invisible) and a big circle in the middle shows the state; it turns white when play is focused.
+   Two smaller back/forward circles beside it match the PC; they are drawings only (on TV, Left/Right on play already seek). */
+:is(html[data-tv],html[data-host=browser]) [data-ui=player-controls] [data-ui=player-button]:focus-visible{background:#fff!important;color:#0b0b0f!important;box-shadow:0 0 0 6px rgba(255,255,255,.18)!important}
+html[data-tv] [data-ui=player-controls]{
+[data-ui=player-bottom-bar] [data-ui=player-button]:is([data-name=play],[data-name=back],[data-name=forward],[data-name=previous],[data-name=next]){display:flex!important}
+[data-ui=player-bottom-bar] [data-ui=player-button][data-name=play]{opacity:0!important}
+&::after{content:"";position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;pointer-events:none;box-sizing:border-box;border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 12px 36px rgba(0,0,0,.35);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Crect x='6' y='4.5' width='4' height='15' rx='1'/%3E%3Crect x='14' y='4.5' width='4' height='15' rx='1'/%3E%3C/svg%3E") center/38px no-repeat,linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.05)),rgba(20,20,26,.45);opacity:0;transition:opacity .3s}
+&[data-paused]::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fff'%3E%3Cpath d='M7.5 4.5v15l12-7.5z'/%3E%3C/svg%3E") center/38px no-repeat,linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.05)),rgba(20,20,26,.45)}
+&[data-visible]::after{opacity:1}
+&::before{content:"";position:absolute;left:50%;top:50%;width:280px;height:60px;margin:-30px 0 0 -140px;pointer-events:none;opacity:0;transition:opacity .3s;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12a9 9 0 1 0 3-6.7L3 8'/%3E%3Cpath d='M3 3v5h5'/%3E%3C/svg%3E") 17px center/26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a9 9 0 1 1-3-6.7L21 8'/%3E%3Cpath d='M21 3v5h-5'/%3E%3C/svg%3E") right 17px center/26px no-repeat,radial-gradient(circle at 30px 30px,rgba(34,34,40,.6) 29px,rgba(255,255,255,.2) 29.5px,rgba(255,255,255,.2) 30px,transparent 30.5px),radial-gradient(circle at calc(100% - 30px) 30px,rgba(34,34,40,.6) 29px,rgba(255,255,255,.2) 29.5px,rgba(255,255,255,.2) 30px,transparent 30.5px)}
+&[data-visible]::before{opacity:1}
+&:has([data-ui=player-bottom-bar] [data-ui=player-button][data-name=play]:focus-visible)::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230b0b0f'%3E%3Crect x='6' y='4.5' width='4' height='15' rx='1'/%3E%3Crect x='14' y='4.5' width='4' height='15' rx='1'/%3E%3C/svg%3E") center/38px no-repeat,#fff;border-color:#fff;box-shadow:0 10px 40px rgba(0,0,0,.45),0 0 0 6px rgba(255,255,255,.18)}
+&[data-paused]:has([data-ui=player-bottom-bar] [data-ui=player-button][data-name=play]:focus-visible)::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230b0b0f'%3E%3Cpath d='M7.5 4.5v15l12-7.5z'/%3E%3C/svg%3E") center/38px no-repeat,#fff}
+}
+/* Settings on TV: no blur, no big shadow and no transitions on the sheet; they made scrolling and focus moves slow on the Shield. */
+html[data-tv] [data-ui=page-body]:has(>.UI-Tabs__root [data-ui=settings-tabs]){
+-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#121217!important;box-shadow:none!important;
+[data-ui=settings-card-item],[data-ui=settings-tab]{transition:none!important}
+}
+html[data-tv] .UI-Modal__overlay:has([data-ui=dialog][data-name=versions]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(0,0,0,.72)!important}
+
+/* Player menus, layout PM2: each icon opens a small solid card above the icon row; the focused row is white. No blur (TV speed). */
+:is(html[data-tv],html[data-host=browser]) [data-ui=player-menu]{
+min-width:300px!important;max-width:min(380px,90vw)!important;padding:8px!important;border-radius:18px!important;background:rgba(18,18,23,.97)!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:0 24px 60px rgba(0,0,0,.6)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+[role=menuitem]{transition:none!important;gap:12px!important;padding:11px 14px!important;border-radius:12px!important;font-size:15px!important;font-weight:600!important;color:#e4e4ea!important;outline:none!important}
+[role=menuitem] svg{font-size:18px}
+[role=menuitem]:is([data-highlighted],:focus-visible){background:#fff!important;color:#0b0b0f!important}
+[data-name=detail]{display:block;margin-top:2px;font-size:12px!important;font-weight:500;color:#9a9aa3!important}
+[role=menuitem]:is([data-highlighted],:focus-visible) :is([data-name=detail],.text-\[--muted\]){color:#55555e!important}
+[data-ui=player-menu-item][data-selected]{font-weight:700!important}
+[data-ui=player-menu-pages]{margin-bottom:6px!important;padding-bottom:6px!important;border-color:rgba(255,255,255,.08)!important}
+[data-ui=player-menu-action][data-name=back]{color:#fff}
+}
+
+/* Player extras, layout X2 with the X1 "Up next" card: white Skip button, seek preview with a white frame, Up next card with the still on top. */
+:is(html[data-tv],html[data-host=browser]){
+[data-ui=skip-segment] .UI-Button__root{height:48px!important;padding:0 22px!important;border-radius:12px!important;border:0!important;background:#fff!important;color:#0b0b0f!important;font-size:15px!important;font-weight:800!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 10px 30px rgba(0,0,0,.4)!important}
+[data-ui=skip-segment] .UI-Button__root:focus-visible{outline:none!important;box-shadow:0 0 0 3px #070707,0 0 0 5px #fff!important}
+[data-ui=seek-bar-tooltip]:has([data-ui=seek-bar-thumbnail]){width:220px!important;--half:110px!important;bottom:72px!important;gap:8px!important}
+[data-ui=seek-bar-thumbnail]{border-radius:12px!important;box-shadow:0 0 0 3px #fff,0 14px 34px rgba(0,0,0,.6)!important;--tw-ring-color:transparent!important}
+[data-ui=seek-bar-tooltip]>span{background:none!important;padding:0!important;font-size:14px!important;font-weight:700;text-shadow:0 1px 4px #000}
+[data-ui=next-episode-card]{width:340px!important;border-radius:20px!important;border:1px solid rgba(255,255,255,.14)!important;background:rgba(20,20,26,.94)!important;box-shadow:0 24px 60px rgba(0,0,0,.6)!important}
+[data-ui=next-episode-card]>div:not([data-ui=next-episode-countdown]){padding:14px 16px 16px!important}
+[data-ui=next-episode-card] p:first-child{font-size:11px!important;font-weight:700!important;letter-spacing:.14em!important;color:#c9c9d1!important}
+[data-ui=next-episode-card] p.font-semibold{font-size:15px!important;font-weight:700!important}
+[data-ui=next-episode-action]{height:38px!important;padding:0 16px!important;border-radius:999px!important;font-size:14px!important;font-weight:700!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+[data-ui=next-episode-action][data-name=play]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=next-episode-action][data-name=hide]{flex:none;background:rgba(255,255,255,.12)!important;color:#fff!important}
+[data-ui=next-episode-action]:focus-visible{outline:none!important;box-shadow:0 0 0 3px #141419,0 0 0 5px #fff!important}
+[data-ui=next-episode-action][data-name=hide]:focus-visible{background:#fff!important;color:#0b0b0f!important}
+[data-ui=next-episode-countdown]{height:3px!important;background:rgba(255,255,255,.12)!important}
+}
+
+/* Search, layout SR2: field, suggestions and recent searches in a left column; the result rows on the right.
+   The rows stay rows: the app grows a focused card into a trailer preview and pushes its neighbours sideways, which breaks in a wrapped grid. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=page-body]:has([data-ui=search-input]){
+display:grid!important;grid-template-columns:330px minmax(0,1fr);column-gap:44px;align-items:start;align-content:start;padding-top:8px!important;
+>*{grid-column:1;margin:0!important}
+>[data-ui=page-title]{display:none!important}
+>[data-ui=search-results],>p{grid-column:2;grid-row:1/span 20}
+>div:has([data-ui=search-input]){max-width:none!important;gap:10px!important}
+[data-ui=search-input]{height:50px!important;padding-left:48px!important;border-radius:14px!important;font-size:17px!important;font-weight:600!important;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:none!important;outline:none!important}
+[data-ui=search-input]:focus{border-color:rgba(255,255,255,.5)!important}
+&:is(html[data-tv] *) [data-ui=search-input]:focus-visible{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff!important}
+.UI-Input__inputContainer:has([data-ui=search-input])>.UI-Input__addons--icon{width:48px;color:#fff}
+.UI-Input__inputContainer:has([data-ui=search-input])>.UI-Input__addons--icon svg{width:19px;height:19px}
+[data-ui=search-voice]{width:50px!important;height:50px!important;font-size:19px!important;border-radius:14px!important;background:rgba(255,255,255,.1)!important;border:0!important;color:#fff!important}
+[data-ui=search-voice]:focus-visible{background:#fff!important;color:#0b0b0f!important;box-shadow:0 0 0 6px rgba(255,255,255,.18)!important}
+[data-ui=search-suggestions]{max-width:none!important;margin-top:18px!important;padding:0!important}
+[data-ui=search-suggestions]::before{content:"Suggestions";display:block;margin:0 0 4px 12px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a9aa3}
+[data-ui=search-history]{max-width:none!important;margin-top:18px!important}
+[data-ui=search-history] [data-ui=section-title]{padding-left:12px;font-size:11px!important;font-weight:700!important;letter-spacing:.14em;text-transform:uppercase;color:#9a9aa3!important}
+[data-ui=search-history]>ul{margin:4px 0 0!important}
+:is([data-ui=search-suggestion],[data-ui=search-history-item])>button{padding:10px 12px!important;gap:12px!important;border-radius:10px!important;font-size:15px;font-weight:600}
+[data-ui=search-suggestion]>button>span:last-child:not(:nth-child(2)){margin-left:auto;font-weight:500}
+:is([data-ui=search-suggestion],[data-ui=search-history-item]) button:focus-visible{background:#fff!important;color:#0b0b0f!important}
+:is([data-ui=search-suggestion],[data-ui=search-history-item]) button:focus-visible *{color:inherit!important}
+[data-ui=search-results]{margin:0!important}
+[data-ui=search-results]>*+*{margin-top:28px!important}
+}
+
+/* Cast page, layout PE1: round photo, name, dates and bio in a left column; the filmography grid on the right. */
+:is(html[data-tv],html[data-host=browser]) [data-page=person] [data-ui=page-body]{
+display:grid!important;grid-template-columns:330px minmax(0,1fr);column-gap:44px;align-items:start;
+>*{margin:0!important}
+>[data-ui=person-header]{grid-column:1;flex-direction:column!important;align-items:flex-start!important;gap:16px!important;position:sticky;top:110px}
+>[data-ui=person-header]>div:last-child{max-width:none!important}
+[data-ui=person-photo]{width:180px!important;height:180px!important;aspect-ratio:auto!important;border-radius:50%!important;--tw-ring-color:transparent!important;box-shadow:0 18px 40px rgba(0,0,0,.5)!important}
+[data-ui=page-title]{font-size:30px!important;font-weight:800!important;line-height:1.15!important}
+[data-ui=person-dates]{font-size:13.5px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=overview]{font-size:14px!important;line-height:1.6!important;color:#c9c9d1!important}
+>[data-ui=section][data-name=filmography]{grid-column:2;grid-row:1/span 6}
+[data-ui=section-title]{font-size:19px!important;font-weight:700!important}
+[data-ui=pill-tabs]{background:rgba(255,255,255,.07)!important}
+[data-ui=pill-tab]{color:#a4a4ad!important;background:none!important;font-weight:600!important;outline:none!important}
+[data-ui=pill-tab][aria-selected=true]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=pill-tab]:focus-visible{box-shadow:0 0 0 2px #070707,0 0 0 4px #fff!important}
+[data-ui=card-grid]{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))!important;gap:14px!important}
+[data-ui=poster-card-text]{display:none!important}
+}
+
+/* All episodes, layout SE2: the season dialog fills the screen with a grid of 16:9 cards, text under the picture. */
+:is(html[data-tv],html[data-host=browser]){
+.UI-Modal__overlay:has([data-ui=dialog][data-name=all-episodes]){background:#08080a!important}
+.UI-Modal__overlay:has([data-ui=dialog][data-name=all-episodes])>div{padding:0!important;place-items:stretch!important}
+[data-ui=dialog][data-name=all-episodes]{
+width:100vw!important;max-width:none!important;min-height:100vh;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;align-content:start;
+background:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.06),transparent 55%),#08080a!important;padding:40px 56px 56px!important;gap:24px!important;
+.UI-Modal__header{text-align:start!important}
+.UI-Modal__title{font-size:24px!important;font-weight:800!important}
+.UI-Modal__description{font-size:13px!important;font-weight:600;color:#9a9aa3!important}
+>button:last-child{top:36px!important;right:48px!important;width:44px;height:44px;border-radius:50%!important;background:rgba(255,255,255,.1)!important;color:#fff!important}
+>button:last-child:focus-visible{background:#fff!important;color:#0b0b0f!important;outline:none!important}
+[data-ui=episode-list]{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 18px!important;margin:0!important}
+[data-ui=episode-list-item]{display:flex!important;flex-direction:column;gap:0!important;padding:0!important;background:none!important}
+[data-ui=episode-image]{width:100%;border-radius:12px!important;--tw-ring-color:transparent!important}
+[data-ui=episode-image] [data-ui=watched-badge]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=episode-image] [data-ui=progress-bar]{left:10px!important;right:10px!important;bottom:10px!important;height:4px!important;border-radius:2px;overflow:hidden;background:rgba(255,255,255,.25)!important}
+[data-ui=episode-image] [data-ui=progress-bar-fill]{background:#fff!important}
+[data-ui=episode-head]{padding-top:10px}
+[data-ui=episode-title]{font-size:14.5px!important;font-weight:700!important}
+[data-ui=episode-meta]{font-size:12px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=episode-synopsis]{margin-top:5px;font-size:12.5px!important;line-height:1.45!important;color:#a4a4ad!important;-webkit-line-clamp:2!important}
+[data-ui=episode-list-item]:has([data-ui=episode-title]:focus-visible) [data-ui=episode-image]{box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.18),0 14px 30px rgba(0,0,0,.5);filter:brightness(1.1)}
+}
+}
+
+/* More info, layout MO1: the overview popup becomes a centred card with the full artwork on top. */
+:is(html[data-tv],html[data-host=browser]){
+[data-radix-popper-content-wrapper]:has(>[data-ui=overview-popover]){transform:none!important;inset:0!important;min-width:0!important;display:flex!important;align-items:center;justify-content:center;background:rgba(0,0,0,.6)}
+[data-ui=overview-popover]{width:640px!important;max-width:calc(100vw - 48px)!important;max-height:calc(100vh - 80px);overflow:auto;border-radius:24px!important;background:#16161b!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:0 30px 80px rgba(0,0,0,.6)!important;padding:0!important}
+[data-ui=overview-banner]{height:230px!important}
+[data-ui=overview-banner]>div:first-child{opacity:1!important}
+[data-ui=overview-banner]>div:last-child{background:linear-gradient(0deg,#121217,transparent 60%)!important}
+[data-ui=overview-popover]>div:last-child{padding:206px 28px 28px!important}
+[data-ui=overview-popover] p.text-lg{font-size:24px!important;font-weight:800!important;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+[data-ui=overview-popover] p.text-sm:not([data-ui]){font-size:14px!important;font-weight:600;color:#c9c9d1!important}
+[data-ui=overview-text]{font-size:15px!important;line-height:1.65!important;color:#d6d6dc!important}
+}
+/* Discover, layout DI3: title, tabs, sort and catalogue picker in one row with no box (header style A), genre pills in a second row, a denser poster grid below.
+   The header and filter boxes are flattened (display:contents) into one grid; the card is drawn behind the first two rows. */
+:is(html[data-tv],html[data-host=browser]) [data-page=discover] [data-ui=page-body]>div:has(>[data-ui=discover-filters]){
+display:grid!important;grid-template-columns:auto minmax(0,1fr) auto auto auto;column-gap:10px;align-items:center;
+&::before{content:"";grid-row:1/3;grid-column:1/-1;align-self:stretch;border-radius:22px;background:none;border:1px solid transparent}
+>*{margin-top:0!important}
+>[data-ui=page-header],>[data-ui=discover-filters]{display:contents!important}
+[data-ui=page-header]>div:first-child{grid-row:1;grid-column:1;z-index:1;margin:18px 0 14px 22px!important;align-items:baseline}
+[data-ui=page-title]{font-size:30px!important;font-weight:800!important}
+[data-ui=discover-count],[data-ui=discover-label]{font-size:14px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=discover-filters]>[data-ui=pill-tabs][data-name=kind]{grid-row:1;grid-column:3;z-index:1}
+[data-ui=discover-filters]>[data-ui=pill-tabs][data-name=filter]{grid-row:1;grid-column:4;z-index:1}
+[data-ui=page-actions]{grid-row:1;grid-column:5;z-index:1;margin:0 22px 0 0!important;width:auto!important;flex-wrap:nowrap!important;gap:10px!important}
+[data-ui=discover-filters]>:not([data-ui=pill-tabs]){grid-row:2;grid-column:1/-1;z-index:1;margin:0 22px 18px!important;padding-top:14px;border-top:1px solid rgba(255,255,255,.1)}
+>div:has(>[data-ui=card-grid]){grid-row:3;grid-column:1/-1;margin-top:26px!important}
+>div:last-child:not(:has([data-ui=card-grid])){grid-column:1/-1}
+[data-ui=pill-tabs]{background:rgba(255,255,255,.07)!important}
+[data-ui=pill-tab]{color:#a4a4ad!important;background:none!important;font-weight:600!important;outline:none!important}
+[data-ui=pill-tab][aria-selected=true]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=pill-tab]:focus-visible{box-shadow:0 0 0 2px #121217,0 0 0 4px #fff!important}
+[data-ui=page-actions] .UI-Input__root,[data-ui=page-actions] [role=combobox]{height:38px!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important;border-color:transparent!important;font-weight:600}
+[data-ui=page-actions] :is(.UI-Input__root,[role=combobox],button):focus-visible{box-shadow:0 0 0 2px #121217,0 0 0 4px #fff!important;outline:none!important}
+[data-ui=genre-pill]{font-weight:600!important;outline:none!important}
+[data-ui=genre-pill]:not([data-selected]){background:rgba(255,255,255,.07)!important;color:#c9c9d1!important}
+[data-ui=genre-pill][data-selected]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=genre-pill]:focus-visible{box-shadow:0 0 0 2px #121217,0 0 0 4px #fff!important}
+&:has([data-ui=page-actions] [data-ui=genre-picker]) [data-ui=page-actions]{grid-row:2;grid-column:1/-1;justify-self:stretch;justify-content:flex-start;margin:0 22px 18px!important;padding-top:14px;border-top:1px solid rgba(255,255,255,.07)}
+[data-ui=card-grid]{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important;gap:14px!important}
+[data-ui=poster-card-text]{display:none!important}
+}
+:is(html[data-tv],html[data-host=browser]) [data-ui=card-preview]{outline-color:#fff!important}
+/* The mouse-hover preview is sized from the card height and centred on the card, not snapped to the columns, so in the denser grids
+   slivers of the neighbours showed around it. While a hover preview is open (no focus push), the rest of the grid fades back. */
+html:has([data-ui=card-preview]:not(.invisible)) [data-ui=card-grid]:not(:has([data-previewed]))>*{opacity:.12!important;transition:opacity .25s!important}
+[data-ui=card-grid]>*{transition:opacity .25s,transform .25s}
+/* Favourites, layout FA1: like Discover - title, type tabs and sort in one solid card, a denser poster grid below, a centred empty state. */
+:is(html[data-tv],html[data-host=browser]) [data-page=favourites] [data-ui=page-body]>div:has(>[data-ui=pill-tabs][data-name=kind]){
+display:grid!important;grid-template-columns:auto minmax(0,1fr) auto auto;column-gap:10px;align-items:center;
+&::before{content:"";grid-row:1;grid-column:1/-1;align-self:stretch;border-radius:22px;background:none;border:1px solid transparent}
+>*{margin-top:0!important}
+>[data-ui=page-header]{display:contents!important}
+[data-ui=page-header]>div:first-child{grid-row:1;grid-column:1;z-index:1;margin:18px 0 18px 22px!important}
+[data-ui=page-title]{font-size:30px!important;font-weight:800!important}
+>[data-ui=pill-tabs]{grid-row:1;grid-column:3;z-index:1;background:rgba(255,255,255,.07)!important}
+[data-ui=page-actions]{grid-row:1;grid-column:4;z-index:1;margin:0 22px 0 0!important;width:auto!important;flex-wrap:nowrap!important;gap:10px!important}
+[data-ui=pill-tab]{color:#a4a4ad!important;background:none!important;font-weight:600!important;outline:none!important}
+[data-ui=pill-tab][aria-selected=true]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=pill-tab]:focus-visible{box-shadow:0 0 0 2px #121217,0 0 0 4px #fff!important}
+[data-ui=page-actions] :is(.UI-Input__root,[role=combobox],button){height:38px!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important;border-color:transparent!important;font-weight:600}
+[data-ui=page-actions] button[data-name=sort-order]{width:38px!important;min-width:0!important;padding:0!important}
+[data-ui=page-actions] :is([role=combobox],button):focus-visible{box-shadow:0 0 0 2px #121217,0 0 0 4px #fff!important;outline:none!important}
+>div:has(>[data-ui=card-grid]){grid-row:2;grid-column:1/-1;margin-top:26px!important}
+>div:has(>[data-ui=card-grid]:empty){display:none}
+>:not([data-ui=page-header],[data-ui=pill-tabs],div:has(>[data-ui=card-grid])){grid-column:1/-1}
+[data-ui=card-grid]{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important;gap:14px!important}
+[data-ui=poster-card-text]{display:none!important}
+>p{display:flex;flex-direction:column;align-items:center;gap:14px;margin:110px auto 0!important;max-width:420px;text-align:center;font-size:15px;line-height:1.5;color:#9a9aa3!important}
+>p::before{content:"";width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.07) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z'/%3E%3C/svg%3E") center/30px no-repeat}
+}
+/* History (Activity), layout HI3: each day is a row of posters with a short caption under each, like the home rows. */
+:is(html[data-tv],html[data-host=browser]) [data-page=history]{
+[data-ui=history-day] [data-ui=section-title]{font-size:17px!important;font-weight:700!important}
+[data-ui=history-day] [data-ui=section-title]+span{font-size:13px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=history-tiles]{display:grid!important;grid-template-columns:repeat(auto-fill,132px)!important;gap:18px 14px!important}
+[data-ui=history-tile]{position:relative;background:none!important;border:0!important;border-radius:0!important}
+[data-ui=history-tile]>div:first-child{flex-direction:column!important;gap:8px!important;padding:0!important}
+[data-ui=history-tile]>div:first-child>a:first-child{width:132px!important;outline:none!important}
+[data-ui=history-tile]>div:first-child>a:first-child>div{border-radius:10px!important;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+[data-ui=history-tile]:has(>div:first-child a:focus-visible)>div:first-child>a:first-child>div{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff!important}
+[data-ui=history-tile]>div:first-child>div:nth-child(2){width:132px}
+[data-ui=history-tile]>div:first-child>div:nth-child(2)>a{font-size:13px!important;font-weight:700!important;outline:none!important;text-decoration:none!important}
+[data-ui=history-tile]>div:first-child>div:nth-child(2)>p:first-of-type{display:none!important}
+[data-ui=history-tile] .text-brand-300{color:#fff!important;font-weight:700!important}
+[data-ui=history-tile] div.text-sm{font-size:12px!important}
+[data-ui=history-tile] div.text-sm>p:first-child{color:#c9c9d1}
+[data-ui=history-tile] .text-green-300{color:#fff!important;font-weight:600}
+[data-ui=history-tile] .text-\[--muted\]{color:#9a9aa3!important}
+[data-ui=history-tile]>div:first-child>div:last-child{position:absolute;top:6px;right:6px;flex-direction:row!important;gap:4px}
+[data-ui=history-tile]>div:first-child>div:last-child .UI-Button__root{width:30px;height:30px;min-width:0;padding:0;border-radius:50%!important;background:rgba(0,0,0,.55)!important;color:#fff!important}
+[data-ui=history-tile]>div:first-child>div:last-child .UI-Button__root:focus-visible{background:#fff!important;color:#0b0b0f!important;outline:none!important}
+[data-ui=history-view],[data-ui=pill-tabs]{background:rgba(255,255,255,.07)!important}
+[data-ui=pill-tab]{color:#a4a4ad!important;background:none!important;font-weight:600!important;outline:none!important}
+[data-ui=pill-tab][aria-selected=true]{background:#fff!important;color:#0b0b0f!important}
+:is([data-ui=pill-tab],[data-ui=history-view] .UI-Button__root):focus-visible{box-shadow:0 0 0 2px #070707,0 0 0 4px #fff!important}
+[data-ui=history-tile][data-open]{grid-column:1/-1;display:flex;align-items:flex-start;gap:20px}
+[data-ui=history-tile][data-open]>div:first-child{width:132px;flex:none;position:relative}
+[data-ui=history-tile][data-open]>div:nth-child(2){flex:1;display:grid!important;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))!important;gap:14px!important;border:0!important;padding:0!important}
+[data-ui=history-entry]{position:relative;flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:0!important;background:none!important}
+[data-ui=history-entry]>a:first-child{width:100%!important;outline:none!important}
+[data-ui=history-entry]>a:first-child>div{border-radius:10px!important}
+[data-ui=history-entry]:has(a:focus-visible)>a:first-child>div{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff}
+[data-ui=history-entry]>.UI-Button__root{position:absolute;top:6px;right:6px;width:30px;height:30px;min-width:0;padding:0;border-radius:50%!important;background:rgba(0,0,0,.55)!important;color:#fff!important}
+[data-ui=history-entry] .text-brand-300{color:#fff!important;font-weight:700!important}
+[data-ui=history-entry] .text-green-300{color:#fff!important}
+}
+/* Playlists panel, layout PL2: the side drawer becomes a centred window; the title and the New playlist field share the top row, playlists are cover cards. */
+:is(html[data-tv],html[data-host=browser]){
+.UI-Drawer__overlay:has(+[data-ui=dialog][data-name=playlists]),[data-ui=dialog][data-name=playlists]~.UI-Drawer__overlay{background:rgba(0,0,0,.6)!important}
+[data-ui=dialog][data-name=playlists]{
+inset:auto!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;animation:none!important;
+width:min(900px,calc(100vw - 48px))!important;max-width:none!important;height:auto!important;max-height:calc(100vh - 80px);
+border-radius:24px!important;background:#16161b!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:0 30px 80px rgba(0,0,0,.6)!important;
+display:grid!important;grid-template-columns:minmax(0,1fr) 380px;align-items:center;padding:26px 30px 30px!important;column-gap:20px;
+>[data-ui=playlists-header]{grid-row:1;grid-column:1;padding:0!important}
+>[data-ui=playlists-header] p{font-size:24px!important;font-weight:800!important;letter-spacing:0!important;text-transform:none!important;color:#fff!important}
+>div:has(>[data-ui=playlist-name-form]){grid-row:1;grid-column:2;border:0!important;padding:0 44px 0 0!important}
+>[data-ui=playlists-list]{grid-row:2;grid-column:1/-1;border:0!important;padding:22px 8px 8px!important;margin:0 -8px -8px!important;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 16px;align-content:start}
+>[data-ui=playlists-list]>*{margin:0!important}
+>[data-ui=playlists-list]>p{grid-column:1/-1}
+>button:last-child{top:28px!important;right:26px!important;width:38px;height:38px;border-radius:50%!important;background:rgba(255,255,255,.1)!important;color:#fff!important}
+>button:last-child:focus-visible{background:#fff!important;color:#0b0b0f!important;outline:none!important}
+[data-ui=playlist-name-form] .UI-Input__root{height:44px!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.1)!important}
+[data-ui=playlist-name-form]>button{height:44px!important;padding:0 20px!important;font-weight:700!important}
+[data-ui=playlists-entry]{flex-direction:column!important;align-items:stretch!important;gap:10px!important;padding:0!important;background:none!important;--tw-ring-color:transparent!important}
+[data-ui=playlists-entry]>span:first-child{width:100%!important;aspect-ratio:1!important;border-radius:14px!important}
+[data-ui=playlists-entry]>span:first-child img{object-fit:cover}
+[data-ui=playlists-entry]>span:last-child>span:first-child{font-size:14px!important;font-weight:700!important}
+[data-ui=playlists-entry]>span:last-child>span:last-child{font-size:12.5px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=playlists-entry]:is(:focus-visible,:hover)>span:first-child{box-shadow:0 0 0 3px #121217,0 0 0 5px #fff}
+}
+}
+/* Calendar, layout CA1: a cleaner month grid - month arrows on the right, art faded in each day, today in white, a white ring on the focused day. */
+:is(html[data-tv],html[data-host=browser]) [data-page=calendar]{
+[data-ui=page-header]{gap:12px!important}
+[data-ui=calendar-nav]{margin-left:auto!important;gap:12px!important}
+[data-ui=calendar-month]{order:1;margin:0!important;min-width:150px;text-align:center;font-size:17px!important;font-weight:700!important}
+[data-ui=calendar-nav] [data-name=next]{order:2}
+[data-ui=calendar-nav] .UI-Button__root{width:36px!important;height:36px!important;border-radius:50%!important;background:rgba(255,255,255,.08)!important;color:#fff!important;outline:none!important}
+[data-ui=calendar-nav] .UI-Button__root:focus-visible{background:#fff!important;color:#0b0b0f!important}
+[data-ui=calendar-grid]{border:0!important;background:none!important;padding:0!important}
+[data-ui=calendar-grid]>div:first-child>div{font-size:11px!important;font-weight:700!important;letter-spacing:.14em!important;color:#9a9aa3!important}
+[data-ui=calendar-day]{height:clamp(96px,calc((100vh - 230px)/5),160px)!important;border-radius:12px!important;background:rgba(255,255,255,.035)!important;outline:none;transition:outline-color .15s!important}
+[data-ui=calendar-day]>span{font-size:13px!important;font-weight:700!important;color:#c9c9d1!important}
+[data-ui=calendar-day][data-today]::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6);pointer-events:none}
+[data-ui=calendar-day][data-today]>span{background:#fff!important;color:#0b0b0f!important;text-shadow:none!important}
+[data-ui=calendar-day]:is(:focus-visible,:has(:focus-visible)){outline:3px solid #fff!important;outline-offset:3px!important}
+[data-ui=calendar-entry]{outline:none!important}
+[data-ui=calendar-entry]:focus-visible{background:rgba(255,255,255,.18)!important}
+[data-ui=calendar-entry]>p:first-child{font-size:12px!important;font-weight:700!important}
+[data-ui=calendar-entry]:not([data-watched])>p:first-child{color:#fff!important}
+[data-ui=calendar-entry]>p:last-child{font-size:11px!important;font-weight:600;color:#c9c9d1!important}
+}
+/* Card menu, layout PN2: text only, a small title line, roomy rows; the focused one is a white pill; the watched actions are dimmed. Notices match. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-menu]{
+min-width:300px!important;max-width:360px;padding:10px!important;border-radius:24px!important;background:rgba(14,14,18,.97)!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:0 24px 60px rgba(0,0,0,.6)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+.UI-ContextMenu__label{padding:6px 16px 8px!important;font-size:11px!important;font-weight:700!important;letter-spacing:.14em;text-transform:uppercase;color:#6f6f78!important}
+[role=menuitem]{padding:9px 16px!important;border-radius:999px!important;font-size:15px!important;font-weight:600!important;color:#e4e4ea!important;outline:none!important;transition:none!important}
+[role=menuitem] svg{display:none!important}
+[role=separator]~[role=menuitem]{color:#a4a4ad!important}
+[role=menuitem]:is([data-highlighted],:focus-visible){background:#fff!important;color:#0b0b0f!important}
+[role=separator]{margin:6px 12px!important;background:rgba(255,255,255,.08)!important}
+}
+:is(html[data-tv],html[data-host=browser]) [data-sonner-toast]{background:#16161b!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:16px!important;color:#fff!important;box-shadow:0 20px 50px rgba(0,0,0,.55)!important;font-weight:600}
+/* Watch party, layout WP1: the party drawer as a solid side sheet; big invite code with the QR beside it on TV, pill tabs, white bubbles for your own messages; dark bubbles on the video. */
+:is(html[data-tv],html[data-host=browser]){
+[data-ui=dialog][data-name=party]{
+width:440px!important;max-width:calc(100vw - 24px)!important;background:#16161b!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:24px!important;box-shadow:-24px 0 60px rgba(0,0,0,.5)!important;padding-top:12px!important;
+.UI-Drawer__title{font-size:24px!important;font-weight:800!important}
+[data-ui=party-section]>h3{font-size:11px!important;font-weight:700!important;letter-spacing:.14em!important;color:#9a9aa3!important}
+[data-ui=party-relay]{border-radius:16px!important;border-color:rgba(255,255,255,.1)!important;background:rgba(255,255,255,.04)!important;outline:none!important}
+[data-ui=party-relay][aria-checked=true]{border-color:rgba(255,255,255,.5)!important;background:rgba(255,255,255,.08)!important}
+[data-ui=party-relay]:focus-visible{box-shadow:0 0 0 2px #16161b,0 0 0 4px #fff!important}
+.UI-Input__root{height:44px!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.1)!important}
+.UI-Button__root{border-radius:999px!important;font-weight:700!important;outline:none!important}
+.UI-Button__root:focus-visible{box-shadow:0 0 0 2px #16161b,0 0 0 4px #fff!important}
+div:has(>[data-ui=party-code]){border-radius:18px!important;background:rgba(255,255,255,.05)!important}
+div:has(>[data-ui=party-code]):has(>div){display:grid!important;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;text-align:left!important}
+div:has(>[data-ui=party-code])>div{grid-row:1/span 2;grid-column:1;width:120px!important;margin:0!important;border-radius:10px!important}
+[data-ui=party-code]{font-size:30px!important;font-weight:700!important;letter-spacing:.12em!important}
+[data-ui=party-tabs]{padding:4px!important;border-radius:999px!important;background:rgba(255,255,255,.07)!important}
+[data-ui=party-tabs] [role=tab]{color:#a4a4ad!important;font-weight:600!important;outline:none!important}
+[data-ui=party-tabs] [role=tab][data-state=active]{background:#fff!important;color:#0b0b0f!important}
+[data-ui=party-tabs] [role=tab]:focus-visible{box-shadow:0 0 0 2px #16161b,0 0 0 4px #fff!important}
+[data-ui=party-message]>p{border-radius:16px!important;font-size:14px!important}
+[data-ui=party-message][data-you]>p{background:#fff!important;color:#0b0b0f!important}
+[data-ui=party-message]:not([data-you])>p{background:rgba(255,255,255,.08)!important}
+[data-ui=party-message]>span:first-child{font-weight:700!important;color:#c9c9d1!important}
+[data-ui=party-member]{border-radius:12px!important}
+[data-ui=party-member] .text-sm{font-weight:700!important}
+}
+&[data-tv] [data-ui=dialog][data-name=party]{top:0!important;right:0!important;bottom:0!important;left:auto!important;height:auto!important;max-height:none!important;margin:0!important;border:0!important;border-left:1px solid rgba(255,255,255,.08)!important;border-radius:28px 0 0 28px!important}
+[data-ui=party-bubble]{padding:8px 14px!important;border-radius:16px!important;background:rgba(14,14,18,.85)!important;font-size:14px!important}
+:is([data-ui=party-status],[data-ui=party-action]){background:rgba(14,14,18,.85)!important}
+}
+/* Top bar "+": Favourites, Calendar, Activity, Playlists and Watch together stay folded away behind a small + so the bar stays short,
+   and slide in when the remote moves into the bar or the mouse is over it. Folded buttons are hidden from focus until then. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=top-tabs]{
+[data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;min-width:0!important;padding-inline:0!important;margin-inline:0!important;opacity:0;visibility:hidden;overflow:hidden;transition:max-width .25s ease,padding .25s ease,opacity .2s ease,visibility 0s .25s!important}
+&:is(:focus-within,:hover) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,opacity .2s ease .05s,visibility 0s!important}
+[data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{content:"";align-self:center;flex:none;width:25px;height:40px;transform:translateX(-4px);background:rgba(255,255,255,.55);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;transition:opacity .2s,width .25s}
+&:is(:focus-within,:hover) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:0;width:0}
+}
+/* Player Episodes and Chapters, layout EP2/CH2: the right-hand drawers become a strip along the bottom - a title row (with the season pills) above
+   one row of wide stills that scrolls sideways; the video stays visible above, the playing item gets a white tag, the focused still a white ring. */
+:is(html[data-tv],html[data-host=browser]){
+.UI-Drawer__overlay:has(+[data-ui=dialog]:is([data-name=episodes],[data-name=chapters])),[data-ui=dialog]:is([data-name=episodes],[data-name=chapters])~.UI-Drawer__overlay{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+&[data-tv] [data-ui=dialog]:is([data-name=episodes],[data-name=chapters])>button:last-child{display:none!important}
+&:has([data-ui=dialog]:is([data-name=episodes],[data-name=chapters])) [data-ui=player-controls]{opacity:0!important;transition:opacity .2s!important}
+[data-ui=dialog]:is([data-name=episodes],[data-name=chapters]){
+inset:auto 0 0 0!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+background:linear-gradient(0deg,rgba(0,0,0,.97),rgba(0,0,0,.9) 62%,transparent)!important;padding:130px 0 36px!important;
+--tw-enter-translate-x:0!important;--tw-enter-translate-y:100%!important;--tw-exit-translate-x:0!important;--tw-exit-translate-y:100%!important;
+>[data-ui=player-chapters-header]{align-items:baseline!important}
+>:is([data-ui=player-episodes-header],[data-ui=player-chapters-header]){display:flex;align-items:center;gap:16px;padding:0 56px 16px!important;margin:0!important}
+>:is([data-ui=player-episodes-header],[data-ui=player-chapters-header])>div:first-child{display:flex;align-items:baseline;gap:12px;padding:0!important;flex:none}
+>[data-ui=player-episodes-header]>div:first-child>p:first-child{display:none}
+>[data-ui=player-episodes-header]>div:first-child>p:last-child{font-size:24px!important;font-weight:800!important}
+>[data-ui=player-chapters-header]>p:first-child{font-size:24px!important;font-weight:800!important;letter-spacing:0!important;text-transform:none!important;color:#fff!important}
+>[data-ui=player-chapters-header]>p:last-child{margin:0!important;font-size:14px!important;font-weight:600!important;color:#9a9aa3!important}
+[data-ui=player-episodes-seasons]{padding:0!important;margin:0!important;min-width:0}
+[data-ui=season-pill]{font-weight:600!important}
+[data-ui=season-pill]:not([data-selected]){background:rgba(255,255,255,.08)!important;color:#c9c9d1!important;border-color:transparent!important}
+[data-ui=season-pill]:focus-visible{box-shadow:0 0 0 2px #070707,0 0 0 4px #fff!important;outline:none!important}
+>:is([data-ui=player-episodes-list],[data-ui=player-chapters-list]),>div.overflow-hidden:not([data-ui]){display:flex!important;flex-direction:row!important;gap:16px!important;flex:none!important;overflow-x:auto!important;overflow-y:hidden!important;padding:6px 56px 8px!important;border:0!important;scroll-padding-inline:56px;scrollbar-width:none}
+>:is([data-ui=player-episodes-list],[data-ui=player-chapters-list])>*,>div.overflow-hidden:not([data-ui])>*{margin:0!important}
+>div.overflow-hidden:not([data-ui])>div{width:260px;flex:none;flex-direction:column;padding:0!important}
+>div.overflow-hidden:not([data-ui]) .aspect-video{width:100%!important;border-radius:12px!important}
+>button:last-child{top:120px!important;right:48px!important;width:38px;height:38px;border-radius:50%!important;background:rgba(255,255,255,.1)!important;color:#fff!important;opacity:1!important}
+>button:last-child:focus-visible{background:#fff!important;color:#0b0b0f!important;outline:none!important}
+[data-ui=player-episode]{width:260px!important;flex:none;flex-direction:column!important;align-items:stretch!important;gap:10px!important;padding:0!important;background:none!important;box-shadow:none!important;--tw-ring-color:transparent!important}
+[data-ui=player-episode] [data-ui=episode-image]{width:100%!important;border-radius:12px!important}
+[data-ui=player-episode]>div:nth-child(2){padding:0!important}
+[data-ui=episode-title]{font-size:15px!important;font-weight:700!important}
+:is([data-ui=player-episode],[data-ui=player-chapter]) span.text-white{display:inline-block;padding:1px 8px;border-radius:999px;background:#fff;color:#0b0b0f!important;font-size:11px;font-weight:800!important}
+[data-ui=player-chapter]{flex:none;padding:0!important;background:none!important;box-shadow:none!important;--tw-ring-color:transparent!important}
+[data-ui=player-chapter]:has([data-ui=player-chapter-image]){width:212px!important;gap:10px!important}
+[data-ui=player-chapter-image]{border-radius:12px!important}
+[data-ui=player-chapter]:has([data-ui=player-chapter-image])>div:last-child{padding:0!important}
+[data-ui=player-chapter]:has([data-ui=player-chapter-image]) p:first-child{font-size:14px!important;font-weight:700!important}
+[data-ui=player-chapter]:not(:has([data-ui=player-chapter-image])){width:240px!important;padding:14px 16px!important;border-radius:16px!important;background:rgba(255,255,255,.07)!important}
+[data-ui=player-chapter]:not(:has([data-ui=player-chapter-image]))[data-current]{background:rgba(255,255,255,.14)!important}
+:is([data-ui=player-episode] [data-ui=episode-image],[data-ui=player-chapter-image]){transition:box-shadow .15s}
+[data-ui=player-episode]:focus-visible [data-ui=episode-image],[data-ui=player-chapter]:focus-visible [data-ui=player-chapter-image]{box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.18),0 14px 30px rgba(0,0,0,.5)!important;filter:brightness(1.1)}
+[data-ui=player-chapter]:not(:has([data-ui=player-chapter-image])):focus-visible{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff!important}
+}
+}
+/* Focus colour: the app's --ring is purple; make every remote/keyboard focus ring white like the rest of this theme.
+   Dialog windows (Playlists and others) took focus themselves and got a ring around the whole window; that one is hidden. */
+:is(html[data-tv],html[data-host=browser]){--ring:#fff!important}
+:is(html[data-tv],html[data-host=browser]) :is([role=dialog],[role=alertdialog])[role]:focus-visible{outline-color:transparent!important}
+/* "Are you still watching?", layout SW2: like the pause screen - the question, "Up next" and the buttons in a left column over a dark fade,
+   the next episode's still as a big card on the right with an UP NEXT tag. Without a still it stays a single left column. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=still-watching]{
+background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.75) 55%,rgba(0,0,0,.55))!important;justify-content:flex-start!important;padding:0 80px!important;
+>div{max-width:none!important;width:100%;display:grid!important;grid-template-columns:minmax(0,440px);align-content:center;row-gap:28px;column-gap:80px;text-align:left!important;position:relative}
+>div>*{margin:0!important}
+>div:has(>[data-ui=still-watching-image]){grid-template-columns:minmax(0,440px) minmax(0,520px);justify-content:space-between}
+[data-ui=still-watching-image]{grid-column:2;grid-row:1/3;align-self:center;width:100%!important;border-radius:14px!important;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+>div:has(>[data-ui=still-watching-image])::after{content:"UP NEXT";grid-column:2;grid-row:1/3;align-self:start;justify-self:start;margin:14px 0 0 14px;padding:3px 10px;border-radius:999px;background:#fff;color:#0b0b0f;font-size:11px;font-weight:800;letter-spacing:.06em;z-index:1}
+>div>div:not(:last-child){grid-column:1;align-self:end}
+>div>div:not(:last-child)::before{content:"STILL THERE?";display:block;margin-bottom:10px;font-size:11px;font-weight:700;letter-spacing:.14em;color:#9a9aa3}
+>div>div:not(:last-child)>p:first-child{font-size:40px!important;font-weight:800!important;line-height:1.1!important}
+>div>div:not(:last-child)>p:last-child{margin-top:14px!important;font-size:16px!important;font-weight:600;color:#c9c9d1!important}
+>div>div:last-child{grid-column:1;flex-direction:row!important;justify-content:flex-start!important;gap:10px!important;align-self:start}
+[data-ui=still-watching-action]{height:46px!important;padding:0 24px!important;border-radius:999px!important;font-size:15px!important;font-weight:700!important;background:rgba(255,255,255,.1)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;outline:none!important}
+[data-ui=still-watching-action][data-name=continue]{background:#fff!important;color:#0b0b0f!important;border-color:#fff!important}
+[data-ui=still-watching-action]:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important;border-color:#fff!important;box-shadow:0 0 0 3px #0b0b0f,0 0 0 5px #fff!important}
+}
+/* Downloads (PC), layout DL1: the title, total, folder and buttons in one solid card like Discover; sections get small caps labels;
+   each download is a solid card with a wide still, white progress bar and round buttons; a centred empty state. */
+:is(html[data-tv],html[data-host=browser]) [data-page=downloads] [data-ui=page-body]>div{
+>div:first-child{display:flex!important;align-items:center;gap:14px;padding:16px 22px;border-radius:22px;background:none;border:1px solid transparent}
+>div:first-child>*{margin:0!important}
+>div:first-child>div{flex:1;min-width:0;flex-wrap:nowrap!important;gap:10px!important}
+[data-ui=page-title]{font-size:30px!important;font-weight:800!important;flex:none}
+[data-ui=downloads-summary]{display:flex;align-items:baseline;gap:8px;min-width:0;font-size:13.5px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=downloads-summary]>p+p::before{content:"\00b7";margin-right:8px}
+[data-ui=downloads-action]{height:36px!important;padding:0 16px!important;border-radius:999px!important;background:rgba(255,255,255,.08)!important;border-color:transparent!important;color:#e4e4ea!important;font-weight:600!important;outline:none!important}
+[data-ui=downloads-action]:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important}
+[data-ui=downloads-section]>div:first-child>h2{font-size:11px!important;font-weight:700!important;letter-spacing:.14em;text-transform:uppercase;color:#9a9aa3!important;margin-left:4px}
+[data-ui=downloads-section]>div:last-child>*+*{margin-top:10px!important}
+[data-ui=downloads-show]>div:first-child p:first-child{font-size:17px!important;font-weight:800!important}
+[data-ui=downloads-show]>div:first-child{padding:0 4px}
+[data-ui=download]{align-items:center!important;gap:16px!important;padding:10px 14px 10px 10px!important;border-radius:18px!important;background:#121217!important;border:1px solid rgba(255,255,255,.07)!important}
+[data-ui=download-image]{width:150px!important;border-radius:10px!important;outline:none!important}
+[data-ui=download-image]:is(:focus-visible,:hover){box-shadow:0 0 0 3px #121217,0 0 0 5px #fff}
+[data-ui=download-title]{font-size:15px!important;font-weight:700!important}
+[data-ui=download-version]{font-size:12px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=download-status]{font-size:12.5px!important;font-weight:600}
+[data-ui=download-status].text-gray-300{color:#c9c9d1!important}
+[data-ui=download] .bg-brand-500{background:#fff!important}
+[data-ui=download] .h-1{height:4px!important;background:rgba(255,255,255,.14)!important}
+[data-ui=download] .h-1+span{font-size:12px!important;font-weight:600;color:#9a9aa3!important}
+[data-ui=download-action]{width:34px!important;height:34px!important;min-width:0!important;padding:0!important;border-radius:50%!important;background:rgba(255,255,255,.08)!important;color:#fff!important;border:0!important;outline:none!important}
+[data-ui=download-action]:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important}
+>p{display:flex;flex-direction:column;align-items:center;gap:14px;margin:110px auto 0!important;max-width:460px;text-align:center;font-size:15px;line-height:1.5;color:#9a9aa3!important}
+>p::before{content:"";width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.07) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14'/%3E%3C/svg%3E") center/30px no-repeat}
+}
+/* Player error, layout ER2: like the pause screen and "Still watching" - a warning icon, a small CAN'T PLAY THIS label, the app's message
+   in large text and its buttons in a left column over a dark fade. The first (autofocused) action is white with the ring. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=player-error]{
+background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.78) 55%,rgba(0,0,0,.5))!important;justify-content:flex-start!important;padding:0 80px!important;
+>div{max-width:660px!important;text-align:left!important}
+>div::before{content:"";display:block;width:56px;height:56px;margin-bottom:22px;border-radius:50%;background:rgba(255,255,255,.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5 2.5 20h19z'/%3E%3Cpath d='M12 10v4.5M12 17.3v.2'/%3E%3C/svg%3E") center/26px no-repeat}
+>div>p{font-size:40px!important;font-weight:800!important;line-height:1.1!important}
+>div>p::before{content:"CAN'T PLAY THIS";display:block;margin-bottom:10px;font-size:11px;font-weight:700;letter-spacing:.14em;line-height:1.4;color:#9a9aa3}
+>div>div{flex-direction:row!important;flex-wrap:wrap;justify-content:flex-start!important;gap:10px!important;margin-top:30px!important}
+>div>div>button{height:46px!important;padding:0 22px!important;border-radius:999px!important;font-size:15px!important;font-weight:700!important;background:rgba(255,255,255,.1)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;outline:none!important}
+>div>div>button.bg-white{background:#fff!important;color:#0b0b0f!important;border-color:#fff!important}
+>div>div>button:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important;border-color:#fff!important;box-shadow:0 0 0 3px #0b0b0f,0 0 0 5px #fff!important}
+}
+/* Consistency pass: Calendar and Activity get the same solid card header as Discover, Favourites and Downloads; header buttons are plain dark pills;
+   the player's Versions sheet (whose app title is hidden) uses its count as a 24px title like the other panels. */
+:is(html[data-tv],html[data-host=browser]) :is([data-page=calendar],[data-page=history]) [data-ui=page-header]{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:14px!important;padding:16px 22px!important;border-radius:22px;background:none;border:1px solid transparent;
+>div:first-child:not([data-ui]){margin:0!important}
+[data-ui=page-title]{font-size:30px!important;font-weight:800!important;line-height:1.2!important}
+[data-ui=page-actions]{margin-left:auto!important;width:auto!important;flex-wrap:nowrap!important;gap:10px!important}
+[data-ui=page-actions]>.UI-Button__root{height:38px!important;padding:0 16px!important;border-radius:999px!important;background:rgba(255,255,255,.08)!important;border-color:transparent!important;color:#e4e4ea!important;font-weight:600!important;outline:none!important}
+[data-ui=page-actions]>.UI-Button__root:is(:focus-visible,:hover){background:#fff!important;color:#0b0b0f!important}
+}
+:is(html[data-tv],html[data-host=browser]) [data-ui=dialog][data-name=versions]:has(>.UI-Drawer__header.sr-only) [data-ui=versions-count]{grid-column:1/3;padding:26px 0 0 26px!important;font-size:24px!important;font-weight:800!important;line-height:1.2!important;color:#fff!important}
+/* Card focus, layout GL2 (after Nuvio HTPC's Shine + Card depth): the focused card grows a little and brightens; its picture gets a thin white ring,
+   a soft white glow, a lift shadow and a diagonal glass sheen. The whole card scales so titles laid over the picture move with it. */
+:is(html[data-tv],html[data-host=browser]){
+[data-focus=own]:has(>[data-focus-frame]){transition:transform .25s ease!important}
+[data-focus=own]:focus-visible:has(>[data-focus-frame]){transform:scale(1.04);z-index:2}
+[data-focus-frame]{transition:box-shadow .25s ease,filter .25s ease!important}
+[data-focus-frame]::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s ease;background:linear-gradient(120deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,.08) 28%,transparent 46%,transparent 70%,rgba(255,255,255,.08) 100%)}
+[data-focus=own]:focus-visible [data-focus-frame]{outline:none!important;filter:brightness(1.1);box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.18),0 14px 30px rgba(0,0,0,.5)!important}
+[data-focus=own]:focus-visible [data-focus-frame]::before{opacity:1}
+/* Rows clip at their sliding area; give it 14px around (pulled back with negative margins) so the grown card, ring and glow are not cut. */
+[data-ui=media-row] .UI-Carousel__content{padding-top:14px!important;margin-top:-14px!important;padding-bottom:20px!important;margin-bottom:-20px!important;padding-left:1px!important;margin-left:-7px!important}
+[data-ui=media-row][data-shape=wide] [data-focus=own]:focus-visible:has(>[data-focus-frame]){transform:scale(1.03)}
+/* On the home screen the rows area scrolls each row a little low, so poster rows ended right at the screen edge; lift the row content so the focused card has room below. */
+[data-ui=hero-rows] [data-ui=media-row]{padding-bottom:30px!important}
+[data-ui=hero-rows]{margin-left:-30px!important;padding-left:30px!important}
+}
+/* On the PC the mouse gets the same glass focus as the keyboard (the app only zooms the picture on hover; that zoom is dropped so both look the same). */
+@media (hover:hover){html[data-host=browser]{
+[data-focus=own]:hover:has(>[data-focus-frame]){transform:scale(1.04);z-index:2}
+[data-ui=media-row][data-shape=wide] [data-focus=own]:hover:has(>[data-focus-frame]){transform:scale(1.03)}
+[data-focus=own]:hover [data-focus-frame]{outline:none!important;filter:brightness(1.1);box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 26px rgba(255,255,255,.18),0 14px 30px rgba(0,0,0,.5)!important}
+[data-focus=own]:hover [data-focus-frame]::before{opacity:1}
+[data-focus=own]:hover [data-focus-frame] img{transform:none!important}
+}}/* PC top bar "+": the bar only opens when the mouse is on the + itself (an invisible target, the hidden logo, sits over it) or a key moves focus
+   into it. Once open it stays open while the mouse is anywhere on the bar (closing waits on a long transition delay) and folds when the mouse leaves. */
+html[data-host=browser]:not([data-tv]) [data-ui=top-tabs]{
+[data-ui=top-tabs-pages]{anchor-name:--aio-tabs}
+[data-ui=brand-logo][data-ui=brand-logo][data-ui=brand-logo]{display:block!important;position:absolute!important;z-index:2;opacity:0;cursor:default;left:auto!important;right:calc(anchor(--aio-tabs right) + 8px)!important;top:calc(anchor(--aio-tabs top) + 10px)!important;width:22px!important;height:28px!important}
+&:is(:hover,:focus-within) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;padding-inline:0!important;opacity:0;visibility:hidden}
+&:hover [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){transition:max-width .25s ease 99999s,padding .25s ease 99999s,opacity .2s ease 99999s,visibility 0s 99999s!important}
+&:is(:hover,:focus-within) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:1;width:25px}
+&:hover [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{transition:opacity .2s 99999s,width .25s 99999s}
+&:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,opacity .2s ease .05s,visibility 0s!important}
+&:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:0;width:0;transition:opacity .2s,width .25s}
+}
+
+/* Title page, layout T3 "cinema": the art fills the screen behind a dark left/bottom shade, and the info sits lower in one column:
+   big logo, tagline, meta + score pills, genres, overview, cast as photo pills, "Released" as a text line, then the buttons.
+   The header and its inner column are flattened (display:contents) so the cast row and the details join the same column and can be ordered. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-page]{
+[data-ui=item-body]{padding-top:16vh!important;gap:14px!important}
+[data-ui=item-header],[data-ui=item-header]>div:has(>[data-ui=item-heading]){display:contents!important}
+[data-ui=item-body]>*{order:20}
+[data-ui=item-logo]{order:1;max-height:14vh!important;max-width:min(30rem,36vw)!important;margin-bottom:6px!important}
+[data-ui=item-tagline]{order:2;display:block!important;font-size:17px!important;color:#c9c9d1!important}
+[data-ui=item-meta]{order:3;font-size:15px}
+[data-ui=item-genres]{order:4}
+[data-ui=overview]{order:5;font-size:15.5px!important;margin-top:4px!important}
+:is([data-ui=item-logo],[data-ui=item-tagline],[data-ui=item-meta],[data-ui=item-genres],[data-ui=overview]){align-self:flex-start;max-width:min(720px,56vw)}
+[data-ui=item-meta] [data-ui=meta-separator]:has(+[data-ui=score]){display:none!important}
+[data-ui=item-meta] [data-ui=score]{height:30px;padding:0 11px 0 8px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);gap:6px}
+/* Cast, layout T3c: the first 4 people as pills, a small round photo and the name. */
+[data-ui=item-body]>[data-row=cast]{order:6;align-self:flex-start;max-width:min(720px,56vw);margin-top:6px!important}
+[data-row=cast] .UI-Carousel__root>div:first-child,[data-row=cast] [data-ui=media-row-title]{display:none!important}
+[data-row=cast] .UI-Carousel__content{overflow:visible!important;margin:0!important;padding:0!important}
+[data-row=cast] .UI-Carousel__root{padding:0!important;margin:0!important}
+[data-row=cast] .UI-Carousel__innerContent{flex-wrap:wrap!important;margin:0!important;padding:0!important;transform:none!important;align-items:center;gap:10px!important}
+[data-row=cast][data-row=cast][data-row=cast] [data-ui=media-row-item]{flex:none!important;flex-basis:auto!important;width:auto!important;max-width:none!important;min-width:0!important;padding:0!important;margin:0!important;white-space:nowrap}
+[data-row=cast] [data-ui=media-row-item]:nth-child(n+5 of [data-ui=media-row-item]){display:none!important}
+[data-row=cast] [data-ui=person-card]{display:flex!important;align-items:center;gap:9px;height:40px;padding:0 14px 0 4px!important;box-sizing:border-box;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);text-align:left!important;outline:none!important;transition:background-color .15s,box-shadow .15s}
+[data-row=cast] [data-ui=person-card-image]{width:32px!important;height:32px!important;margin:0!important;flex:none;border-radius:50%!important;box-shadow:none!important;--tw-ring-color:transparent!important}
+[data-row=cast] [data-ui=person-card-role]{display:none!important}
+[data-row=cast] [data-ui=person-card-name]{margin:0!important;font-size:14px!important;font-weight:600!important;color:#fff!important;-webkit-line-clamp:unset!important}
+[data-row=cast] [data-ui=person-card]:hover{background:rgb(255 255 255/.16)}
+[data-row=cast] [data-ui=person-card]:focus-visible{background:rgb(255 255 255/.16);box-shadow:0 0 0 2px #070707,0 0 0 4px #fff}
+/* Released: the details section as one line, release date and country only. */
+[data-ui=section][data-name=details]{order:7;display:block!important;align-self:flex-start;max-width:min(720px,56vw)}
+[data-ui=section][data-name=details]>div:first-child{display:none!important}
+[data-ui=item-details]{display:flex!important;flex-wrap:wrap;gap:0 .4em!important;margin:0!important}
+[data-ui=item-detail]:not([data-name=released],[data-name=country]){display:none!important}
+[data-ui=item-detail]{display:flex!important;align-items:baseline;gap:.35em}
+[data-ui=item-detail]>dt{font-size:15px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;color:#ececf1!important}
+[data-ui=item-detail]>dd{margin:0!important;font-size:15px!important;color:#a9a9b2!important}
+[data-ui=item-detail][data-name=country]>dt{display:none!important}
+[data-ui=item-detail][data-name=released]~[data-ui=item-detail][data-name=country]::before{content:"\00b7";color:#a9a9b2;font-size:15px}
+[data-ui=item-actions]{order:8;align-self:flex-start;margin-top:14px!important}
+[data-ui=item-body]>:is(div,section):not([data-ui]),[data-ui=item-body]>[data-ui=section]:not([data-name=details]){margin-top:40px!important}
+}
+/* Long season lists (Grey's Anatomy has 24 pills) stay one scrolling line; the right edge fades so it is clear there are more, the pills are dark so they read over light art,
+   the last pill gets room to scroll clear of the fade, and the clip edge sits 14px further left so a focused pill slid to the start keeps its ring. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-page] [data-ui=media-row]:has([data-ui=season-poster]){
+.UI-Carousel__content{-webkit-mask-image:linear-gradient(to right,transparent 4px,#000 5px,#000 calc(100% - 140px),transparent calc(100% - 10px));mask-image:linear-gradient(to right,transparent 4px,#000 5px,#000 calc(100% - 140px),transparent calc(100% - 10px))}
+[data-ui=media-row-item]:last-child{padding-right:140px!important}
+.UI-Carousel__content{padding-left:14px!important;margin-left:-14px!important}
+[data-ui=season-poster]:not([aria-selected=true]){background:rgb(14 14 18/.85)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}
+[data-ui=season-poster]:not([aria-selected=true]):focus-visible{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff}
+}
+
+/* TV: fewer, bigger posters in title-page rows such as More like this (7 across instead of 10). */
+html[data-tv] [data-ui=item-page] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item]{flex-basis:calc((100vw - 4.5rem)/7)!important}
+/* Same top bar whatever Settings > Top bar and Tab names say: Fade gets the pill's lighter gradient, Bar gets that gradient instead of its full-width strip. Tab names are always hidden. */
+:is(html[data-tv][data-nav=tv-top],html[data-host=browser][data-nav=top]) [data-ui=top-tabs]{
+&[data-style=fade]>div[aria-hidden]{background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)!important}
+&[data-style=bar]::before{content:"";position:absolute;inset-inline:0;top:0;height:180%;pointer-events:none;background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)}
+&[data-style=bar]>div:not([aria-hidden]){background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+[data-ui=nav-item]>span+span{display:none!important}
+}
+/* PC with Settings > Interface > On wide screens = Sidebar: the side menu is redrawn as the same top bar as Top tabs mode - one glass pill at the
+   top centre (back, Home, Discover, Search, +, Settings, then the window buttons), the avatar alone at the top left, and the page given the same
+   top space and left margin as Top tabs mode. The menu becomes a sticky, full-width strip that takes no room (a fixed box could not be an anchor
+   for the window buttons, which come earlier in the page). The pill glass is body::after, stretched from the menu to the window buttons. */
+html[data-host=browser][data-nav=sidebar]:not([data-tv]){
+--top-bar:calc(5.75rem + 2px);
+.appLayout.with-sidebar>.appLayout{padding-inline-start:0!important}
+[data-ui=shell] [class*="pt-[var(--top-bar"]{padding-inline-start:2.5rem!important}
+[data-ui=sidebar]{position:sticky!important;inset:0 auto auto 0!important;align-self:flex-start!important;width:100vw!important;min-width:100vw!important;margin-inline-end:-100vw!important;height:auto!important;padding-top:calc(1.5rem + 6px)!important;padding-inline-end:157px!important;display:flex!important;flex-direction:row!important;justify-content:center!important;z-index:50!important;background:none!important;border:0!important;pointer-events:none}
+.UI-AppSidebar__sidebar{anchor-name:--aio-side;pointer-events:auto;flex:none!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;width:auto!important;height:auto!important;overflow:visible!important;border:0!important;background:none!important;padding:0!important}
+.UI-AppSidebar__sidebar>div{display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;padding:0!important;margin:0!important;width:auto!important;height:auto!important}
+[data-ui=sidebar] nav.UI-VerticalMenu__root{display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;padding:0!important;margin:0!important}
+[data-ui=sidebar-history]{order:-1;flex-direction:row!important;padding:0!important;width:auto!important;gap:0!important}
+[data-ui=sidebar-history]>span{display:none!important}
+[data-ui=sidebar-history] [data-name=back]{width:48px!important;height:48px!important;margin-inline:0 2px!important}
+/* the buttons: 2px margins make the 4px spacing, and an invisible ::before reaches into the margins so the pointer is always over a button */
+[data-ui=sidebar] .UI-VerticalMenu__item{width:auto!important;height:48px!important;padding-inline:1.1rem!important;margin-inline:2px!important;overflow:visible!important;border-radius:9999px!important;color:rgb(255 255 255/.8)!important;background:none!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
+[data-ui=sidebar] .UI-VerticalMenu__item::before{content:"";position:absolute;inset:0 -2px}
+[data-ui=sidebar] .UI-VerticalMenu__itemContent{padding:0!important;height:100%!important;width:auto!important;overflow:hidden}
+[data-ui=sidebar] .UI-VerticalMenu__itemIcon{color:inherit!important;font-size:1.5rem!important}
+[data-ui=sidebar] .UI-VerticalMenu__item[data-current=true]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=sidebar] .UI-VerticalMenu__item:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
+[data-ui=sidebar] .UI-VerticalMenu__item[data-current=true]:focus-visible{color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(0 0 0/.6),0 0 0 5px #fff!important}
+/* the side menu's hover tooltips (Top tabs mode has none) would pop over the bar, and under the pointer */
+[data-radix-popper-content-wrapper]:has(>[role=tooltip][data-side=right]){display:none!important}
+/* the avatar, alone at the top left */
+[data-ui=sidebar] [data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem!important;height:3.75rem!important;padding:0!important;margin:0!important;justify-content:center;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+[data-ui=sidebar] [data-name=account]::before{content:none}
+[data-ui=sidebar] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
+/* window buttons follow the pill, after a thin divider */
+&:not(:has([data-ui=shell][inert])) [data-ui=window-controls]{left:calc(anchor(--aio-side right) + 4px)!important;right:auto!important;top:calc(1.5rem + 6px)!important;height:48px!important;anchor-name:--aio-wc}
+&:not(:has([data-ui=shell][inert])) [data-ui=window-controls]::before{content:"";width:1px;height:24px;margin-inline:4px;background:rgb(255 255 255/.15)}
+&:not(:has([data-ui=shell][inert])) body::after{content:"";position:fixed;z-index:49;pointer-events:none;left:calc(anchor(--aio-side left) - 7px);right:calc(anchor(--aio-wc right) - 7px);top:calc(anchor(--aio-side top) - 7px);bottom:calc(anchor(--aio-side bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+/* the +: the logo slot becomes the + after Search. Favourites, Calendar, Activity, Playlists, Watch together and Downloads fold behind it, open
+   when the mouse is on the + (or a key moves focus into the bar), stay open while the mouse is on the bar, and fold when it leaves. The
+   "on the bar" values differ a hair from the folded ones so leaving the bar always starts a fresh fold. */
+[data-ui=sidebar-logo]{order:1;width:29px!important;height:48px!important;margin:0!important;padding:0!important;flex:none;overflow:hidden;background:rgba(255,255,255,.55);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/22px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/22px no-repeat;transition:opacity .2s,width .25s}
+[data-ui=sidebar-logo]>*{display:none!important}
+[data-ui=sidebar] .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;padding-inline:0!important;margin-inline:0!important;opacity:0;visibility:hidden;transition:max-width .25s ease,padding .25s ease,margin .25s ease,opacity .2s ease,visibility 0s .25s!important}
+[data-ui=sidebar]:hover .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:.01px!important;padding-inline:.01px!important;margin-inline:.01px!important;opacity:.001;visibility:collapse;transition:max-width .25s ease 99999s,padding .25s ease 99999s,margin .25s ease 99999s,opacity .2s ease 99999s,visibility 0s 99999s!important}
+[data-ui=sidebar]:hover [data-ui=sidebar-logo]{width:28.99px!important;opacity:.999;transition:opacity .2s 99999s,width .25s 99999s}
+[data-ui=sidebar]:has([data-ui=sidebar-logo]:hover,.UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;margin-inline:2px!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,margin .25s ease,opacity .2s ease .05s,visibility 0s!important}
+[data-ui=sidebar]:has([data-ui=sidebar-logo]:hover,.UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=sidebar-logo]{opacity:0;width:0!important;transition:opacity .2s,width .25s}
+}
+/* Settings > Browsing > Under posters: the theme never shows the title/year captions under posters (the poster art already carries genre and year). */
+:is(html[data-tv],html[data-host=browser]) [data-ui=poster-card-text]{display:none!important}
+/* Settings > Browsing > Hero = "Rotates through featured titles" (the app's default) gets the same home as "Follows the selected card": the hero
+   keeps the same height, its art and shades reach the bottom of the screen behind the rows, and the rows sit in their own scroll area below
+   it, one at a time with snapping. The hero still rotates on its own timer (that is the app's behaviour), but without the dots. PC only for now. */
+html[data-host=browser]:not([data-tv]) [data-page]:has([data-ui=hero]:not([data-follow]) [data-ui=hero-dots]){
+padding-bottom:0!important;
+div:has(>[data-ui=hero]){padding-bottom:0!important}
+[data-ui=hero]{height:calc(55dvh + var(--top-bar,0px)*.3)!important;overflow:visible!important}
+[data-ui=hero-art]{inset:0 0 auto -2.5rem!important;height:100dvh!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=hero-shade]{inset:0 0 auto -2.5rem!important;height:100dvh!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=backdrop-frame]{max-width:calc(100vh*2.6)!important}
+[data-ui=hero-shade]+[data-ui=hero-shade]{background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
+[data-ui=hero-dots]{display:none!important}
+[data-ui=home-rows]{height:calc(100dvh - 55dvh - var(--top-bar,0px)*.3);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;scroll-snap-type:y mandatory;container-type:size;padding-top:0!important;margin:0 -30px 0 -30px!important;padding-inline:30px 0!important}
+[data-ui=home-rows]>*{margin:0!important}
+[data-ui=home-rows] [data-ui=media-row]{min-height:100cqh;margin:0!important;padding-bottom:30px!important;scroll-snap-align:start;display:flex!important;flex-direction:column;justify-content:center;box-sizing:border-box}
+}
+/* Settings > Theme: the theme keeps the app's default colours, Frosted glass and Glass panels off, whatever a user picks there.
+   Accent and Background presets only change these variables on the page root (the artwork tint on panels is set lower down and still applies). */
+:is(html[data-tv],html[data-host=browser]){
+--background:#070707!important;--paper:rgb(11 11 11/1)!important;--brand:rgb(199 194 255/1)!important;
+--color-gray-950:11 11 11!important;--color-gray-900:16 16 16!important;--color-gray-800:28 28 28!important;--color-gray-700:54 54 54!important;--color-gray-600:72 72 72!important;--color-gray-500:90 90 90!important;--color-gray-400:143 143 143!important;--color-gray-300:202 202 202!important;--color-gray-200:209 209 209!important;--color-gray-100:225 225 225!important;--color-gray-50:230 230 230!important;
+--color-brand-50:242 240 255!important;--color-brand-100:238 235 255!important;--color-brand-200:212 208 255!important;--color-brand-300:199 194 255!important;--color-brand-400:159 146 255!important;--color-brand-500:97 82 223!important;--color-brand-600:82 67 203!important;--color-brand-700:63 46 178!important;--color-brand-800:49 40 135!important;--color-brand-900:35 28 107!important;--color-brand-950:26 20 79!important;--color-brand-default:97 82 223!important;
+/* Glass surface: Solid and Liquid look like Frosted */
+.glass-surface:is([data-surface=solid],[data-surface=liquid]):not([data-ui^=top-tabs]){-webkit-backdrop-filter:blur(24px) saturate(1.8)!important;backdrop-filter:blur(24px) saturate(1.8)!important;background-color:rgb(14 14 18/.55)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27160%27 height=%27160%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%270.9%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3CfeColorMatrix values=%270 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.07 0 0 0 0%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url%28%23n%29%27/%3E%3C/svg%3E"), linear-gradient(rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02))!important;border-color:rgb(255 255 255/.1)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)!important}
+/* Glass panels on: menus, lists, fields and cards stay on their own colour */
+&[data-art-glass] :is(.UI-Popover__root,.UI-DropdownMenu__root,.UI-DropdownMenu__subContent,.UI-ContextMenu__root,.UI-Select__content,.UI-Tooltip__root,.UI-Modal__content,.UI-Drawer__content,[data-ui=settings-card-body],[data-ui=settings-tab-group],[data-ui=pill-tabs]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background-image:none!important}
+}
+[data-art-glass] :is(.UI-Popover__root,.UI-DropdownMenu__root,.UI-DropdownMenu__subContent,.UI-ContextMenu__root,.UI-Drawer__content){background-color:var(--background)!important}
+[data-art-glass] :is(.UI-Select__content,.UI-Modal__content,.UI-Command__root,.UI-Select__scrollButton){background-color:var(--paper)!important}
+[data-art-glass] .UI-Tooltip__root{background-color:rgb(var(--color-gray-900))!important}
+/* Settings > Browsing > Episode layout = List: on a title page the episodes show as the same single row of cards as Row (the separate
+   All episodes page keeps its grid). The row scrolls sideways; on the PC a slim scrollbar shows, as the mouse wheel cannot scroll it sideways. */
+:is(html[data-tv],html[data-host=browser]) [data-ui=item-page] [data-ui=episode-list]{
+display:flex!important;flex-wrap:nowrap!important;gap:0!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scroll-padding-inline:30px;margin:-24px -40px -24px -30px!important;padding:24px 40px 24px 30px!important;scrollbar-width:none;
+&>div{flex:0 0 280px;min-width:0;margin-right:16px;scroll-snap-align:start}
+[data-ui=episode-list-item]{display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important;background:none!important;grid-template-columns:none!important}
+[data-ui=episode-image]{width:100%!important}
+[data-ui=episode-synopsis]{grid-column:auto!important}
+[data-ui=episode-title]>span{display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+[data-ui=episode-head],[data-ui=episode-synopsis]{align-self:stretch!important;min-width:0}
+}
+html[data-host=browser]:not([data-tv]) [data-ui=item-page] [data-ui=episode-list]{scrollbar-width:thin;scrollbar-color:rgb(255 255 255/.22) transparent}
+/* TV with Navigation = Rail (the TV default, docked shape): the rail keeps the app's own remote behaviour but takes the theme's look - a glass
+   pill centred on the left with icons only, the current page in white, and when the remote moves into it a wider glass panel with the names,
+   the focused entry in white. Layer 2 is the icon copy shown while closed, layer 3 the real buttons shown while open. */
+html[data-tv][data-nav=tv-rail] [data-ui=tv-rail]:not([data-shape]){
+[data-ui=brand-logo]{display:none!important}
+&>div:is(:nth-child(2),:nth-child(3)){position:absolute!important;top:50%!important;bottom:auto!important;left:12px!important;height:auto!important;width:auto!important;transform:translateY(-50%);padding:6px!important;gap:4px!important;border-radius:30px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+&>div:nth-child(3){min-width:62px;clip-path:none!important}
+&>div:is(:nth-child(2),:nth-child(3))>div:not([class*=mt-auto]){margin:2px 10px!important;width:auto!important;background:rgb(255 255 255/.14)!important}
+&>div:is(:nth-child(2),:nth-child(3))>div[class*=mt-auto]{margin-top:0!important;gap:4px!important}
+/* closed: icon copy */
+&>div:nth-child(2)>span,&>div:nth-child(2)>div>span{width:48px!important;height:48px!important;padding:0!important;justify-content:center;color:rgb(255 255 255/.8)!important;background:none!important}
+&>div:nth-child(2)>span.bg-white\/10,&>div:nth-child(2)>div>span.bg-white\/10{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+/* open: the real buttons */
+[data-ui=nav-item]{height:48px!important;padding-inline:12px 18px!important;color:rgb(255 255 255/.8)!important;background:none!important;box-shadow:none!important;transition:background-color .15s,color .15s!important}
+&:not(:focus-within) [data-ui=nav-item]{width:48px!important;padding-inline:12px!important}
+[data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.14)!important;color:#fff!important}
+[data-ui=nav-item]:focus-visible{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important;outline:none!important}
+}
+/* TV with Hero = "Rotates through featured titles" (the default): the art fills the screen behind the hero with the theme's shading, without
+   the box or the dots. The page scrolls as the app intends (the one-row-at-a-time Follow layout needs Hero = Follows the selected card). */
+html[data-tv] [data-page]:has([data-ui=hero]:not([data-follow]) [data-ui=hero-dots]){
+[data-ui=hero]{overflow:visible!important}
+[data-ui=hero-art],[data-ui=hero-shade]{position:fixed!important;inset:0!important;height:100vh!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=backdrop-frame]{max-width:calc(100vh*2.6)!important}
+[data-ui=hero-shade]+[data-ui=hero-shade]{background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
+[data-ui=hero-dots]{display:none!important}
+}
+html[data-tv][data-nav=tv-rail] [data-page]:has([data-ui=hero]:not([data-follow]) [data-ui=hero-dots]) :is([data-ui=hero-art],[data-ui=hero-shade]){left:-5rem!important}
+/* TV rail with Page names = Always: the app draws one wider column in a 12rem sidebar. It gets the docked look: the same 5rem slot and glass
+   pill, icons only with the current page in white while the rail is not in use, names when the remote is in it. */
+html[data-tv][data-nav=tv-rail]{
+.appLayout.with-sidebar.sidebar-sm>.appLayout{padding-inline-start:5rem!important}
+.appLayout.with-sidebar.sidebar-sm>[data-ui=sidebar]{width:5rem!important}
+[data-ui=tv-rail]:not([data-shape])>div:only-child{position:absolute!important;top:50%!important;bottom:auto!important;left:12px!important;height:auto!important;width:auto!important;min-width:62px;transform:translateY(-50%);padding:6px!important;gap:4px!important;border-radius:30px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+[data-ui=tv-rail]:not([data-shape])>div:only-child>div:not([class*=mt-auto]){margin:2px 10px!important;width:auto!important;background:rgb(255 255 255/.14)!important}
+[data-ui=tv-rail]:not([data-shape])>div:only-child>div[class*=mt-auto]{margin-top:0!important;gap:4px!important}
+[data-ui=tv-rail]:not([data-shape]):not(:focus-within) [data-ui=nav-item]>span:last-child:not(:first-child){display:none}
+[data-ui=tv-rail]:not([data-shape]):not(:focus-within) [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+/* Floating rail (already a glass pill): the same white for the current page and the focused entry */
+[data-ui=tv-rail][data-shape=floating] [data-ui=nav-item]{box-shadow:none!important}
+[data-ui=tv-rail][data-shape=floating]:not(:focus-within) [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=tv-rail][data-shape=floating] [data-ui=nav-item]:focus-visible{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important;outline:none!important}
+/* Corner button rail (already glass): the same white for the current page and the focused entry */
+[data-ui=corner-menu] [data-ui=nav-item]{box-shadow:none!important}
+[data-ui=corner-menu]:not([data-open]) [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=corner-menu] [data-ui=nav-item]:focus-visible{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important;outline:none!important}
+/* Hero = "Follows the selected card, in the corner" on TV: the art fills the screen with the Follow shading instead of a 70% box */
+[data-ui=hero-corner]{inset:0!important;width:auto!important;height:100vh!important;max-height:none!important;aspect-ratio:auto!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=hero-corner]>div{-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=hero-corner]::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%),linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)}
+[data-ui=tv-rail]:not([data-shape]):has(>div:only-child):focus-within::before{content:"";position:fixed;inset:0 auto 0 0;width:36rem;z-index:-10;pointer-events:none;background:linear-gradient(to right,#000,rgb(0 0 0/.85),transparent)}
+}
+/* TV home poster rows: the app sizes them from the room left under the hero, so they changed with Navigation style and Hero. Pinned to the
+   size they have with Top tabs + Follows the selected card (136x204 posters at the TV's 1280x720). */
+html[data-tv] [data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item]{flex-basis:144px!important;max-width:144px!important}
+
+/* Web app only (appended to web.css by tools/build-web.sh). The browser has no window buttons, so the Sidebar-as-top-bar pill does not leave
+   room for them and its glass ends at the menu itself. */
+html[data-host=browser][data-nav=sidebar]{
+[data-ui=sidebar]{padding-inline-end:0!important}
+&:not(:has([data-ui=shell][inert])) body::after{right:calc(anchor(--aio-side right) - 7px)}
+}

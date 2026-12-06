@@ -10,6 +10,14 @@ The account's Custom CSS holds a single line that loads this file:
 
 This file is not limited by the 20,000-character cap on the account's Custom CSS.
 
+For the web app (web.aiostreams.org) on a computer, add a second line. It loads `web.css` only on mouse-driven screens at least 1024px wide, so phones keep the stock look:
+
+```css
+@import url("https://iamslokker.github.io/aiostreams-css/web.css") (pointer: fine) and (min-width: 1024px);
+```
+
+`web.css` is generated from `aiostreams.css` (plus `web-extra.css`) by `tools/build-web.sh`, which a GitHub Action runs on every push. Do not edit it by hand.
+
 What it changes:
 
 - **TV home:** a single glass top bar with icons only, and the avatar alone at the top left. The hero follows the focused card, with one row at a time.

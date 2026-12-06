@@ -1,0 +1,22 @@
+name: Build web.css
+on:
+  push:
+    branches: [main]
+    paths: [aiostreams.css, web-extra.css, tools/build-web.sh]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tools/build-web.sh
+      - name: Commit web.css if it changed
+        run: |
+          if ! git diff --quiet -- web.css || [ -n "$(git status --porcelain -- web.css)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add web.css
+            git commit -m "Rebuild web.css from aiostreams.css"
+            git push
+          fi
