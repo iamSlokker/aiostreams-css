@@ -105,7 +105,7 @@ html[data-host=desktop]:not([data-tv]){
 [data-ui=hero-rows]{scroll-snap-type:y mandatory}
 }
 :is(html[data-tv],html[data-host=desktop]) [data-ui=item-page]{
-[data-ui=item-backdrop]{height:100vh!important;left:calc(100% - 100vw)!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=item-backdrop]{height:100vh!important;left:calc(100% - 100vw)!important;-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent)!important;mask-image:linear-gradient(to bottom,#000 62%,transparent)!important}
 [data-ui=backdrop-frame]{width:100%!important;-webkit-mask-image:none!important;mask-image:none!important}
 [data-ui=item-backdrop-shade][data-name=side]{display:block!important;background:linear-gradient(90deg,rgb(7 7 9/.92),rgb(7 7 9/.62) 32%,transparent 62%)!important}
 [data-ui=item-backdrop-shade][data-name=bottom]{height:55%!important}
