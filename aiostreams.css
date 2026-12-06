@@ -838,3 +838,11 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 [data-ui=item-actions]{order:8;align-self:flex-start;margin-top:14px!important}
 [data-ui=item-body]>:is(div,section):not([data-ui]),[data-ui=item-body]>[data-ui=section]:not([data-name=details]){margin-top:40px!important}
 }
+/* Long season lists (Grey's Anatomy has 24 pills) stay one scrolling line; the right edge fades so it is clear there are more, the pills are dark so they read over light art,
+   and the last pill gets room to scroll clear of the fade. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=item-page] [data-ui=media-row]:has([data-ui=season-poster]){
+.UI-Carousel__content{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 140px),transparent calc(100% - 10px));mask-image:linear-gradient(to right,#000 calc(100% - 140px),transparent calc(100% - 10px))}
+[data-ui=media-row-item]:last-child{padding-right:140px!important}
+[data-ui=season-poster]:not([aria-selected=true]){background:rgb(14 14 18/.62)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}
+[data-ui=season-poster]:not([aria-selected=true]):focus-visible{box-shadow:0 0 0 3px #070707,0 0 0 5px #fff}
+}
