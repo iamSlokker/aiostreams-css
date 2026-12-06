@@ -105,10 +105,10 @@ html[data-host=desktop]:not([data-tv]){
 [data-ui=hero-rows]{scroll-snap-type:y mandatory}
 }
 :is(html[data-tv],html[data-host=desktop]) [data-ui=item-page]{
-[data-ui=item-backdrop]{height:100vh!important}
-[data-ui=backdrop-frame]{width:72%!important;-webkit-mask-image:linear-gradient(to right,transparent,#000 42%)!important;mask-image:linear-gradient(to right,transparent,#000 42%)!important}
-[data-ui=item-backdrop-shade][data-name=side]{display:none!important}
-[data-ui=item-backdrop-shade][data-name=bottom]{height:40%!important}
+[data-ui=item-backdrop]{height:100vh!important;left:calc(100% - 100vw)!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=backdrop-frame]{width:100%!important;-webkit-mask-image:none!important;mask-image:none!important}
+[data-ui=item-backdrop-shade][data-name=side]{display:block!important;background:linear-gradient(90deg,rgb(7 7 9/.92),rgb(7 7 9/.62) 32%,transparent 62%)!important}
+[data-ui=item-backdrop-shade][data-name=bottom]{height:55%!important}
 }
 :is(html[data-tv],html[data-host=desktop]){
 [data-ui=item-trailer]>div:first-child>div:first-child{background:linear-gradient(to right,var(--background),transparent 55%)!important}
@@ -123,7 +123,7 @@ html[data-host=desktop]:not([data-tv]){
 :is(html[data-tv],html[data-host=desktop]):has([data-ui=item-page] [data-ui=item-trailer-hint][aria-hidden=false]){
 :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation:aio-imm-a 6.5s ease-in forwards!important}
 &:has([data-ui=item-page] :focus-visible:nth-child(even)) :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation-name:aio-imm-b!important}
-&:has([data-ui=item-header]:hover) :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation:none!important}
+&:has([data-ui=item-header]:hover,[data-ui=item-page] [data-row=cast]:hover,[data-ui=item-page] [data-ui=section][data-name=details]:hover) :is([data-ui=item-body],[data-ui=item-trailer-hint],[data-ui=page-background]){animation:none!important}
 }
 html[data-tv]:has([data-ui=item-page] [data-ui=item-trailer-hint][aria-hidden=false]){
 [data-ui=top-tabs]{animation:aio-imm-a 6.5s ease-in forwards!important}
@@ -138,10 +138,10 @@ html[data-tv] [data-ui=item-page] [data-ui=item-body] [data-ui=media-row-nav]{di
 [data-ui=item-header]>div:has(>[data-ui=item-heading]){display:flex!important;flex-direction:column;align-items:flex-start;gap:12px}
 [data-ui=item-header]>div:has(>[data-ui=item-heading])>*{margin:0!important}
 [data-ui=item-heading]>*{margin:0!important}
-[data-ui=item-poster],[data-ui=item-tagline]{display:none!important}
+[data-ui=item-poster]{display:none!important}
 [data-ui=item-logo]{max-height:100px!important;max-width:340px!important;order:1}
 [data-ui=item-meta]{order:2;font-size:14px;font-weight:600}
-[data-ui=item-meta] [data-ui=score]~[data-ui=score]~[data-ui=score]{display:none!important}
+[data-ui=item-meta] [data-ui=score]~[data-ui=score]~[data-ui=score]~[data-ui=score]{display:none!important}
 [data-ui=item-genres]{order:3;gap:0!important}
 [data-ui=item-genre]{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;font-size:14px!important;font-weight:600!important;color:#d6d6dc!important;height:auto!important}
 [data-ui=item-genre]+[data-ui=item-genre]::before{content:"\2022";margin:0 .55rem;color:#77777f}
@@ -154,7 +154,7 @@ html[data-tv] [data-ui=item-page] [data-ui=item-body] [data-ui=media-row-nav]{di
 [data-ui=item-action][data-name=trailer] .UI-Button__icon{margin:0!important;font-size:1.1rem}
 :is([data-ui=item-action],[data-ui=download-button]) svg{font-size:1.15rem}
 [data-ui=media-row]:has([data-ui=person-card]) [data-ui=media-row-item]:nth-child(n+7 of [data-ui=media-row-item]){display:none!important}
-[data-ui=item-body]>[data-ui=media-row]:has([data-ui=person-card])~[data-ui=media-row]:has([data-ui=person-card]),[data-ui=section][data-name=details]{display:none!important}
+[data-ui=item-body]>[data-ui=media-row]:has([data-ui=person-card])~[data-ui=media-row]:has([data-ui=person-card]){display:none!important}
 [data-ui=media-row]:has([data-ui=person-card]) [data-ui=media-row-item]{flex-basis:5.6rem!important}
 [data-ui=person-card-image]{width:3.6rem!important;height:3.6rem!important}
 :is([data-ui=person-card-name],[data-ui=person-card-role]){-webkit-line-clamp:1!important}
@@ -794,4 +794,47 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 &:hover .glass-surface:not([data-ui=top-tabs-end])::after{transition:opacity .2s 99999s,width .25s 99999s}
 &:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,opacity .2s ease .05s,visibility 0s!important}
 &:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) .glass-surface:not([data-ui=top-tabs-end])::after{opacity:0;width:0;transition:opacity .2s,width .25s}
+}
+
+/* Title page, layout T3 "cinema": the art fills the screen behind a dark left/bottom shade, and the info sits lower in one column:
+   big logo, tagline, meta + score pills, genres, overview, "Starring" and "Released" as text lines, then the buttons.
+   The header and its inner column are flattened (display:contents) so the cast row and the details join the same column and can be ordered. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=item-page]{
+[data-ui=item-body]{padding-top:16vh!important;gap:14px!important}
+[data-ui=item-header],[data-ui=item-header]>div:has(>[data-ui=item-heading]){display:contents!important}
+[data-ui=item-body]>*{order:20}
+[data-ui=item-logo]{order:1;max-height:14vh!important;max-width:min(30rem,36vw)!important;margin-bottom:6px!important}
+[data-ui=item-tagline]{order:2;display:block!important;font-size:17px!important;color:#c9c9d1!important}
+[data-ui=item-meta]{order:3;font-size:15px}
+[data-ui=item-genres]{order:4}
+[data-ui=overview]{order:5;font-size:15.5px!important;margin-top:4px!important}
+:is([data-ui=item-logo],[data-ui=item-tagline],[data-ui=item-meta],[data-ui=item-genres],[data-ui=overview]){align-self:flex-start;max-width:min(720px,56vw)}
+[data-ui=item-meta] [data-ui=meta-separator]:has(+[data-ui=score]){display:none!important}
+[data-ui=item-meta] [data-ui=score]{height:30px;padding:0 11px 0 8px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);gap:6px}
+/* Starring: the cast row as one line of names (first 4), no photos. */
+[data-ui=item-body]>[data-row=cast]{order:6;align-self:flex-start;max-width:min(720px,56vw);margin-top:6px!important}
+[data-row=cast] .UI-Carousel__root>div:first-child{display:none!important}
+[data-row=cast] .UI-Carousel__content{overflow:visible!important;margin:0!important;padding:0!important}
+[data-row=cast] .UI-Carousel__root{padding:0!important;margin:0!important}
+[data-row=cast] .UI-Carousel__innerContent{flex-wrap:wrap!important;margin:0!important;padding:0!important;transform:none!important;align-items:baseline;column-gap:.4em}
+[data-row=cast] .UI-Carousel__innerContent::before{content:"Starring";font-size:15px;font-weight:600;color:#ececf1;margin-right:.1em}
+[data-row=cast][data-row=cast][data-row=cast] [data-ui=media-row-item]{flex:none!important;flex-basis:auto!important;width:auto!important;max-width:none!important;min-width:0!important;padding:0!important;margin:0!important;white-space:nowrap}
+[data-row=cast] [data-ui=media-row-item]:nth-child(n+5 of [data-ui=media-row-item]){display:none!important}
+[data-row=cast] [data-ui=person-card]{display:inline!important;text-align:left!important;outline:none!important}
+[data-row=cast] :is([data-ui=person-card-image],[data-ui=person-card-role]){display:none!important}
+[data-row=cast] [data-ui=person-card-name]{display:inline!important;margin:0!important;font-size:15px!important;font-weight:400!important;color:#a9a9b2!important;-webkit-line-clamp:unset!important;border-radius:4px}
+[data-row=cast] [data-ui=media-row-item]:nth-child(-n+3 of [data-ui=media-row-item]):not(:nth-last-child(1 of [data-ui=media-row-item])) [data-ui=person-card-name]::after{content:","}
+[data-row=cast] [data-ui=person-card]:is(:hover,:focus-visible) [data-ui=person-card-name]{color:#fff!important;text-decoration:underline;text-underline-offset:3px}
+/* Released: the details section as one line, release date and country only. */
+[data-ui=section][data-name=details]{order:7;display:block!important;align-self:flex-start;max-width:min(720px,56vw)}
+[data-ui=section][data-name=details]>div:first-child{display:none!important}
+[data-ui=item-details]{display:flex!important;flex-wrap:wrap;gap:0 .4em!important;margin:0!important}
+[data-ui=item-detail]:not([data-name=released],[data-name=country]){display:none!important}
+[data-ui=item-detail]{display:flex!important;align-items:baseline;gap:.35em}
+[data-ui=item-detail]>dt{font-size:15px!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important;color:#ececf1!important}
+[data-ui=item-detail]>dd{margin:0!important;font-size:15px!important;color:#a9a9b2!important}
+[data-ui=item-detail][data-name=country]>dt{display:none!important}
+[data-ui=item-detail][data-name=released]~[data-ui=item-detail][data-name=country]::before{content:"\00b7";color:#a9a9b2;font-size:15px}
+[data-ui=item-actions]{order:8;align-self:flex-start;margin-top:14px!important}
+[data-ui=item-body]>:is(div,section):not([data-ui]),[data-ui=item-body]>[data-ui=section]:not([data-name=details]){margin-top:40px!important}
 }
