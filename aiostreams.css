@@ -859,3 +859,47 @@ html[data-tv] [data-ui=item-page] [data-ui=media-row]:has([data-ui=poster-card])
 &[data-style=bar]>div:not([aria-hidden]){background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 [data-ui=nav-item]>span+span{display:none!important}
 }
+/* PC with Settings > Interface > On wide screens = Sidebar: the side menu is redrawn as the same top bar as Top tabs mode - one glass pill at the
+   top centre (back, Home, Discover, Search, +, Settings, then the window buttons), the avatar alone at the top left, and the page given the same
+   top space and left margin as Top tabs mode. The menu becomes a sticky, full-width strip that takes no room (a fixed box could not be an anchor
+   for the window buttons, which come earlier in the page). The pill glass is body::after, stretched from the menu to the window buttons. */
+html[data-host=desktop][data-nav=sidebar]:not([data-tv]){
+--top-bar:calc(5.75rem + 2px);
+.appLayout.with-sidebar>.appLayout{padding-inline-start:0!important}
+[data-ui=shell] [class*="pt-[var(--top-bar"]{padding-inline-start:2.5rem!important}
+[data-ui=sidebar]{position:sticky!important;inset:0 auto auto 0!important;align-self:flex-start!important;width:100vw!important;min-width:100vw!important;margin-inline-end:-100vw!important;height:auto!important;padding-top:calc(1.5rem + 6px)!important;padding-inline-end:157px!important;display:flex!important;flex-direction:row!important;justify-content:center!important;z-index:50!important;background:none!important;border:0!important;pointer-events:none}
+.UI-AppSidebar__sidebar{anchor-name:--aio-side;pointer-events:auto;flex:none!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;width:auto!important;height:auto!important;overflow:visible!important;border:0!important;background:none!important;padding:0!important}
+.UI-AppSidebar__sidebar>div{display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;padding:0!important;margin:0!important;width:auto!important;height:auto!important}
+[data-ui=sidebar] nav.UI-VerticalMenu__root{display:flex!important;flex-direction:row!important;align-items:center!important;gap:0!important;padding:0!important;margin:0!important}
+[data-ui=sidebar-history]{order:-1;flex-direction:row!important;padding:0!important;width:auto!important;gap:0!important}
+[data-ui=sidebar-history]>span{display:none!important}
+[data-ui=sidebar-history] [data-name=back]{width:48px!important;height:48px!important;margin-inline:0 2px!important}
+/* the buttons: 2px margins make the 4px spacing, and an invisible ::before reaches into the margins so the pointer is always over a button */
+[data-ui=sidebar] .UI-VerticalMenu__item{width:auto!important;height:48px!important;padding-inline:1.1rem!important;margin-inline:2px!important;overflow:visible!important;border-radius:9999px!important;color:rgb(255 255 255/.8)!important;background:none!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
+[data-ui=sidebar] .UI-VerticalMenu__item::before{content:"";position:absolute;inset:0 -2px}
+[data-ui=sidebar] .UI-VerticalMenu__itemContent{padding:0!important;height:100%!important;width:auto!important;overflow:hidden}
+[data-ui=sidebar] .UI-VerticalMenu__itemIcon{color:inherit!important;font-size:1.5rem!important}
+[data-ui=sidebar] .UI-VerticalMenu__item[data-current=true]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=sidebar] .UI-VerticalMenu__item:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
+[data-ui=sidebar] .UI-VerticalMenu__item[data-current=true]:focus-visible{color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(0 0 0/.6),0 0 0 5px #fff!important}
+/* the side menu's hover tooltips (Top tabs mode has none) would pop over the bar, and under the pointer */
+[data-radix-popper-content-wrapper]:has(>[role=tooltip][data-side=right]){display:none!important}
+/* the avatar, alone at the top left */
+[data-ui=sidebar] [data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem!important;height:3.75rem!important;padding:0!important;margin:0!important;justify-content:center;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
+[data-ui=sidebar] [data-name=account]::before{content:none}
+[data-ui=sidebar] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
+/* window buttons follow the pill, after a thin divider */
+&:not(:has([data-ui=shell][inert])) [data-ui=window-controls]{left:calc(anchor(--aio-side right) + 4px)!important;right:auto!important;top:calc(1.5rem + 6px)!important;height:48px!important;anchor-name:--aio-wc}
+&:not(:has([data-ui=shell][inert])) [data-ui=window-controls]::before{content:"";width:1px;height:24px;margin-inline:4px;background:rgb(255 255 255/.15)}
+&:not(:has([data-ui=shell][inert])) body::after{content:"";position:fixed;z-index:49;pointer-events:none;left:calc(anchor(--aio-side left) - 7px);right:calc(anchor(--aio-wc right) - 7px);top:calc(anchor(--aio-side top) - 7px);bottom:calc(anchor(--aio-side bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+/* the +: the logo slot becomes the + after Search. Favourites, Calendar, Activity, Playlists, Watch together and Downloads fold behind it, open
+   when the mouse is on the + (or a key moves focus into the bar), stay open while the mouse is on the bar, and fold when it leaves. The
+   "on the bar" values differ a hair from the folded ones so leaving the bar always starts a fresh fold. */
+[data-ui=sidebar-logo]{order:1;width:29px!important;height:48px!important;margin:0!important;padding:0!important;flex:none;overflow:hidden;background:rgba(255,255,255,.55);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/22px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/22px no-repeat;transition:opacity .2s,width .25s}
+[data-ui=sidebar-logo]>*{display:none!important}
+[data-ui=sidebar] .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;padding-inline:0!important;margin-inline:0!important;opacity:0;visibility:hidden;transition:max-width .25s ease,padding .25s ease,margin .25s ease,opacity .2s ease,visibility 0s .25s!important}
+[data-ui=sidebar]:hover .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:.01px!important;padding-inline:.01px!important;margin-inline:.01px!important;opacity:.001;visibility:collapse;transition:max-width .25s ease 99999s,padding .25s ease 99999s,margin .25s ease 99999s,opacity .2s ease 99999s,visibility 0s 99999s!important}
+[data-ui=sidebar]:hover [data-ui=sidebar-logo]{width:28.99px!important;opacity:.999;transition:opacity .2s 99999s,width .25s 99999s}
+[data-ui=sidebar]:has([data-ui=sidebar-logo]:hover,.UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) .UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;margin-inline:2px!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,margin .25s ease,opacity .2s ease .05s,visibility 0s!important}
+[data-ui=sidebar]:has([data-ui=sidebar-logo]:hover,.UI-VerticalMenu__item:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=sidebar-logo]{opacity:0;width:0!important;transition:opacity .2s,width .25s}
+}
