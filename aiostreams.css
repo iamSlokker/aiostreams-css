@@ -852,9 +852,10 @@ html[data-tv] [data-ui=item-page] [data-ui=media-row]:has([data-ui=poster-card])
 /* Poster size setting: the app marks grids with data-size; medium keeps the sizes above */
 [data-ui=card-grid][data-size=small]{--aio-grid:.8}
 [data-ui=card-grid][data-size=large]{--aio-grid:1.25}
-/* Same top bar whatever Settings > Top bar says: Fade gets the pill's lighter gradient, Bar gets that gradient instead of its full-width strip. */
+/* Same top bar whatever Settings > Top bar and Tab names say: Fade gets the pill's lighter gradient, Bar gets that gradient instead of its full-width strip. Tab names are always hidden. */
 :is(html[data-tv][data-nav=tv-top],html[data-host=desktop][data-nav=top]) [data-ui=top-tabs]{
 &[data-style=fade]>div[aria-hidden]{background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)!important}
 &[data-style=bar]::before{content:"";position:absolute;inset-inline:0;top:0;height:180%;pointer-events:none;background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)}
 &[data-style=bar]>div:not([aria-hidden]){background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+[data-ui=nav-item]>span+span{display:none!important}
 }
