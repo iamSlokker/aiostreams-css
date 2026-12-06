@@ -1003,8 +1003,8 @@ html[data-tv][data-nav=tv-rail]{
 html[data-tv] [data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item]{flex-basis:144px!important;max-width:144px!important}
 
 /* Web app only (appended to web.css by tools/build-web.sh). The browser has no window buttons, so the Sidebar-as-top-bar pill does not leave
-   room for them and its glass ends at the menu itself. */
-html[data-host=browser][data-nav=sidebar]{
-[data-ui=sidebar]{padding-inline-end:0!important}
-&:not(:has([data-ui=shell][inert])) body::after{right:calc(anchor(--aio-side right) - 7px)}
+   room for them and its glass ends at the menu itself. Selectors repeat attributes to outrank the shared rules. */
+html[data-host=browser][data-host=browser][data-nav=sidebar]:not([data-tv]){
+[data-ui=sidebar][data-ui=sidebar]{padding-inline-end:0!important}
+&:not(:has([data-ui=shell][inert])) body::after{right:calc(anchor(--aio-side right) - 7px)!important}
 }
