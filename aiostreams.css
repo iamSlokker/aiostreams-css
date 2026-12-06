@@ -797,7 +797,7 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 }
 
 /* Title page, layout T3 "cinema": the art fills the screen behind a dark left/bottom shade, and the info sits lower in one column:
-   big logo, tagline, meta + score pills, genres, overview, "Starring" and "Released" as text lines, then the buttons.
+   big logo, tagline, meta + score pills, genres, overview, cast as photo pills, "Released" as a text line, then the buttons.
    The header and its inner column are flattened (display:contents) so the cast row and the details join the same column and can be ordered. */
 :is(html[data-tv],html[data-host=desktop]) [data-ui=item-page]{
 [data-ui=item-body]{padding-top:16vh!important;gap:14px!important}
@@ -811,20 +811,20 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 :is([data-ui=item-logo],[data-ui=item-tagline],[data-ui=item-meta],[data-ui=item-genres],[data-ui=overview]){align-self:flex-start;max-width:min(720px,56vw)}
 [data-ui=item-meta] [data-ui=meta-separator]:has(+[data-ui=score]){display:none!important}
 [data-ui=item-meta] [data-ui=score]{height:30px;padding:0 11px 0 8px;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);gap:6px}
-/* Starring: the cast row as one line of names (first 4), no photos. */
+/* Cast, layout T3c: the first 4 people as pills, a small round photo and the name. */
 [data-ui=item-body]>[data-row=cast]{order:6;align-self:flex-start;max-width:min(720px,56vw);margin-top:6px!important}
 [data-row=cast] .UI-Carousel__root>div:first-child{display:none!important}
 [data-row=cast] .UI-Carousel__content{overflow:visible!important;margin:0!important;padding:0!important}
 [data-row=cast] .UI-Carousel__root{padding:0!important;margin:0!important}
-[data-row=cast] .UI-Carousel__innerContent{flex-wrap:wrap!important;margin:0!important;padding:0!important;transform:none!important;align-items:baseline;column-gap:.4em}
-[data-row=cast] .UI-Carousel__innerContent::before{content:"Starring";font-size:15px;font-weight:600;color:#ececf1;margin-right:.1em}
+[data-row=cast] .UI-Carousel__innerContent{flex-wrap:wrap!important;margin:0!important;padding:0!important;transform:none!important;align-items:center;gap:10px!important}
 [data-row=cast][data-row=cast][data-row=cast] [data-ui=media-row-item]{flex:none!important;flex-basis:auto!important;width:auto!important;max-width:none!important;min-width:0!important;padding:0!important;margin:0!important;white-space:nowrap}
 [data-row=cast] [data-ui=media-row-item]:nth-child(n+5 of [data-ui=media-row-item]){display:none!important}
-[data-row=cast] [data-ui=person-card]{display:inline!important;text-align:left!important;outline:none!important}
-[data-row=cast] :is([data-ui=person-card-image],[data-ui=person-card-role]){display:none!important}
-[data-row=cast] [data-ui=person-card-name]{display:inline!important;margin:0!important;font-size:15px!important;font-weight:400!important;color:#a9a9b2!important;-webkit-line-clamp:unset!important;border-radius:4px}
-[data-row=cast] [data-ui=media-row-item]:nth-child(-n+3 of [data-ui=media-row-item]):not(:nth-last-child(1 of [data-ui=media-row-item])) [data-ui=person-card-name]::after{content:","}
-[data-row=cast] [data-ui=person-card]:is(:hover,:focus-visible) [data-ui=person-card-name]{color:#fff!important;text-decoration:underline;text-underline-offset:3px}
+[data-row=cast] [data-ui=person-card]{display:flex!important;align-items:center;gap:9px;height:40px;padding:0 14px 0 4px!important;box-sizing:border-box;border-radius:999px;background:rgb(255 255 255/.08);border:1px solid rgb(255 255 255/.12);text-align:left!important;outline:none!important;transition:background-color .15s,box-shadow .15s}
+[data-row=cast] [data-ui=person-card-image]{width:32px!important;height:32px!important;margin:0!important;flex:none;border-radius:50%!important;box-shadow:none!important;--tw-ring-color:transparent!important}
+[data-row=cast] [data-ui=person-card-role]{display:none!important}
+[data-row=cast] [data-ui=person-card-name]{margin:0!important;font-size:14px!important;font-weight:600!important;color:#fff!important;-webkit-line-clamp:unset!important}
+[data-row=cast] [data-ui=person-card]:hover{background:rgb(255 255 255/.16)}
+[data-row=cast] [data-ui=person-card]:focus-visible{background:rgb(255 255 255/.16);box-shadow:0 0 0 2px #070707,0 0 0 4px #fff}
 /* Released: the details section as one line, release date and country only. */
 [data-ui=section][data-name=details]{order:7;display:block!important;align-self:flex-start;max-width:min(720px,56vw)}
 [data-ui=section][data-name=details]>div:first-child{display:none!important}
