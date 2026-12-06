@@ -61,6 +61,7 @@ html[data-host=desktop]:not([data-tv]){
 [data-ui=home-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
 [data-ui=home-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
 [data-ui=home-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
+[data-ui=hero-backdrop]{animation-duration:.01s!important;transition-duration:.01s!important}
 &[data-nav=top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
