@@ -996,3 +996,6 @@ html[data-tv][data-nav=tv-rail]{
 [data-ui=hero-corner]::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%),linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)}
 [data-ui=tv-rail]:not([data-shape]):has(>div:only-child):focus-within::before{content:"";position:fixed;inset:0 auto 0 0;width:36rem;z-index:-10;pointer-events:none;background:linear-gradient(to right,#000,rgb(0 0 0/.85),transparent)}
 }
+/* TV home poster rows: the app sizes them from the room left under the hero, so they changed with Navigation style and Hero. Pinned to the
+   size they have with Top tabs + Follows the selected card (136x204 posters at the TV's 1280x720). */
+html[data-tv] [data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item]{flex-basis:144px!important;max-width:144px!important}
