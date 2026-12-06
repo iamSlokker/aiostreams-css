@@ -932,3 +932,15 @@ div:has(>[data-ui=hero]){padding-bottom:0!important}
 [data-art-glass] :is(.UI-Popover__root,.UI-DropdownMenu__root,.UI-DropdownMenu__subContent,.UI-ContextMenu__root,.UI-Drawer__content){background-color:var(--background)!important}
 [data-art-glass] :is(.UI-Select__content,.UI-Modal__content,.UI-Command__root,.UI-Select__scrollButton){background-color:var(--paper)!important}
 [data-art-glass] .UI-Tooltip__root{background-color:rgb(var(--color-gray-900))!important}
+/* Settings > Browsing > Episode layout = List: on a title page the episodes show as the same single row of cards as Row (the separate
+   All episodes page keeps its grid). The row scrolls sideways; on the PC a slim scrollbar shows, as the mouse wheel cannot scroll it sideways. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=item-page] [data-ui=episode-list]{
+display:flex!important;flex-wrap:nowrap!important;gap:0!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scroll-padding-inline:30px;margin:-24px -40px -24px -30px!important;padding:24px 40px 24px 30px!important;scrollbar-width:none;
+&>div{flex:0 0 280px;min-width:0;margin-right:16px;scroll-snap-align:start}
+[data-ui=episode-list-item]{display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important;background:none!important;grid-template-columns:none!important}
+[data-ui=episode-image]{width:100%!important}
+[data-ui=episode-synopsis]{grid-column:auto!important}
+[data-ui=episode-title]>span{display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+[data-ui=episode-head],[data-ui=episode-synopsis]{align-self:stretch!important;min-width:0}
+}
+html[data-host=desktop]:not([data-tv]) [data-ui=item-page] [data-ui=episode-list]{scrollbar-width:thin;scrollbar-color:rgb(255 255 255/.22) transparent}
