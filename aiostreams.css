@@ -160,7 +160,7 @@ html[data-tv] [data-ui=item-page] [data-ui=item-body] [data-ui=media-row-nav]{di
 :is([data-ui=person-card-name],[data-ui=person-card-role]){-webkit-line-clamp:1!important}
 [data-ui=person-card-name]{margin-top:.35rem!important}
 [data-ui=media-row-title]{font-size:1.05rem!important}
-[data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item]{flex:0 0 7.6rem!important;max-width:7.6rem!important}
+[data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item]{flex:0 0 calc((100vw - 4.5rem)/8)!important;max-width:none!important}
 [data-ui=poster-card-text]{display:none!important}
 [data-ui=section][data-name=episodes]>*{margin-top:0!important}
 [data-ui=season-poster]>:not([data-ui=season-name]):not([data-ui=season-indicator]){display:none!important}
