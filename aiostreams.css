@@ -1,5 +1,5 @@
 html[data-tv]{
-&[data-nav=tv-top] [data-ui=top-tabs] .glass-surface{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item]{transform:none!important;padding-inline:1.1rem!important;color:rgb(255 255 255/.8)!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item]:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
@@ -29,22 +29,22 @@ html[data-tv]{
 [data-ui=hero-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
 [data-ui=hero-backdrop]{animation-duration:.01s!important;transition-duration:.01s!important}
 [data-ui=hero-art] [data-ui=backdrop-frame]{-webkit-mask-image:none!important;mask-image:none!important}
-&[data-nav=tv-top] [data-ui=top-tabs][data-style=pill]>div{display:flex!important;justify-content:center!important;gap:0!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
-&[data-nav=tv-top] [data-ui=top-tabs] .glass-surface:not([data-ui=top-tabs-end]){border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
-&[data-nav=tv-top] [data-ui=top-tabs] .glass-surface[data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
+&[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-end][data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
 /* The bar stays full width: the app measures it and moves tab buttons that do not fit into the avatar menu. The single glass pill is drawn behind the buttons with anchor positioning. */
-&[data-nav=tv-top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
-&[data-nav=tv-top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=top-tabs-end]{anchor-name:--aio-bar-end}
-&[data-nav=tv-top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
-&[data-nav=tv-top] [data-ui=top-tabs] .glass-surface.glass-surface{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem;height:3.75rem;padding:0!important;justify-content:center;border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
 }
 html[data-host=desktop]:not([data-tv]){
 [data-ui=media-row][data-shape=poster] [data-ui=media-row-item]{flex:0 0 15rem!important;max-width:15rem!important}
 [data-ui=card-grid][data-shape=poster]{grid-template-columns:repeat(auto-fill,minmax(calc(15rem*var(--aio-grid,1)),1fr))!important}
-&[data-nav=top] [data-ui=top-tabs] .glass-surface{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6)!important;border:1px solid rgb(255 255 255/.22)!important;border-radius:9999px!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item]{transform:none!important;padding-inline:1.1rem!important;color:rgb(255 255 255/.8)!important;transition:background-color .15s,color .15s,box-shadow .15s!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][aria-current=page]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item]:focus-visible{outline:none!important;color:#fff!important;box-shadow:0 0 0 3px #fff!important}
@@ -61,20 +61,20 @@ html[data-host=desktop]:not([data-tv]){
 [data-ui=hero-rows] [data-ui=wide-card-subtitle]{color:#d6d6dc!important}
 [data-ui=hero-rows] [data-ui=wide-card-meta]{color:#fff!important;font-weight:600;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:5px;text-shadow:none}
 [data-ui=hero-rows] [data-ui=media-row][data-shape]{--poster-text:2.25rem!important}
-&[data-nav=top] [data-ui=top-tabs][data-style=pill]>div{display:flex!important;justify-content:center!important;gap:0!important}
+&[data-nav=top] [data-ui=top-tabs]>div{display:flex!important;justify-content:center!important;gap:0!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=brand-logo]{display:none!important}
-&[data-nav=top] [data-ui=top-tabs] .glass-surface:not([data-ui=top-tabs-end]){border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
-&[data-nav=top] [data-ui=top-tabs] .glass-surface[data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-pages][data-ui=top-tabs-pages]{border-top-right-radius:0!important;border-bottom-right-radius:0!important;border-right:0!important;padding-right:2px!important}
+&[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-end][data-ui=top-tabs-end]{border-top-left-radius:0!important;border-bottom-left-radius:0!important;border-left:0!important;padding-left:2px!important}
 /* The bar stays full width: the app measures it and moves tab buttons that do not fit into the avatar menu. The single glass pill is drawn behind the buttons with anchor positioning. */
-&[data-nav=top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
-&[data-nav=top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden]){width:auto!important;margin:1.5rem 0 0!important;padding:6px!important;gap:4px!important}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden])>:first-child{anchor-name:--aio-bar-start}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=top-tabs-end]{anchor-name:--aio-bar-end}
-&[data-nav=top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
-&[data-nav=top] [data-ui=top-tabs] .glass-surface.glass-surface{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden])::before{content:"";position:absolute;z-index:-1;pointer-events:none;left:calc(anchor(--aio-bar-start left) - 7px);right:calc(anchor(--aio-bar-end right) - 7px);top:calc(anchor(--aio-bar-end top) - 7px);bottom:calc(anchor(--aio-bar-end bottom) - 7px);border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),inset 0 -1px 0 rgb(255 255 255/.06),0 10px 30px -10px rgb(0 0 0/.7)}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account]{position:fixed!important;left:2.5rem;top:1.5rem;width:3.75rem;height:3.75rem;padding:0!important;justify-content:center;border-radius:9999px;border:1px solid rgb(255 255 255/.22);background:linear-gradient(180deg,rgb(255 255 255/.16),rgb(255 255 255/.05)),rgb(16 16 22/.6);box-shadow:inset 0 1px 0 rgb(255 255 255/.35),0 10px 30px -10px rgb(0 0 0/.7)}
 [data-ui=hero-art] [data-ui=backdrop-frame]{-webkit-mask-image:none!important;mask-image:none!important}
-&[data-nav=top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden]){position:static!important}
-&[data-nav=top] [data-ui=top-tabs] .glass-surface.glass-surface.glass-surface{position:static!important}
+&[data-nav=top] [data-ui=top-tabs]>div:not([aria-hidden]){position:static!important}
+&[data-nav=top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){position:static!important}
 &[data-nav=top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account][data-name]{position:absolute!important}
 [data-ui=hero-shade]:not(:last-child){-webkit-mask-image:none!important;mask-image:none!important;background:linear-gradient(90deg,rgb(7 7 7/.92),rgb(7 7 7/.6) 35%,transparent 70%)!important}
 [data-ui=hero-shade]:last-child{-webkit-mask-image:none!important;mask-image:none!important;height:100%!important;background:linear-gradient(0deg,rgb(7 7 7/.7),rgb(7 7 7/.25) 40%,transparent 65%)!important}
@@ -83,8 +83,8 @@ html[data-host=desktop]:not([data-tv]){
 &[data-nav=top] [data-ui=top-tabs] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
 }
 html[data-tv]{
-&[data-nav=tv-top] [data-ui=top-tabs][data-style=pill]>div:not([aria-hidden]){position:static!important}
-&[data-nav=tv-top] [data-ui=top-tabs] .glass-surface.glass-surface.glass-surface{position:static!important}
+&[data-nav=tv-top] [data-ui=top-tabs]>div:not([aria-hidden]){position:static!important}
+&[data-nav=tv-top] [data-ui=top-tabs] :is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]):is([data-ui=top-tabs-pages],[data-ui=top-tabs-end]){position:static!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-ui=nav-item][data-name=account][data-name]{position:absolute!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-name=account]>span:first-child{width:auto!important}
 &[data-nav=tv-top] [data-ui=top-tabs] [data-name=account] [data-ui=avatar]{width:3.1rem!important;height:3.1rem!important}
@@ -637,8 +637,8 @@ div:has(>[data-ui=party-code])>div{grid-row:1/span 2;grid-column:1;width:120px!i
 :is(html[data-tv],html[data-host=desktop]) [data-ui=top-tabs]{
 [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;min-width:0!important;padding-inline:0!important;margin-inline:0!important;opacity:0;visibility:hidden;overflow:hidden;transition:max-width .25s ease,padding .25s ease,opacity .2s ease,visibility 0s .25s!important}
 &:is(:focus-within,:hover) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,opacity .2s ease .05s,visibility 0s!important}
-.glass-surface:not([data-ui=top-tabs-end])::after{content:"";align-self:center;flex:none;width:25px;height:40px;transform:translateX(-4px);background:rgba(255,255,255,.55);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;transition:opacity .2s,width .25s}
-&:is(:focus-within,:hover) .glass-surface:not([data-ui=top-tabs-end])::after{opacity:0;width:0}
+[data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{content:"";align-self:center;flex:none;width:25px;height:40px;transform:translateX(-4px);background:rgba(255,255,255,.55);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/18px no-repeat;transition:opacity .2s,width .25s}
+&:is(:focus-within,:hover) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:0;width:0}
 }
 /* Player Episodes and Chapters, layout EP2/CH2: the right-hand drawers become a strip along the bottom - a title row (with the season pills) above
    one row of wide stills that scrolls sideways; the video stays visible above, the playing item gets a white tag, the focused still a white ring. */
@@ -789,10 +789,10 @@ html[data-host=desktop]:not([data-tv]) [data-ui=top-tabs]{
 [data-ui=brand-logo][data-ui=brand-logo][data-ui=brand-logo]{display:block!important;position:absolute!important;z-index:2;opacity:0;cursor:default;left:auto!important;right:calc(anchor(--aio-tabs right) + 8px)!important;top:calc(anchor(--aio-tabs top) + 10px)!important;width:22px!important;height:28px!important}
 &:is(:hover,:focus-within) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:0!important;padding-inline:0!important;opacity:0;visibility:hidden}
 &:hover [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){transition:max-width .25s ease 99999s,padding .25s ease 99999s,opacity .2s ease 99999s,visibility 0s 99999s!important}
-&:is(:hover,:focus-within) .glass-surface:not([data-ui=top-tabs-end])::after{opacity:1;width:25px}
-&:hover .glass-surface:not([data-ui=top-tabs-end])::after{transition:opacity .2s 99999s,width .25s 99999s}
+&:is(:hover,:focus-within) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:1;width:25px}
+&:hover [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{transition:opacity .2s 99999s,width .25s 99999s}
 &:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=nav-item][data-ui=nav-item][data-ui=nav-item][data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]){max-width:90px!important;padding-inline:1.1rem!important;opacity:1;visibility:visible;transition:max-width .25s ease,padding .25s ease,opacity .2s ease .05s,visibility 0s!important}
-&:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) .glass-surface:not([data-ui=top-tabs-end])::after{opacity:0;width:0;transition:opacity .2s,width .25s}
+&:has([data-ui=brand-logo]:hover,[data-ui=top-tabs-pages] [data-ui=nav-item]:is([data-name=favourites],[data-name=calendar],[data-name=activity],[data-name=playlists],[data-name=party],[data-name=downloads]):hover,:focus-visible) [data-ui=top-tabs-pages][data-ui=top-tabs-pages]::after{opacity:0;width:0;transition:opacity .2s,width .25s}
 }
 
 /* Title page, layout T3 "cinema": the art fills the screen behind a dark left/bottom shade, and the info sits lower in one column:
@@ -852,3 +852,9 @@ html[data-tv] [data-ui=item-page] [data-ui=media-row]:has([data-ui=poster-card])
 /* Poster size setting: the app marks grids with data-size; medium keeps the sizes above */
 [data-ui=card-grid][data-size=small]{--aio-grid:.8}
 [data-ui=card-grid][data-size=large]{--aio-grid:1.25}
+/* Same top bar whatever Settings > Top bar says: Fade gets the pill's lighter gradient, Bar gets that gradient instead of its full-width strip. */
+:is(html[data-tv][data-nav=tv-top],html[data-host=desktop][data-nav=top]) [data-ui=top-tabs]{
+&[data-style=fade]>div[aria-hidden]{background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)!important}
+&[data-style=bar]::before{content:"";position:absolute;inset-inline:0;top:0;height:180%;pointer-events:none;background-image:linear-gradient(to bottom,rgb(0 0 0/.5),transparent)}
+&[data-style=bar]>div:not([aria-hidden]){background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+}
