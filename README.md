@@ -10,10 +10,10 @@ The account's Custom CSS holds a single line that loads this file:
 
 This file is not limited by the 20,000-character cap on the account's Custom CSS.
 
-For the web app (web.aiostreams.org) on a computer, add a second line. It loads `web.css` only on mouse-driven screens at least 1024px wide, so phones keep the stock look:
+For the web app (web.aiostreams.org) on a computer, add a second line. `web.css` only applies on mouse-driven screens at least 1024px wide, so phone browsers keep the stock look, and TVs and the desktop app ignore it, so the same two lines can go everywhere:
 
 ```css
-@import url("https://iamslokker.github.io/aiostreams-css/web.css") (pointer: fine) and (min-width: 1024px);
+@import url("https://iamslokker.github.io/aiostreams-css/web.css");
 ```
 
 `web.css` is generated from `aiostreams.css` (plus `web-extra.css`) by `tools/build-web.sh`, which a GitHub Action runs on every push. Do not edit it by hand.
