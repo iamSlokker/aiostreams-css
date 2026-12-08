@@ -1245,3 +1245,20 @@ html[data-host=browser]:not([data-tv]) [data-ui=media-row][data-shape=wide] [dat
 @media (pointer: fine) and (min-width: 1024px){
 html[data-host=browser]:not([data-tv]) [data-ui=media-row]:has([data-ui=media-row-nav] button:first-child:disabled) .UI-Carousel__content.UI-Carousel__content{padding-left:31px!important;margin-left:-37px!important}
 }
+
+/* Cards in rows: the white ring and soft glow are drawn just inside the picture (over it) instead of around it. A row has only its 8px gap
+   to the next card, so a glow outside was cut in a hard line at the row's edges; inside, nothing can clip it. The lift shadow is kept tight
+   (negative spread) for the same reason. Grids keep the outside ring. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=media-row] [data-focus=own]:is(:focus-visible,:hover) [data-focus-frame][data-focus-frame]{box-shadow:0 18px 24px -18px rgb(0 0 0/.75)!important}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=media-row] [data-focus-frame][data-focus-frame]::before{box-shadow:inset 0 0 0 2px rgb(255 255 255/.95),inset 0 0 26px rgb(255 255 255/.2)}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]) [data-ui=media-row] [data-focus=own]:is(:focus-visible,:hover) [data-focus-frame][data-focus-frame]{box-shadow:0 18px 24px -18px rgb(0 0 0/.75)!important}
+html[data-host=browser]:not([data-tv]) [data-ui=media-row] [data-focus-frame][data-focus-frame]::before{box-shadow:inset 0 0 0 2px rgb(255 255 255/.95),inset 0 0 26px rgb(255 255 255/.2)}
+}
+/* Player Episodes / Chapters strips: the strip is cut 6px outside its whole cards (so no next card peeks in), which also cut the focused still's
+   outer glow; the focus ring is drawn inside the still instead. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=dialog]:is([data-name=episodes],[data-name=chapters]) :is([data-ui=player-episode]:focus-visible [data-ui=episode-image],[data-ui=player-chapter]:focus-visible [data-ui=player-chapter-image])[data-ui]{box-shadow:none!important;outline:2px solid #fff!important;outline-offset:-2px!important}
+/* TV home: with 3 whole wide cards a row (227px tall at 1280x720) the row no longer fit its 296px slot and the cards' bottom edge went 2px
+   under the screen; less padding below the row gives it room again. */
+html[data-tv] [data-ui=hero-rows][data-ui=hero-rows] [data-ui=media-row][data-ui=media-row]{padding-bottom:12px!important}
+html[data-tv] [data-ui=hero-rows] [data-ui=home-rows][data-ui=home-rows]{padding-top:0!important}
