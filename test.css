@@ -49,7 +49,9 @@
 [data-ui=season-poster][data-ui=season-poster]:focus-visible{box-shadow:0 0 0 2px #fff!important}
 [data-ui=season-summary]{margin-top:22px!important;font-size:15px!important}
 /* Episodes: four stills across the row, the number and title, date and runtime, then the first two lines of the synopsis. */
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 40px) / 4)!important;max-width:none!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
+/* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
+[data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -156,7 +158,9 @@ html[data-host=browser]:not([data-tv]){
 [data-ui=season-poster][data-ui=season-poster]:focus-visible{box-shadow:0 0 0 2px #fff!important}
 [data-ui=season-summary]{margin-top:22px!important;font-size:15px!important}
 /* Episodes: four stills across the row, the number and title, date and runtime, then the first two lines of the synopsis. */
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 40px) / 4)!important;max-width:none!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
+/* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
+[data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -235,7 +239,7 @@ html[data-tv] [data-ui=item-page][data-ui=item-page]{
 :is([data-ui=item-action]:not([data-name=play]),[data-ui=download-button])[data-ui][data-ui]{width:48px!important;height:48px!important}
 [data-ui=item-body]>[data-ui=section][data-name=episodes][data-name=episodes]{margin-top:70px!important}
 [data-ui=season-poster][data-ui=season-poster][data-ui=season-poster][data-ui=season-poster]{height:40px!important;padding:0 16px!important}
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 40px) / 4)!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important}
 [data-row=cast][data-row=cast] [data-ui=person-card][data-ui=person-card]{width:110px}
 [data-row=cast][data-row=cast] [data-ui=person-card-image][data-ui=person-card-image]{width:110px!important;height:110px!important}
 }
