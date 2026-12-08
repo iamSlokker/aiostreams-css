@@ -1235,7 +1235,7 @@ html[data-host=browser]:not([data-tv]) :is([data-ui=top-tabs],[data-ui=sidebar])
 
 /* Wide cards (Continue watching, Next up) grow less on focus: at 1.03 a 610px card spread 9px each way, past the row's 8px edge room (its
    ring was cut on the left) and over the next card. 1.012 is under 4px each way, inside half the 8px gap. */
-:is(html[data-tv],html[data-host=desktop]) [data-ui=media-row][data-shape=wide] [data-focus=own][data-focus=own]:focus-visible:has(>[data-focus-frame]){transform:scale(1.012)}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=media-row][data-shape=wide] [data-focus=own][data-focus=own]:is(:focus-visible,:hover):has(>[data-focus-frame]){transform:scale(1.012)}
 @media (pointer: fine) and (min-width: 1024px){
-html[data-host=browser]:not([data-tv]) [data-ui=media-row][data-shape=wide] [data-focus=own][data-focus=own]:focus-visible:has(>[data-focus-frame]){transform:scale(1.012)}
+html[data-host=browser]:not([data-tv]) [data-ui=media-row][data-shape=wide] [data-focus=own][data-focus=own]:is(:focus-visible,:hover):has(>[data-focus-frame]){transform:scale(1.012)}
 }
