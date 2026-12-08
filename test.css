@@ -1067,3 +1067,23 @@ html[data-tv] [data-ui=next-episode-card][data-ui=next-episode-card]{width:380px
 &[data-visible] [data-ui=skip-segment][data-ui=skip-segment]{bottom:190px!important}
 [data-ui=skip-segment][data-ui=skip-segment] .UI-Button__root{height:52px!important;padding:0 24px!important;gap:10px;font-size:17px!important;box-shadow:0 14px 34px -8px rgb(0 0 0/.6)!important}
 }
+
+/* Still watching W1: the side layout kept, the question bigger (56px) with 12px buttons; the next episode's still sits in our glass card
+   with the app's "Up next: ..." line on a dark fade at its foot (like the Up next card). */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=still-watching][data-ui=still-watching]{
+>div{isolation:isolate}
+>div:has(>[data-ui=still-watching-image]){grid-template-columns:minmax(0,520px) minmax(0,600px)!important}
+>div:has(>[data-ui=still-watching-image])>div:not(:last-child){display:contents!important}
+>div>div:not(:last-child)::before{content:none!important}
+>div>div:not(:last-child)>p:first-child::before{content:"STILL THERE?";display:block;margin-bottom:14px;font-size:13px;font-weight:700;letter-spacing:.14em;color:#c9c9d1}
+>div>div:not(:last-child)>p:first-child{font-size:56px!important;font-weight:700!important;line-height:1.08!important}
+>div:has(>[data-ui=still-watching-image])>div:not(:last-child)>p:first-child{grid-area:1/1;align-self:end}
+>div:has(>[data-ui=still-watching-image])>div:last-child{grid-area:2/1;margin-top:6px!important}
+[data-ui=still-watching-image][data-ui=still-watching-image]{grid-area:1/2/3/3;border-radius:12px!important;box-shadow:none!important}
+>div:has(>[data-ui=still-watching-image])::after{content:""!important;grid-area:1/2/3/3!important;align-self:stretch!important;justify-self:stretch!important;margin:-8px!important;padding:0!important;z-index:-1!important;border-radius:19px!important;background:rgb(14 14 18/.55)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 30px 70px -12px rgb(0 0 0/.7)!important}
+>div:has(>[data-ui=still-watching-image])>div:not(:last-child)>p:last-child{grid-area:1/2/3/3;align-self:end;z-index:1;margin:0!important;padding:80px 22px 18px;border-radius:0 0 12px 12px;background:linear-gradient(to top,rgb(0 0 0/.88),rgb(0 0 0/.45) 55%,transparent);font-size:26px!important;font-weight:700!important;line-height:1.2;color:#fff!important}
+[data-ui=still-watching-action][data-ui=still-watching-action]{height:52px!important;padding:0 26px!important;border-radius:12px!important;font-size:17px!important}
+[data-ui=still-watching-action][data-ui=still-watching-action]:not([data-name=continue]){border:0!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+}
+html[data-tv] [data-ui=still-watching][data-ui=still-watching]>div:has(>[data-ui=still-watching-image])::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(14 14 18/.85)!important}
+html[data-tv] [data-ui=still-watching][data-ui=still-watching]>div>div:not(:last-child)>p:first-child{font-size:44px!important}
