@@ -1124,3 +1124,17 @@ html[data-tv] [data-ui=player-stats][data-ui=player-stats]{top:96px!important;wi
 >dt{padding-top:8px;font-size:11px}
 >dd{font-size:14px}
 }
+
+/* Player pop-ups O1: the hold-for-2x bubble (level with the clock) and the short notices under it become 48px glass chips with 12px corners;
+   the seek amount in the middle becomes a glass panel (19px) with a 44px number. */
+:is(html[data-tv],html[data-host=desktop]){
+[data-ui=player-held-speed][data-ui=player-held-speed]{top:36px!important}
+[data-ui=player-notice][data-ui=player-notice]{top:100px!important}
+:is([data-ui=player-held-speed],[data-ui=player-notice])>span{display:flex;align-items:center;gap:10px!important;height:48px;padding:0 20px!important;border-radius:12px!important;font-size:17px!important;font-weight:600!important;color:#fff;background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-ui=player-held-speed]>span{font-weight:700!important}
+[data-ui=player-held-speed]>span>svg{width:20px;height:20px}
+[data-ui=player-scrub]>div{gap:6px!important;padding:20px 36px!important;border-radius:19px!important;background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 24px 60px -12px rgb(0 0 0/.8)}
+[data-ui=player-scrub]>div>span:first-child{font-size:44px!important;font-weight:700!important;line-height:1.1}
+[data-ui=player-scrub]>div>span:last-child{font-size:16px!important;color:#c9c9d2!important}
+}
+html[data-tv] :is([data-ui=player-held-speed]>span,[data-ui=player-notice]>span,[data-ui=player-scrub]>div){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(14 14 18/.85)!important}
