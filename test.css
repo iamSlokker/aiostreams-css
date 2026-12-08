@@ -1,2 +1,8 @@
 /* Test bed for work in progress (TV Rail navigation, TV Hero modes). Loaded after aiostreams.css by a second @import in the
    account Custom CSS while testing; finished rules move into aiostreams.css and this file goes back to empty. */
+
+/* Continue watching and Next up: the wide cards are as tall as the posters (still 16:9). Poster items are 15rem on the
+   desktop and 144px on TV home, each with a .5rem start padding; a 16:9 card of the poster's height is 8/3 its width. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=home-rows]{--aio-poster-item:15rem}
+html[data-tv] [data-ui=home-rows]{--aio-poster-item:144px}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=home-rows] [data-ui=media-row]:is([data-row=resume],[data-row=next-up]) [data-ui=media-row-item]{flex:0 0 calc((var(--aio-poster-item) - .5rem)*8/3 + .5rem)!important;max-width:none!important}
