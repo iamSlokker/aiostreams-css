@@ -52,6 +52,9 @@
 [data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
 /* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
 [data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+/* More like this: ten posters fill the row exactly (seven on TV) and the row clips the same way, so no part-poster peeks in at the end */
+[data-row=similar] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 10)!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -163,6 +166,9 @@ html[data-host=browser]:not([data-tv]){
 [data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
 /* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
 [data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+/* More like this: ten posters fill the row exactly (seven on TV) and the row clips the same way, so no part-poster peeks in at the end */
+[data-row=similar] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 10)!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -244,6 +250,7 @@ html[data-tv] [data-ui=item-page][data-ui=item-page]{
 [data-ui=item-body]>[data-ui=section][data-name=episodes][data-name=episodes]{margin-top:70px!important}
 [data-ui=season-poster][data-ui=season-poster][data-ui=season-poster][data-ui=season-poster]{height:40px!important;padding:0 16px!important}
 [data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 7)!important}
 [data-row=cast][data-row=cast] [data-ui=person-card][data-ui=person-card]{width:110px}
 [data-row=cast][data-row=cast] [data-ui=person-card-image][data-ui=person-card-image]{width:110px!important;height:110px!important}
 }
