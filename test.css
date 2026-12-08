@@ -1107,3 +1107,20 @@ html[data-tv] [data-ui=pause-screen][data-ui=pause-screen]{
 [data-ui=pause-episode-title]{font-size:26px!important}
 [data-ui=pause-overview][data-ui=pause-overview]{font-size:16px!important}
 }
+
+/* Statistics S1: our glass panel on the 64px edge with a "Statistics" title; small grey uppercase labels and the values in plain 16px white
+   (not the typewriter font), thin lines between the rows. The SHIELD draws this one; the PC's built-in mpv draws its own on the video. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-stats][data-ui=player-stats]{
+left:64px!important;inset-inline-start:64px!important;top:110px!important;width:600px;max-width:calc(100vw - 128px)!important;grid-template-columns:120px minmax(0,1fr)!important;column-gap:0!important;padding:20px 24px 14px!important;border-radius:19px!important;
+background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 24px 60px -12px rgb(0 0 0/.8);font-family:inherit!important;line-height:1.4!important;
+&::before{content:"Statistics";grid-column:1/-1;margin-bottom:10px;font-size:20px;font-weight:700;color:#fff}
+>dt,>dd{margin:0;padding:9px 0;border-top:1px solid rgb(255 255 255/.08)}
+>dt{padding-top:12px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9a9aa6!important}
+>dd{font-size:16px;color:#fff;font-variant-numeric:tabular-nums}
+}
+html[data-tv] [data-ui=player-stats][data-ui=player-stats]{top:96px!important;width:560px;max-height:calc(100vh - 130px);overflow:hidden;padding:16px 22px 10px!important;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(14 14 18/.88)!important;
+&::before{margin-bottom:6px;font-size:18px}
+>dt,>dd{padding:6px 0}
+>dt{padding-top:8px;font-size:11px}
+>dd{font-size:14px}
+}
