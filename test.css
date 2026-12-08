@@ -254,3 +254,46 @@ html[data-tv] [data-ui=item-page][data-ui=item-page]{
 [data-row=cast][data-row=cast] [data-ui=person-card][data-ui=person-card]{width:110px}
 [data-row=cast][data-row=cast] [data-ui=person-card-image][data-ui=person-card-image]{width:110px!important;height:110px!important}
 }
+
+/* Loading screen before playback (L1): the art at full strength under the hero shading, and the logo, the episode line and a glass pill with
+   a spinner and the status at the bottom left, where the hero and the title page keep them. */
+@keyframes aio-cover-spin{to{transform:rotate(1turn)}}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-cover]{
+[data-ui=player-cover-image].opacity-40{opacity:1!important}
+>div:nth-last-child(2):not([data-ui]){background:linear-gradient(90deg,rgb(7 7 9/.92),rgb(7 7 9/.55) 34%,transparent 62%),linear-gradient(to top,#070707 0,rgb(7 7 7/.7) 25%,transparent 55%)!important}
+>div:last-child{align-items:flex-start!important;justify-content:flex-end!important;gap:14px!important;padding:0 0 120px 64px!important}
+[data-ui=player-cover-logo]{max-height:170px!important;max-width:min(640px,40vw)!important;margin-bottom:10px;object-position:left bottom;transform-origin:left bottom}
+[data-ui=player-cover-title]{text-align:left!important;font-size:56px!important;font-weight:700!important;color:#fff}
+[data-ui=player-cover-detail]{text-align:left!important;font-size:22px!important;font-weight:600!important;color:#fff!important;max-width:min(720px,56vw)!important}
+div:has(>[data-ui=player-cover-bar]){display:flex!important;align-items:center;gap:14px;height:52px;margin-top:22px!important;padding:0 22px 0 18px;border-radius:12px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+div:has(>[data-ui=player-cover-bar]):not(:has([data-ui=player-cover-status]:not(:empty))){padding:0 16px}
+[data-ui=player-cover-bar]{flex:none;width:20px!important;height:20px!important;border-radius:50%!important;background:none!important;border:2.5px solid rgb(255 255 255/.2);border-top-color:#fff;border-right-color:#fff;animation:aio-cover-spin .9s linear infinite}
+[data-ui=player-cover-bar]>*{display:none!important}
+[data-ui=player-cover-status]{position:static!important;transform:none!important;translate:none!important;margin:0!important;width:auto!important;max-width:60vw!important;text-align:left!important;font-size:17px!important;color:#c9c9d2!important}
+[data-ui=player-cover-status]:empty{display:none}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]) [data-ui=player-cover]{
+[data-ui=player-cover-image].opacity-40{opacity:1!important}
+>div:nth-last-child(2):not([data-ui]){background:linear-gradient(90deg,rgb(7 7 9/.92),rgb(7 7 9/.55) 34%,transparent 62%),linear-gradient(to top,#070707 0,rgb(7 7 7/.7) 25%,transparent 55%)!important}
+>div:last-child{align-items:flex-start!important;justify-content:flex-end!important;gap:14px!important;padding:0 0 120px 64px!important}
+[data-ui=player-cover-logo]{max-height:170px!important;max-width:min(640px,40vw)!important;margin-bottom:10px;object-position:left bottom;transform-origin:left bottom}
+[data-ui=player-cover-title]{text-align:left!important;font-size:56px!important;font-weight:700!important;color:#fff}
+[data-ui=player-cover-detail]{text-align:left!important;font-size:22px!important;font-weight:600!important;color:#fff!important;max-width:min(720px,56vw)!important}
+div:has(>[data-ui=player-cover-bar]){display:flex!important;align-items:center;gap:14px;height:52px;margin-top:22px!important;padding:0 22px 0 18px;border-radius:12px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+div:has(>[data-ui=player-cover-bar]):not(:has([data-ui=player-cover-status]:not(:empty))){padding:0 16px}
+[data-ui=player-cover-bar]{flex:none;width:20px!important;height:20px!important;border-radius:50%!important;background:none!important;border:2.5px solid rgb(255 255 255/.2);border-top-color:#fff;border-right-color:#fff;animation:aio-cover-spin .9s linear infinite}
+[data-ui=player-cover-bar]>*{display:none!important}
+[data-ui=player-cover-status]{position:static!important;transform:none!important;translate:none!important;margin:0!important;width:auto!important;max-width:60vw!important;text-align:left!important;font-size:17px!important;color:#c9c9d2!important}
+[data-ui=player-cover-status]:empty{display:none}
+}
+}
+html[data-tv] [data-ui=player-cover][data-ui=player-cover]{
+>div:last-child{padding:0 0 64px 56px!important;gap:10px!important}
+[data-ui=player-cover-logo]{max-height:110px!important;max-width:min(420px,40vw)!important}
+[data-ui=player-cover-title]{font-size:38px!important}
+[data-ui=player-cover-detail]{font-size:16px!important}
+div:has(>[data-ui=player-cover-bar]){height:44px;margin-top:16px!important;padding:0 18px 0 14px;gap:12px;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(14 14 18/.7)}
+[data-ui=player-cover-bar]{width:16px!important;height:16px!important;border-width:2px}
+[data-ui=player-cover-status]{font-size:14px!important}
+}
