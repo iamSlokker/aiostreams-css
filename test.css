@@ -961,3 +961,77 @@ html[data-host=browser]:not([data-tv]){
 }
 }
 html[data-tv] [data-ui=home-rows][data-ui=home-rows][data-ui=home-rows][data-ui=home-rows]{--aio-hp:8;--aio-hw:3}
+
+/* Player H3: square-cornered middle buttons (16px, play 22px); the title bigger on the left; the icons in one glass bar (12px buttons, white on
+   hover/focus) on the right; a thicker white seek bar with the times under it. Menus M1: our glass panel, 19px corners, the chosen row white with its
+   check. Episodes E1 / Chapters C1: seasons in a glass bar, whole cards only (6 episodes, 8 chapters), the playing one ringed in white, a 12px close.
+   Seek preview S1: a bigger still and the time in a glass pill. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-controls][data-ui=player-controls]{
+[data-ui=player-middle-button][data-ui=player-middle-button]{border-radius:16px!important}
+[data-ui=player-middle-button][data-ui=player-middle-button][data-name=play]{border-radius:22px!important}
+[data-ui=player-bottom-bar][data-ui=player-bottom-bar]{padding:90px 64px 40px!important}
+[data-ui=player-bottom-bar][data-ui=player-bottom-bar]>div:last-child{align-self:flex-end;width:max-content;gap:2px!important;margin-bottom:24px!important;padding:5px;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-ui=player-bottom-bar][data-ui=player-bottom-bar]>div:last-child>div{gap:2px!important}
+[data-ui=player-bottom-bar] [data-ui=player-button][data-ui=player-button]{width:46px!important;height:46px!important;border-radius:12px!important}
+[data-ui=player-bottom-bar] [data-ui=player-button][data-ui=player-button]:hover{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=player-info][data-ui=player-info]{order:1;margin-top:10px!important;padding:0!important}
+[data-ui=player-info] :is([data-ui=player-time],[data-ui=player-ends]){font-size:17px!important}
+[data-ui=seek-bar-track][data-ui=seek-bar-track]{height:6px!important;border-radius:6px!important;transition:height .15s!important}
+[data-ui=seek-bar]:hover [data-ui=seek-bar-track][data-ui=seek-bar-track]{height:8px!important}
+[data-ui=seek-bar-thumb][data-ui=seek-bar-thumb]{width:18px!important;height:18px!important;box-shadow:0 2px 10px rgb(0 0 0/.5)!important}
+[data-ui=player-top-bar][data-ui=player-top-bar]{z-index:3}
+[data-ui=player-title][data-ui=player-title]{left:64px!important;bottom:114px!important;max-width:calc(100vw - 860px)!important}
+[data-ui=player-title][data-ui=player-title] [data-name=name]{font-size:48px!important;line-height:1.1!important}
+[data-ui=player-title][data-ui=player-title] [data-name=detail]{font-size:18px!important;margin-bottom:6px}
+}
+/* the drawn middle trio on TV follows the same corners */
+html[data-tv] [data-ui=player-controls][data-ui=player-controls]{
+&::after{border-radius:22px!important}
+&::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12a9 9 0 1 0 3-6.7L3 8'/%3E%3Cpath d='M3 3v5h5'/%3E%3C/svg%3E") 17px center/26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a9 9 0 1 1-3-6.7L21 8'/%3E%3Cpath d='M21 3v5h-5'/%3E%3C/svg%3E") right 17px center/26px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='60'%3E%3Crect x='.5' y='.5' width='59' height='59' rx='16' fill='rgba(34,34,40,.6)' stroke='rgba(255,255,255,.2)'/%3E%3Crect x='220.5' y='.5' width='59' height='59' rx='16' fill='rgba(34,34,40,.6)' stroke='rgba(255,255,255,.2)'/%3E%3C/svg%3E") center/280px 60px no-repeat!important}
+/* the app keeps an invisible Play first in the row (moving it breaks the remote), so the glass starts after it */
+[data-ui=player-bottom-bar][data-ui=player-bottom-bar]>div:last-child{position:relative;isolation:isolate;-webkit-backdrop-filter:none;backdrop-filter:none;background:none;box-shadow:none}
+[data-ui=player-bottom-bar][data-ui=player-bottom-bar]>div:last-child::before{content:"";position:absolute;z-index:-1;inset:0 0 0 48px;border-radius:17px;background:rgb(14 14 18/.72);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-ui=player-title][data-ui=player-title] [data-name=name]{font-size:36px!important}
+}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-menu][data-ui=player-menu]{
+border-radius:19px!important;border:0!important;background:rgb(14 14 18/.84)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7)!important;backdrop-filter:blur(24px) saturate(1.7)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 24px 60px -12px rgb(0 0 0/.8)!important;
+>.UI-DropdownMenu__label{padding:10px 14px 10px!important;font-size:20px!important;font-weight:700!important;color:#fff!important}
+[role=menuitem][role=menuitem]:is([data-highlighted],:focus-visible){background:rgb(255 255 255/.1)!important;color:#fff!important}
+[role=menuitem][role=menuitem]:is([data-highlighted],:focus-visible) :is([data-name=detail],.text-\[--muted\],.text-gray-400){color:#a4a4ad!important}
+[data-ui=player-menu-item][data-ui=player-menu-item][data-selected]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important;font-weight:700!important}
+[data-ui=player-menu-item][data-ui=player-menu-item][data-selected] :is([data-name=detail],.text-\[--muted\],.text-gray-400){color:#55555e!important}
+}
+html[data-tv] [data-ui=player-menu][data-ui=player-menu]{
+background:rgba(18,18,23,.97)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+[role=menuitem][role=menuitem]:is([data-highlighted],:focus-visible){box-shadow:inset 0 0 0 2px #fff!important}
+[data-ui=player-menu-item][data-ui=player-menu-item][data-selected]:is([data-highlighted],:focus-visible){background:#fff!important;color:#0b0b0f!important;box-shadow:0 0 0 2px rgb(18 18 23),0 0 0 4px #fff!important}
+}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=dialog][data-ui=dialog]:is([data-name=episodes],[data-name=chapters]){
+>:is([data-ui=player-episodes-header],[data-ui=player-chapters-header]){padding:0 64px 18px!important;gap:22px!important}
+>[data-ui=player-episodes-header]>div:first-child{padding:0!important}
+>[data-ui=player-episodes-header]>div:first-child>p:last-child,>[data-ui=player-chapters-header]>p:first-child{font-size:30px!important;font-weight:700!important}
+>[data-ui=player-chapters-header]>p:last-child{font-size:17px!important;font-weight:500!important;color:#a4a4ad!important}
+[data-ui=player-episodes-seasons]{padding:0!important}
+[data-ui=season-pills] .UI-Carousel__innerContent.UI-Carousel__innerContent{width:max-content;margin:0!important;padding:5px;gap:4px;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-ui=season-pills] .UI-Carousel__item.UI-Carousel__item{padding:0!important}
+[data-ui=season-pill][data-ui=season-pill]{height:42px!important;padding:0 18px!important;border-radius:12px!important;border:0!important;font-size:16px!important;font-weight:600!important;background:transparent!important;color:#b9b9c4!important}
+[data-ui=season-pill][data-ui=season-pill][data-selected]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+>:is([data-ui=player-episodes-list],[data-ui=player-chapters-list]){padding:6px 64px 8px!important;scroll-padding-inline:64px!important;clip-path:inset(0 58px 0 58px)}
+[data-ui=player-episode][data-ui=player-episode]{width:calc((100vw - 208px) / 6)!important}
+[data-ui=player-chapter][data-ui=player-chapter]:has([data-ui=player-chapter-image]){width:calc((100vw - 240px) / 8)!important}
+[data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
+[data-ui=player-episode] [data-ui=episode-title]+p{font-size:14px!important}
+[data-ui=player-chapter]:has([data-ui=player-chapter-image]) p:first-child{font-size:16px!important}
+[data-ui=player-episode][data-current] [data-ui=episode-image],[data-ui=player-chapter][data-current] [data-ui=player-chapter-image]{box-shadow:0 0 0 3px #000,0 0 0 5px #fff!important}
+[data-ui=progress-bar]{height:4px!important;background:rgb(255 255 255/.25)!important}
+[data-ui=progress-bar-fill]{background:#fff!important}
+>button:last-child{top:131px!important;right:64px!important;width:46px!important;height:46px!important;border-radius:12px!important;background:rgb(14 14 18/.55)!important;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);box-shadow:inset 0 1px 0 rgb(255 255 255/.12)}
+>button:last-child:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=dialog][data-ui=dialog][data-name=chapters]>button:last-child{top:124px!important}
+html[data-tv] [data-ui=dialog][data-ui=dialog]:is([data-name=episodes],[data-name=chapters]) [data-ui=season-pills] .UI-Carousel__innerContent.UI-Carousel__innerContent{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(14 14 18/.72)}
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-controls]{
+[data-ui=seek-bar-tooltip][data-ui=seek-bar-tooltip]:has([data-ui=seek-bar-thumbnail]){width:300px!important;--half:150px!important;bottom:34px!important;gap:10px!important}
+[data-ui=seek-bar-thumbnail][data-ui=seek-bar-thumbnail]{box-shadow:0 0 0 2px #fff,0 18px 40px -10px rgb(0 0 0/.8)!important}
+[data-ui=seek-bar-tooltip][data-ui=seek-bar-tooltip]>span{display:flex!important;align-items:center;gap:10px;height:38px;padding:0 14px!important;border-radius:12px;background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);box-shadow:inset 0 1px 0 rgb(255 255 255/.12);font-size:16px!important;text-shadow:none!important}
+}
