@@ -533,3 +533,41 @@ html[data-host=browser]:not([data-tv]){
 }
 }
 html[data-tv] [data-ui=rating-picker][data-ui=rating-picker][data-ui=rating-picker]{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(17 17 21/.97)!important}
+
+/* Card menu (PU3) and notices (PU4): glass with 19px corners; menu rows and toast buttons get 12px corners instead of round pills. The update
+   notice gets a white download square beside its text, and Later / Update as 12px buttons. */
+:is(html[data-tv],html[data-host=desktop]){
+[data-ui=item-menu][data-ui=item-menu]{border-radius:19px!important;border:0!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7)!important;backdrop-filter:blur(30px) saturate(1.7)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=item-menu] .UI-ContextMenu__label,[data-ui=item-menu] [class*=__label]{color:#9a9aa6!important;letter-spacing:.16em!important;font-size:12px!important}
+[data-ui=item-menu] [role=menuitem][role=menuitem]{border-radius:12px!important;padding:11px 14px!important}
+[data-sonner-toast][data-sonner-toast]{border-radius:19px!important;border:0!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-sonner-toast] .UI-Button__root{border-radius:12px!important}
+[data-ui=update-toast]>div:first-child{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-items:start}
+[data-ui=update-toast]>div:first-child::before{content:"";grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b0b0f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M5 21h14'/%3E%3C/svg%3E") center/20px no-repeat}
+[data-ui=update-toast]>div:first-child>p{grid-column:2}
+[data-ui=update-toast]>div:first-child>p:first-child{font-size:16px!important;font-weight:700!important}
+[data-ui=update-toast]>div:first-child>p:last-child{font-size:14px!important;color:#9a9aa6!important;margin-top:3px!important}
+[data-ui=update-toast]>div:last-child{gap:8px!important;margin-top:16px!important}
+[data-ui=update-toast] .UI-Button__root{height:40px!important;padding:0 18px!important;font-size:14px!important;font-weight:600!important}
+[data-ui=update-toast] .UI-Button__root:not(:last-child){background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important}
+[data-ui=update-toast] .UI-Button__root:last-child{font-weight:700!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+[data-ui=item-menu][data-ui=item-menu]{border-radius:19px!important;border:0!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7)!important;backdrop-filter:blur(30px) saturate(1.7)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=item-menu] .UI-ContextMenu__label,[data-ui=item-menu] [class*=__label]{color:#9a9aa6!important;letter-spacing:.16em!important;font-size:12px!important}
+[data-ui=item-menu] [role=menuitem][role=menuitem]{border-radius:12px!important;padding:11px 14px!important}
+[data-sonner-toast][data-sonner-toast]{border-radius:19px!important;border:0!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-sonner-toast] .UI-Button__root{border-radius:12px!important}
+[data-ui=update-toast]>div:first-child{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-items:start}
+[data-ui=update-toast]>div:first-child::before{content:"";grid-row:1/span 2;width:40px;height:40px;border-radius:12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b0b0f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M5 21h14'/%3E%3C/svg%3E") center/20px no-repeat}
+[data-ui=update-toast]>div:first-child>p{grid-column:2}
+[data-ui=update-toast]>div:first-child>p:first-child{font-size:16px!important;font-weight:700!important}
+[data-ui=update-toast]>div:first-child>p:last-child{font-size:14px!important;color:#9a9aa6!important;margin-top:3px!important}
+[data-ui=update-toast]>div:last-child{gap:8px!important;margin-top:16px!important}
+[data-ui=update-toast] .UI-Button__root{height:40px!important;padding:0 18px!important;font-size:14px!important;font-weight:600!important}
+[data-ui=update-toast] .UI-Button__root:not(:last-child){background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important}
+[data-ui=update-toast] .UI-Button__root:last-child{font-weight:700!important}
+}
+}
+html[data-tv] :is([data-ui=item-menu][data-ui=item-menu][data-ui=item-menu],[data-sonner-toast][data-sonner-toast][data-sonner-toast]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(17 17 21/.97)!important}
