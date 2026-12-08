@@ -38,7 +38,7 @@
 [data-ui=item-body]>[data-ui=section][data-name=details][data-name=details]{order:16;max-width:none!important;margin:56px 0 40px!important}
 &:not(:has([data-ui=section][data-name=episodes])) [data-ui=item-body]>:is([data-row=similar],div:not([data-ui]):has(>[data-row=similar])){order:11;margin-top:110px!important}
 /* Seasons: one glass bar, 12px pills inside (12px + the 5px padding = 17px outside), the selected one white. */
-[data-row=seasons] .UI-Carousel__innerContent.UI-Carousel__innerContent{width:max-content!important;padding:5px!important;gap:4px!important;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-row=seasons] .UI-Carousel__innerContent.UI-Carousel__innerContent{width:max-content!important;margin-inline-start:0!important;padding:5px!important;gap:4px!important;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
 [data-row=seasons] [data-ui=media-row-item][data-ui=media-row-item]{padding:0!important}
 [data-row=seasons][data-row=seasons] [data-ui=media-row-nav]{display:none!important}
 [data-row=seasons] [data-ui=media-row-item]:last-child:last-child{padding-right:0!important}
@@ -145,7 +145,7 @@ html[data-host=browser]:not([data-tv]){
 [data-ui=item-body]>[data-ui=section][data-name=details][data-name=details]{order:16;max-width:none!important;margin:56px 0 40px!important}
 &:not(:has([data-ui=section][data-name=episodes])) [data-ui=item-body]>:is([data-row=similar],div:not([data-ui]):has(>[data-row=similar])){order:11;margin-top:110px!important}
 /* Seasons: one glass bar, 12px pills inside (12px + the 5px padding = 17px outside), the selected one white. */
-[data-row=seasons] .UI-Carousel__innerContent.UI-Carousel__innerContent{width:max-content!important;padding:5px!important;gap:4px!important;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-row=seasons] .UI-Carousel__innerContent.UI-Carousel__innerContent{width:max-content!important;margin-inline-start:0!important;padding:5px!important;gap:4px!important;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7)}
 [data-row=seasons] [data-ui=media-row-item][data-ui=media-row-item]{padding:0!important}
 [data-row=seasons][data-row=seasons] [data-ui=media-row-nav]{display:none!important}
 [data-row=seasons] [data-ui=media-row-item]:last-child:last-child{padding-right:0!important}
