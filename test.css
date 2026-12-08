@@ -322,3 +322,49 @@ html[data-host=browser]:not([data-tv]) [data-ui=mini-player][data-mode=card]{
 [data-ui=mini-player-progress-fill]{background:#fff!important}
 }
 }
+
+/* Trailers list (T2): a centred glass panel with the trailers side by side as 16:9 cards; the chosen one gets a white ring and a white Play circle. */
+@keyframes aio-pop{from{opacity:0;transform:scale(.96)}}
+@keyframes aio-pop-out{to{opacity:0;transform:scale(.96)}}
+:is(html[data-tv],html[data-host=desktop]){
+.UI-Drawer__overlay:has(+[data-ui=dialog][data-name=trailers]){background:rgb(0 0 0/.55)!important}
+[data-ui=dialog][data-name=trailers][data-name=trailers]{inset:0!important;margin:auto!important;width:min(1340px,calc(100vw - 96px))!important;max-width:none!important;height:fit-content!important;max-height:calc(100vh - 96px)!important;padding:32px 36px 36px!important;border-radius:19px!important;background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=dialog][data-name=trailers][data-state=open]{animation:aio-pop .22s ease-out!important}
+[data-ui=dialog][data-name=trailers][data-state=closed]{animation:aio-pop-out .16s ease-in forwards!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header){padding:0 56px 0 0!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header)>p:first-child{font-size:13px!important;font-weight:700!important;letter-spacing:.16em!important;color:#9a9aa6!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header)>p:last-child{font-size:24px!important;font-weight:700!important;margin-top:4px}
+[data-ui=dialog][data-name=trailers]>button:last-child{top:22px!important;right:22px!important;inset-inline-end:22px!important;width:40px!important;height:40px!important;border-radius:50%!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important}
+[data-ui=dialog][data-name=trailers]>button:last-child:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=trailers-list]{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px!important;margin:24px -6px -6px!important;padding:6px!important;border:0!important;overflow-y:auto}
+[data-ui=trailers-list]>*{margin:0!important}
+[data-ui=trailer][data-ui=trailer]{display:block!important;padding:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
+[data-ui=trailer]>div:first-child{width:100%!important;border-radius:12px!important;box-shadow:0 0 0 1px rgb(255 255 255/.08)}
+[data-ui=trailer]:is(:hover,:focus-visible)>div:first-child{box-shadow:0 0 0 3px #fff,0 18px 40px -10px rgb(0 0 0/.8)}
+[data-ui=trailer]>div:first-child>span{background:none!important}
+[data-ui=trailer]>div:first-child>span>svg{width:56px;height:56px;padding:15px 13px 15px 17px;border-radius:50%;background:rgb(255 255 255/.92);color:#0b0b0f;fill:#0b0b0f}
+[data-ui=trailer]>p{margin-top:12px;font-size:16px!important;font-weight:600!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+.UI-Drawer__overlay:has(+[data-ui=dialog][data-name=trailers]){background:rgb(0 0 0/.55)!important}
+[data-ui=dialog][data-name=trailers][data-name=trailers]{inset:0!important;margin:auto!important;width:min(1340px,calc(100vw - 96px))!important;max-width:none!important;height:fit-content!important;max-height:calc(100vh - 96px)!important;padding:32px 36px 36px!important;border-radius:19px!important;background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=dialog][data-name=trailers][data-state=open]{animation:aio-pop .22s ease-out!important}
+[data-ui=dialog][data-name=trailers][data-state=closed]{animation:aio-pop-out .16s ease-in forwards!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header){padding:0 56px 0 0!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header)>p:first-child{font-size:13px!important;font-weight:700!important;letter-spacing:.16em!important;color:#9a9aa6!important}
+[data-ui=dialog][data-name=trailers]>div:not([data-ui]):not(.UI-Drawer__header)>p:last-child{font-size:24px!important;font-weight:700!important;margin-top:4px}
+[data-ui=dialog][data-name=trailers]>button:last-child{top:22px!important;right:22px!important;inset-inline-end:22px!important;width:40px!important;height:40px!important;border-radius:50%!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important}
+[data-ui=dialog][data-name=trailers]>button:last-child:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-ui=trailers-list]{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px!important;margin:24px -6px -6px!important;padding:6px!important;border:0!important;overflow-y:auto}
+[data-ui=trailers-list]>*{margin:0!important}
+[data-ui=trailer][data-ui=trailer]{display:block!important;padding:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
+[data-ui=trailer]>div:first-child{width:100%!important;border-radius:12px!important;box-shadow:0 0 0 1px rgb(255 255 255/.08)}
+[data-ui=trailer]:is(:hover,:focus-visible)>div:first-child{box-shadow:0 0 0 3px #fff,0 18px 40px -10px rgb(0 0 0/.8)}
+[data-ui=trailer]>div:first-child>span{background:none!important}
+[data-ui=trailer]>div:first-child>span>svg{width:56px;height:56px;padding:15px 13px 15px 17px;border-radius:50%;background:rgb(255 255 255/.92);color:#0b0b0f;fill:#0b0b0f}
+[data-ui=trailer]>p{margin-top:12px;font-size:16px!important;font-weight:600!important}
+}
+}
+html[data-tv] [data-ui=dialog][data-name=trailers][data-name=trailers][data-name=trailers]{width:calc(100vw - 160px)!important;padding:26px 28px 28px!important;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(17 17 21/.97)!important}
+html[data-tv] [data-ui=trailers-list][data-ui=trailers-list]{gap:18px!important;margin-top:18px!important}
