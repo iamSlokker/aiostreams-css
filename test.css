@@ -900,3 +900,34 @@ html[data-host=browser]:not([data-tv]){
 }
 }
 html[data-tv] [data-ui=search-results][data-ui=search-results]{--aio-sn:5}
+
+/* 12px everywhere: the segmented tabs (Discover, Favourites, Activity), the grid/list switch, the header pickers and buttons (Discover,
+   Favourites, Downloads, Activity) and the Calendar arrows lose their round pills for a glass bar with 12px buttons. */
+:is(html[data-tv],html[data-host=desktop]){
+:is([data-ui=pill-tabs],[data-ui=history-view])[data-ui][data-ui]{height:auto!important;padding:4px!important;gap:4px!important;border:0!important;border-radius:16px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.08),inset 0 0 0 1px rgb(255 255 255/.1)!important}
+[data-ui=pill-tab][data-ui=pill-tab][data-ui=pill-tab]{height:36px!important;padding:0 16px!important;border-radius:12px!important;font-size:14px!important}
+[data-ui=history-view][data-ui=history-view] .UI-Button__root{width:36px!important;height:36px!important;border-radius:12px!important}
+[data-ui=page-header] [role=combobox][role=combobox][role=combobox]{height:44px!important;border-radius:12px!important}
+[data-ui=page-actions] .UI-Button__root.UI-Button__root{height:44px!important;min-width:44px!important;border-radius:12px!important}
+[data-ui=calendar-nav] .UI-Button__root.UI-Button__root{width:40px!important;height:40px!important;border-radius:12px!important}
+[data-ui=page-message]>div:first-child,[data-ui=page-message] .rounded-full{border-radius:16px!important}
+[data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions] :is(.UI-Input__root,[role=combobox],button){height:44px!important;border-radius:12px!important}
+[data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions] :is([data-ui=catalog-picker],[data-ui=genre-picker]){height:44px!important;border-radius:12px!important}
+[data-ui=downloads-action][data-ui=downloads-action][data-ui=downloads-action][data-ui=downloads-action]{height:44px!important;border-radius:12px!important}
+
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+:is([data-ui=pill-tabs],[data-ui=history-view])[data-ui][data-ui]{height:auto!important;padding:4px!important;gap:4px!important;border:0!important;border-radius:16px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 1px 0 rgb(255 255 255/.08),inset 0 0 0 1px rgb(255 255 255/.1)!important}
+[data-ui=pill-tab][data-ui=pill-tab][data-ui=pill-tab]{height:36px!important;padding:0 16px!important;border-radius:12px!important;font-size:14px!important}
+[data-ui=history-view][data-ui=history-view] .UI-Button__root{width:36px!important;height:36px!important;border-radius:12px!important}
+[data-ui=page-header] [role=combobox][role=combobox][role=combobox]{height:44px!important;border-radius:12px!important}
+[data-ui=page-actions] .UI-Button__root.UI-Button__root{height:44px!important;min-width:44px!important;border-radius:12px!important}
+[data-ui=calendar-nav] .UI-Button__root.UI-Button__root{width:40px!important;height:40px!important;border-radius:12px!important}
+[data-ui=page-message]>div:first-child,[data-ui=page-message] .rounded-full{border-radius:16px!important}
+[data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions] :is(.UI-Input__root,[role=combobox],button){height:44px!important;border-radius:12px!important}
+[data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions][data-ui=page-actions] :is([data-ui=catalog-picker],[data-ui=genre-picker]){height:44px!important;border-radius:12px!important}
+[data-ui=downloads-action][data-ui=downloads-action][data-ui=downloads-action][data-ui=downloads-action]{height:44px!important;border-radius:12px!important}
+
+}
+}
