@@ -1,2 +1,52 @@
 /* Test bed for work in progress (TV Rail navigation, TV Hero modes). Loaded after aiostreams.css by a second @import in the
    account Custom CSS while testing; finished rules move into aiostreams.css and this file goes back to empty. */
+
+:is(html[data-tv],html[data-host=desktop]){
+/* Hero: bigger logo, one meta line (episode title, or scores, genres, year), 2-line overview, 52px buttons. */
+[data-ui=hero] [data-ui=hero-logo][data-ui=hero-logo]{max-height:150px!important;max-width:min(620px,42vw)!important;margin-bottom:6px!important}
+[data-ui=hero] [data-ui=hero-meta]{font-size:17px!important;line-height:1.4!important;gap:12px!important;color:rgb(232 232 238)!important}
+[data-ui=hero] [data-ui=hero-meta] [data-name=score]{order:1}
+[data-ui=hero] [data-ui=hero-meta] [data-name=score]+[data-ui=meta-separator]{order:2}
+[data-ui=hero] [data-ui=hero-meta] [data-name=genres]{order:3}
+[data-ui=hero] [data-ui=hero-meta] [data-name=year]+[data-ui=meta-separator]{order:4}
+[data-ui=hero] [data-ui=hero-meta] [data-name=year]{order:5}
+[data-ui=hero] [data-ui=hero-meta] :is([data-ui=score],[data-name=episode]){font-weight:600;color:#fff}
+[data-ui=hero] [data-ui=hero-overview]{font-size:18px!important;line-height:1.55!important;max-width:700px!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important;height:2lh!important}
+[data-ui=hero] [data-ui=hero-action]{height:52px!important;padding:0 26px!important;font-size:17px!important;border-radius:12px!important}
+/* 12px corners everywhere: the top bar (outer 12px + its 7px gap), its items, the profile picture and its glass button. */
+[data-ui=top-tabs]>div:not([aria-hidden])::before{border-radius:19px!important}
+:is([data-ui=top-tabs],[data-ui=sidebar],[data-ui=window-controls]) :is([data-ui=nav-item],[data-ui=sidebar-logo],button){border-radius:12px!important}
+[data-ui=top-tabs] [data-ui=nav-item][data-name=account],[data-ui=sidebar] [data-ui=nav-item][data-name=account]{border-radius:17px!important}
+[data-ui=avatar]{border-radius:24%!important}
+}
+html[data-host=desktop][data-nav=sidebar]:not([data-tv]):not(:has([data-ui=shell][inert])) body::after{border-radius:19px!important}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+/* Hero: bigger logo, one meta line (episode title, or scores, genres, year), 2-line overview, 52px buttons. */
+[data-ui=hero] [data-ui=hero-logo][data-ui=hero-logo]{max-height:150px!important;max-width:min(620px,42vw)!important;margin-bottom:6px!important}
+[data-ui=hero] [data-ui=hero-meta]{font-size:17px!important;line-height:1.4!important;gap:12px!important;color:rgb(232 232 238)!important}
+[data-ui=hero] [data-ui=hero-meta] [data-name=score]{order:1}
+[data-ui=hero] [data-ui=hero-meta] [data-name=score]+[data-ui=meta-separator]{order:2}
+[data-ui=hero] [data-ui=hero-meta] [data-name=genres]{order:3}
+[data-ui=hero] [data-ui=hero-meta] [data-name=year]+[data-ui=meta-separator]{order:4}
+[data-ui=hero] [data-ui=hero-meta] [data-name=year]{order:5}
+[data-ui=hero] [data-ui=hero-meta] :is([data-ui=score],[data-name=episode]){font-weight:600;color:#fff}
+[data-ui=hero] [data-ui=hero-overview]{font-size:18px!important;line-height:1.55!important;max-width:700px!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important;height:2lh!important}
+[data-ui=hero] [data-ui=hero-action]{height:52px!important;padding:0 26px!important;font-size:17px!important;border-radius:12px!important}
+/* 12px corners everywhere: the top bar (outer 12px + its 7px gap), its items, the profile picture and its glass button. */
+[data-ui=top-tabs]>div:not([aria-hidden])::before{border-radius:19px!important}
+:is([data-ui=top-tabs],[data-ui=sidebar],[data-ui=window-controls]) :is([data-ui=nav-item],[data-ui=sidebar-logo],button){border-radius:12px!important}
+[data-ui=top-tabs] [data-ui=nav-item][data-name=account],[data-ui=sidebar] [data-ui=nav-item][data-name=account]{border-radius:17px!important}
+[data-ui=avatar]{border-radius:24%!important}
+}
+html[data-host=browser][data-nav=sidebar]:not([data-tv]):not(:has([data-ui=shell][inert])) body::after{border-radius:19px!important}
+}
+/* TV draws the app at 1280x720: the hero scaled to match, and the side rail in the same 12px style. */
+html[data-tv]{
+[data-ui=hero] [data-ui=hero-logo][data-ui=hero-logo][data-ui=hero-logo]{max-height:100px!important;max-width:420px!important}
+[data-ui=hero] [data-ui=hero-meta][data-ui=hero-meta]{font-size:15px!important;gap:10px!important}
+[data-ui=hero] [data-ui=hero-overview][data-ui=hero-overview]{font-size:16px!important;max-width:560px!important}
+[data-ui=hero] [data-ui=hero-action][data-ui=hero-action]{height:44px!important;padding:0 20px!important;font-size:15px!important}
+[data-ui=tv-rail][data-ui=tv-rail] :is([data-ui=nav-item],[class*=rounded-full]):not([data-ui=avatar]){border-radius:12px!important}
+[data-ui=tv-rail][data-ui=tv-rail]:not([data-shape])>div:is(:only-child,:nth-child(2),:nth-child(3)){border-radius:19px!important}
+}
