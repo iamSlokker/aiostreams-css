@@ -1059,3 +1059,11 @@ background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(24px) saturat
 html[data-tv] [data-ui=next-episode-card][data-ui=next-episode-card]{width:380px!important;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(14 14 18/.92)!important;
 >div:not([data-ui])>div:first-child>p.font-semibold:not(:first-child){font-size:22px!important}
 }
+
+/* Skip K1: the white Skip button on the 64px edge like the rest, a little bigger (52px, 12px corners); with the controls showing it sits just
+   above the glass icon bar instead of on it. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=player-controls]{
+[data-ui=skip-segment][data-ui=skip-segment]{right:64px!important;inset-inline-end:64px!important;bottom:64px!important}
+&[data-visible] [data-ui=skip-segment][data-ui=skip-segment]{bottom:190px!important}
+[data-ui=skip-segment][data-ui=skip-segment] .UI-Button__root{height:52px!important;padding:0 24px!important;gap:10px;font-size:17px!important;box-shadow:0 14px 34px -8px rgb(0 0 0/.6)!important}
+}
