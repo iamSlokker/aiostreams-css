@@ -73,34 +73,35 @@
 [data-ui=item-detail][data-ui=item-detail]>dd{font-size:16px!important;line-height:1.45;color:#fff!important}
 [data-ui=item-detail][data-ui=item-detail]::before{content:none!important}
 }
-/* More like this and Cast as tabs that follow focus: one shows at a time under a glass bar holding both titles. The other one collapses to a 1px
-   strip just below it, so the remote's Down moves into it and it takes over (Down flips between the two). With a mouse, pointing at a title
-   switches to it. Details stays under the tabs: it has nothing the remote can land on. */
+/* Cast and More like this as tabs that follow focus: one shows at a time under a glass bar holding both titles, Cast first. The other one
+   collapses to a 1px strip just below it, so the remote's Down moves into it and it takes over (Up goes back). With a mouse, pointing at
+   a title switches to it. Details stays under the tabs: it has nothing the remote can land on. */
 [data-ui=item-page][data-ui=item-page]{
---aio-cast-on:0;
-[data-ui=item-body]>div:has(>[data-row=similar])[class]{order:12!important}
-[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:13!important}
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))){
- [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:12!important}
- [data-ui=item-body]>div:has(>[data-row=similar])[class]{order:13!important}
+[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:12!important}
+[data-ui=item-body]>div:has(>[data-row=similar])[class]{order:13!important}
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))){
+ [data-ui=item-body]>div:has(>[data-row=similar])[class]{order:12!important}
+ [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:13!important}
 }
 /* the shown one: room for the bar at its top, and the bar's anchor */
 [data-ui=item-body]>div:has(>[data-row=similar])[class],[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{position:static!important;padding-top:76px!important}
 :is([data-row=similar],[data-row=cast]),:is([data-row=similar],[data-row=cast]) .UI-Carousel__root,:is([data-row=similar],[data-row=cast]) .UI-Carousel__root>div:first-child{position:static!important}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-ui=item-body]>div:has(>[data-row=similar]){anchor-name:--aio-tabs}
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-ui=item-body]>[data-row=cast]{anchor-name:--aio-tabs}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-ui=item-body]>[data-row=cast]{anchor-name:--aio-tabs}
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-ui=item-body]>div:has(>[data-row=similar]){anchor-name:--aio-tabs}
 /* the hidden one: a 1px strip, cards invisible but still reachable */
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast],
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-ui=item-body]>div:has(>[data-row=similar])[class]{max-height:1px!important;min-height:0!important;padding-top:0!important;margin-top:0!important;overflow:hidden!important}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-row=cast] .UI-Carousel__content,
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-row=similar] .UI-Carousel__content{opacity:0!important}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-ui=item-body]>div:has(>[data-row=similar])[class],
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{max-height:1px!important;min-height:0!important;padding-top:0!important;margin-top:0!important;overflow:hidden!important}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-row=similar] .UI-Carousel__content,
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-row=cast] .UI-Carousel__content{opacity:0!important}
+/* posters at full strength here: the tab already says what they are */
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item]{opacity:1!important}
 /* the bar: glass, 12px tabs inside (17px outside), the titles placed in it */
 [data-ui=item-body]::before{content:"";position:absolute;z-index:1;top:anchor(--aio-tabs top);left:0;width:288px;height:56px;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7);pointer-events:none}
 :is([data-row=similar],[data-row=cast]) [data-ui=media-row-title][data-ui=media-row-title]{display:grid!important;place-items:center;position:absolute!important;z-index:2;top:calc(anchor(--aio-tabs top) + 5px);height:46px;margin:0!important;padding:0 18px!important;border-radius:12px;font-size:17px!important;font-weight:600!important;color:#b9b9c4!important;cursor:pointer;transition:background-color .15s,color .15s}
-[data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{left:5px;width:170px}
-[data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{left:179px;width:104px}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-row=similar] [data-ui=media-row-title][data-ui=media-row-title],
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{background:rgb(255 255 255/.92);color:#0b0b0f!important}
+[data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{left:5px;width:104px}
+[data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{left:113px;width:170px}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-row=cast] [data-ui=media-row-title][data-ui=media-row-title],
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{background:rgb(255 255 255/.92);color:#0b0b0f!important}
 :is([data-row=similar],[data-row=cast]) [data-ui=media-row-nav]{display:none!important}
 }
 
@@ -179,34 +180,35 @@ html[data-host=browser]:not([data-tv]){
 [data-ui=item-detail][data-ui=item-detail]>dd{font-size:16px!important;line-height:1.45;color:#fff!important}
 [data-ui=item-detail][data-ui=item-detail]::before{content:none!important}
 }
-/* More like this and Cast as tabs that follow focus: one shows at a time under a glass bar holding both titles. The other one collapses to a 1px
-   strip just below it, so the remote's Down moves into it and it takes over (Down flips between the two). With a mouse, pointing at a title
-   switches to it. Details stays under the tabs: it has nothing the remote can land on. */
+/* Cast and More like this as tabs that follow focus: one shows at a time under a glass bar holding both titles, Cast first. The other one
+   collapses to a 1px strip just below it, so the remote's Down moves into it and it takes over (Up goes back). With a mouse, pointing at
+   a title switches to it. Details stays under the tabs: it has nothing the remote can land on. */
 [data-ui=item-page][data-ui=item-page]{
---aio-cast-on:0;
-[data-ui=item-body]>div:has(>[data-row=similar])[class]{order:12!important}
-[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:13!important}
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))){
- [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:12!important}
- [data-ui=item-body]>div:has(>[data-row=similar])[class]{order:13!important}
+[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:12!important}
+[data-ui=item-body]>div:has(>[data-row=similar])[class]{order:13!important}
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))){
+ [data-ui=item-body]>div:has(>[data-row=similar])[class]{order:12!important}
+ [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{order:13!important}
 }
 /* the shown one: room for the bar at its top, and the bar's anchor */
 [data-ui=item-body]>div:has(>[data-row=similar])[class],[data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{position:static!important;padding-top:76px!important}
 :is([data-row=similar],[data-row=cast]),:is([data-row=similar],[data-row=cast]) .UI-Carousel__root,:is([data-row=similar],[data-row=cast]) .UI-Carousel__root>div:first-child{position:static!important}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-ui=item-body]>div:has(>[data-row=similar]){anchor-name:--aio-tabs}
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-ui=item-body]>[data-row=cast]{anchor-name:--aio-tabs}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-ui=item-body]>[data-row=cast]{anchor-name:--aio-tabs}
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-ui=item-body]>div:has(>[data-row=similar]){anchor-name:--aio-tabs}
 /* the hidden one: a 1px strip, cards invisible but still reachable */
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast],
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-ui=item-body]>div:has(>[data-row=similar])[class]{max-height:1px!important;min-height:0!important;padding-top:0!important;margin-top:0!important;overflow:hidden!important}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-row=cast] .UI-Carousel__content,
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-row=similar] .UI-Carousel__content{opacity:0!important}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-ui=item-body]>div:has(>[data-row=similar])[class],
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-ui=item-body]>[data-row=cast][data-row=cast][data-row=cast]{max-height:1px!important;min-height:0!important;padding-top:0!important;margin-top:0!important;overflow:hidden!important}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-row=similar] .UI-Carousel__content,
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-row=cast] .UI-Carousel__content{opacity:0!important}
+/* posters at full strength here: the tab already says what they are */
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item]{opacity:1!important}
 /* the bar: glass, 12px tabs inside (17px outside), the titles placed in it */
 [data-ui=item-body]::before{content:"";position:absolute;z-index:1;top:anchor(--aio-tabs top);left:0;width:288px;height:56px;border-radius:17px;background:rgb(14 14 18/.55);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 12px 32px -12px rgb(0 0 0/.7);pointer-events:none}
 :is([data-row=similar],[data-row=cast]) [data-ui=media-row-title][data-ui=media-row-title]{display:grid!important;place-items:center;position:absolute!important;z-index:2;top:calc(anchor(--aio-tabs top) + 5px);height:46px;margin:0!important;padding:0 18px!important;border-radius:12px;font-size:17px!important;font-weight:600!important;color:#b9b9c4!important;cursor:pointer;transition:background-color .15s,color .15s}
-[data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{left:5px;width:170px}
-[data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{left:179px;width:104px}
-&:not(:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover)))) [data-row=similar] [data-ui=media-row-title][data-ui=media-row-title],
-&:is(:has([data-row=cast]:hover),:has([data-row=cast]:focus-within):not(:has([data-row=similar]:hover))) [data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{background:rgb(255 255 255/.92);color:#0b0b0f!important}
+[data-row=cast] [data-ui=media-row-title][data-ui=media-row-title]{left:5px;width:104px}
+[data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{left:113px;width:170px}
+&:not(:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover)))) [data-row=cast] [data-ui=media-row-title][data-ui=media-row-title],
+&:is(:has([data-row=similar]:hover),:has([data-row=similar]:focus-within):not(:has([data-row=cast]:hover))) [data-row=similar] [data-ui=media-row-title][data-ui=media-row-title]{background:rgb(255 255 255/.92);color:#0b0b0f!important}
 :is([data-row=similar],[data-row=cast]) [data-ui=media-row-nav]{display:none!important}
 }
 
