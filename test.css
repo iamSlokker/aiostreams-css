@@ -1087,3 +1087,23 @@ html[data-tv] [data-ui=next-episode-card][data-ui=next-episode-card]{width:380px
 }
 html[data-tv] [data-ui=still-watching][data-ui=still-watching]>div:has(>[data-ui=still-watching-image])::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(14 14 18/.85)!important}
 html[data-tv] [data-ui=still-watching][data-ui=still-watching]>div>div:not(:last-child)>p:first-child{font-size:44px!important}
+
+/* Pause screen P2: the same place (middle of the left side), tidied - a bigger logo, "SEASON 4 · EPISODE 1" as a spaced label over a 30px
+   episode title, the overview in 3 lines, and PAUSED as a white 12px chip with a pause icon. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=pause-screen][data-ui=pause-screen]{
+>div:first-child{background:linear-gradient(90deg,rgb(0 0 0/.85),rgb(0 0 0/.45) 55%,rgb(0 0 0/.3))!important}
+>div:last-child{max-width:min(776px,70vw)!important;padding-left:96px!important;margin-top:-4vh}
+>div:last-child>*+*{margin-top:0!important}
+[data-ui=pause-logo]{max-height:140px!important;max-width:min(100%,520px)!important;margin-bottom:28px;filter:drop-shadow(0 4px 18px rgb(0 0 0/.5))}
+[data-ui=pause-title]{margin-bottom:24px!important;font-size:56px!important;font-weight:700!important;line-height:1.05}
+>div:last-child>div{padding-top:0!important}
+[data-ui=pause-episode]{font-size:14px!important;font-weight:700!important;letter-spacing:.16em;text-transform:uppercase;color:#d6d6dc!important}
+[data-ui=pause-episode-title]{margin-top:8px!important;font-size:30px!important;font-weight:700!important;color:#fff}
+[data-ui=pause-overview][data-ui=pause-overview]{margin-top:14px!important;font-size:18px!important;line-height:1.55!important;color:#d6d6dc!important;-webkit-line-clamp:3!important}
+>div:last-child::after{display:flex!important;align-items:center;width:max-content;height:40px;margin-top:24px!important;padding:0 16px 0 38px!important;border:0!important;border-radius:12px!important;font-size:13px!important;letter-spacing:.14em!important;color:#0b0b0f!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230b0b0f'%3E%3Crect x='6' y='4.5' width='4' height='15' rx='1'/%3E%3Crect x='14' y='4.5' width='4' height='15' rx='1'/%3E%3C/svg%3E") 16px center/14px no-repeat,#fff!important}
+}
+html[data-tv] [data-ui=pause-screen][data-ui=pause-screen]{
+[data-ui=pause-logo]{max-height:110px!important;max-width:min(100%,420px)!important}
+[data-ui=pause-episode-title]{font-size:26px!important}
+[data-ui=pause-overview][data-ui=pause-overview]{font-size:16px!important}
+}
