@@ -874,3 +874,29 @@ html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] .UI-Mod
 html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] .UI-Modal__description{left:48px;bottom:80px;font-size:18px!important}
 html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] [data-ui=versions-count][data-ui=versions-count]{left:48px;bottom:56px}
 html[data-tv] .UI-Modal__content[data-name=versions] :is([data-ui=versions-start],[data-ui=versions-action]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(14 14 18/.8)!important}
+
+/* Search results: each poster row ends on a whole poster (no part-poster peeking in at the right edge); the posters are sized to fit a
+   whole number in the row, about the same size as before. */
+:is(html[data-tv],html[data-host=desktop]){
+[data-ui=search-results]{--aio-sn:6}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / var(--aio-sn))!important;max-width:none!important}
+@media (max-width:1885px){[data-ui=search-results]{--aio-sn:5}}
+@media (max-width:1645px){[data-ui=search-results]{--aio-sn:4}}
+@media (max-width:1405px){[data-ui=search-results]{--aio-sn:3}}
+@media (min-width:2126px){[data-ui=search-results]{--aio-sn:7}}
+@media (min-width:2366px){[data-ui=search-results]{--aio-sn:8}}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+[data-ui=search-results]{--aio-sn:6}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / var(--aio-sn))!important;max-width:none!important}
+@media (max-width:1885px){[data-ui=search-results]{--aio-sn:5}}
+@media (max-width:1645px){[data-ui=search-results]{--aio-sn:4}}
+@media (max-width:1405px){[data-ui=search-results]{--aio-sn:3}}
+@media (min-width:2126px){[data-ui=search-results]{--aio-sn:7}}
+@media (min-width:2366px){[data-ui=search-results]{--aio-sn:8}}
+}
+}
+html[data-tv] [data-ui=search-results][data-ui=search-results]{--aio-sn:5}
