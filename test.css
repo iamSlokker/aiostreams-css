@@ -11,3 +11,10 @@ html[data-tv] [data-ui=home-rows]{--aio-poster-item:144px}
 html[data-host=browser]:not([data-tv]) [data-ui=home-rows]{--aio-poster-item:15rem}
 html[data-host=browser]:not([data-tv]) [data-ui=home-rows] [data-ui=media-row]:is([data-row=resume],[data-row=next-up]) [data-ui=media-row-item]{flex:0 0 calc((var(--aio-poster-item) - .5rem)*8/3 + .5rem)!important;max-width:none!important}
 }
+
+/* Back button: hidden while it is disabled (nothing to go back to), in the top bar and in the Sidebar drawn as the top bar.
+   Desktop app and web app on computers only. */
+html[data-host=desktop]:not([data-tv]) :is([data-ui=top-history],[data-ui=sidebar-history]):not(:has(button:not(:disabled))){display:none!important}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]) :is([data-ui=top-history],[data-ui=sidebar-history]):not(:has(button:not(:disabled))){display:none!important}
+}
