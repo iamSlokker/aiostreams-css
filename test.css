@@ -1239,3 +1239,9 @@ html[data-host=browser]:not([data-tv]) :is([data-ui=top-tabs],[data-ui=sidebar])
 @media (pointer: fine) and (min-width: 1024px){
 html[data-host=browser]:not([data-tv]) [data-ui=media-row][data-shape=wide] [data-focus=own][data-focus=own]:is(:focus-visible,:hover):has(>[data-focus-frame]){transform:scale(1.012)}
 }
+/* The focused card's soft white glow stopped in a hard line at the row's left edge (the sliding area clips 6px out). While a row sits at its
+   start (its Previous arrow is off) nothing lies to the left, so the area opens 30px further left and the glow fades out whole. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=media-row]:has([data-ui=media-row-nav] button:first-child:disabled) .UI-Carousel__content.UI-Carousel__content{padding-left:31px!important;margin-left:-37px!important}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]) [data-ui=media-row]:has([data-ui=media-row-nav] button:first-child:disabled) .UI-Carousel__content.UI-Carousel__content{padding-left:31px!important;margin-left:-37px!important}
+}
