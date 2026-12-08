@@ -814,3 +814,63 @@ html[data-host=browser]:not([data-tv]){
 .UI-Modal__content:has(>[data-ui=shortcuts-help])>div:has(>.UI-Button__root) .UI-Button__root:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
 }
 }
+
+/* Versions list (V9): the episode art fills the screen and fades to dark on the right; the show name is big at the bottom left with the
+   episode line, and the versions are plain rows on the dark side (no cards); the chosen one gets a light fill and a white ring. */
+:is(html[data-tv],html[data-host=desktop]){
+.UI-Modal__overlay:has(.UI-Modal__content[data-ui=dialog][data-name=versions]){background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions][data-name=versions]{width:100vw!important;height:100vh!important;height:100dvh!important;border:0!important;border-radius:0!important;background:#070709!important;box-shadow:none!important;isolation:isolate;padding:110px 64px 0 calc(100vw - 784px)!important;grid-template-columns:minmax(0,1fr) auto auto auto!important;grid-template-rows:auto auto auto minmax(0,1fr)!important;grid-template-areas:"start b1 b2 c" "hint hint hint hint" "quick quick quick quick" "list list list list"!important;column-gap:8px!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions][data-state=open]{animation:aio-pop .25s ease-out!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions]::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgb(7 7 9/.6),transparent 30%,transparent 42%,rgb(7 7 9/.88) 62%,rgb(7 7 9/.96)),linear-gradient(to top,rgb(7 7 9/.75),transparent 45%)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-banner][data-ui=versions-banner]{display:block!important;position:absolute;inset:0!important;height:auto!important;z-index:-2}
+.UI-Modal__content[data-name=versions] [data-ui=versions-banner] img{height:100%!important;opacity:1!important;-webkit-mask-image:none!important;mask-image:none!important;object-fit:cover}
+.UI-Modal__content[data-name=versions] .UI-Modal__title{position:absolute;left:64px;bottom:150px;max-width:640px;padding:0!important;font-size:64px!important;line-height:1.05!important;text-shadow:0 4px 24px rgb(0 0 0/.5)}
+.UI-Modal__content[data-name=versions] .UI-Modal__description{position:absolute;left:64px;bottom:112px;padding:0!important;font-size:22px!important;font-weight:600;color:#fff!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-count][data-ui=versions-count]{position:absolute;left:64px;bottom:84px;padding:0!important;font-size:15px!important;color:#c9c9d2!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-count]::before{content:none!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-start][data-ui=versions-start]{margin:0!important;padding:5px!important;gap:4px!important;border-radius:17px!important;background:rgb(14 14 18/.5)!important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-start]>.UI-Button__root{height:42px!important;border-radius:12px!important;font-size:15px!important;font-weight:600!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-action][data-ui=versions-action]{margin:0!important;border-radius:12px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-action]:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+.UI-Modal__content[data-name=versions]>button:last-child{position:static!important;grid-area:c;align-self:center;width:44px!important;height:44px!important;border-radius:12px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important;opacity:1!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-download-hint]{padding:12px 0 0!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-quick]{margin:12px 0 0!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-list][data-ui=versions-list]{margin-top:18px;padding:4px 4px 60px!important;-webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-list]>*+*{margin-top:6px!important}
+.UI-Modal__content[data-name=versions] [data-ui=version][data-ui=version]{border:0!important;border-radius:14px!important;background:transparent!important;box-shadow:inset 0 -1px 0 rgb(255 255 255/.08)}
+.UI-Modal__content[data-name=versions] [data-ui=version][data-ui=version]:is(:hover,:has([data-ui=version-play]:focus-visible)){background:rgb(255 255 255/.1)!important;box-shadow:0 0 0 2px #fff}
+.UI-Modal__content[data-name=versions] [data-ui=version-play-icon][data-ui=version-play-icon]{width:44px!important;height:44px!important;border-radius:12px!important}
+.UI-Modal__content[data-name=versions] [data-ui=version-action]{border-radius:10px!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+.UI-Modal__overlay:has(.UI-Modal__content[data-ui=dialog][data-name=versions]){background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions][data-name=versions]{width:100vw!important;height:100vh!important;height:100dvh!important;border:0!important;border-radius:0!important;background:#070709!important;box-shadow:none!important;isolation:isolate;padding:110px 64px 0 calc(100vw - 784px)!important;grid-template-columns:minmax(0,1fr) auto auto auto!important;grid-template-rows:auto auto auto minmax(0,1fr)!important;grid-template-areas:"start b1 b2 c" "hint hint hint hint" "quick quick quick quick" "list list list list"!important;column-gap:8px!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions][data-state=open]{animation:aio-pop .25s ease-out!important}
+.UI-Modal__content[data-ui=dialog][data-name=versions]::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgb(7 7 9/.6),transparent 30%,transparent 42%,rgb(7 7 9/.88) 62%,rgb(7 7 9/.96)),linear-gradient(to top,rgb(7 7 9/.75),transparent 45%)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-banner][data-ui=versions-banner]{display:block!important;position:absolute;inset:0!important;height:auto!important;z-index:-2}
+.UI-Modal__content[data-name=versions] [data-ui=versions-banner] img{height:100%!important;opacity:1!important;-webkit-mask-image:none!important;mask-image:none!important;object-fit:cover}
+.UI-Modal__content[data-name=versions] .UI-Modal__title{position:absolute;left:64px;bottom:150px;max-width:640px;padding:0!important;font-size:64px!important;line-height:1.05!important;text-shadow:0 4px 24px rgb(0 0 0/.5)}
+.UI-Modal__content[data-name=versions] .UI-Modal__description{position:absolute;left:64px;bottom:112px;padding:0!important;font-size:22px!important;font-weight:600;color:#fff!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-count][data-ui=versions-count]{position:absolute;left:64px;bottom:84px;padding:0!important;font-size:15px!important;color:#c9c9d2!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-count]::before{content:none!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-start][data-ui=versions-start]{margin:0!important;padding:5px!important;gap:4px!important;border-radius:17px!important;background:rgb(14 14 18/.5)!important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-start]>.UI-Button__root{height:42px!important;border-radius:12px!important;font-size:15px!important;font-weight:600!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-action][data-ui=versions-action]{margin:0!important;border-radius:12px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-action]:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+.UI-Modal__content[data-name=versions]>button:last-child{position:static!important;grid-area:c;align-self:center;width:44px!important;height:44px!important;border-radius:12px!important;background:rgb(14 14 18/.5)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important;opacity:1!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-download-hint]{padding:12px 0 0!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-quick]{margin:12px 0 0!important}
+.UI-Modal__content[data-name=versions] [data-ui=versions-list][data-ui=versions-list]{margin-top:18px;padding:4px 4px 60px!important;-webkit-mask-image:linear-gradient(#000 calc(100% - 90px),transparent);mask-image:linear-gradient(#000 calc(100% - 90px),transparent)}
+.UI-Modal__content[data-name=versions] [data-ui=versions-list]>*+*{margin-top:6px!important}
+.UI-Modal__content[data-name=versions] [data-ui=version][data-ui=version]{border:0!important;border-radius:14px!important;background:transparent!important;box-shadow:inset 0 -1px 0 rgb(255 255 255/.08)}
+.UI-Modal__content[data-name=versions] [data-ui=version][data-ui=version]:is(:hover,:has([data-ui=version-play]:focus-visible)){background:rgb(255 255 255/.1)!important;box-shadow:0 0 0 2px #fff}
+.UI-Modal__content[data-name=versions] [data-ui=version-play-icon][data-ui=version-play-icon]{width:44px!important;height:44px!important;border-radius:12px!important}
+.UI-Modal__content[data-name=versions] [data-ui=version-action]{border-radius:10px!important}
+}
+}
+html[data-tv] .UI-Modal__content[data-ui=dialog][data-name=versions][data-name=versions][data-name=versions]{padding:56px 48px 0 calc(100vw - 600px)!important}
+html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] .UI-Modal__title{left:48px;bottom:110px;font-size:46px!important}
+html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] .UI-Modal__description{left:48px;bottom:80px;font-size:18px!important}
+html[data-tv] .UI-Modal__content[data-name=versions][data-name=versions] [data-ui=versions-count][data-ui=versions-count]{left:48px;bottom:56px}
+html[data-tv] .UI-Modal__content[data-name=versions] :is([data-ui=versions-start],[data-ui=versions-action]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(14 14 18/.8)!important}
