@@ -502,3 +502,34 @@ html[data-host=browser]:not([data-tv]){
 }
 }
 html[data-tv] [data-ui=dialog][data-name=random][data-name=random][data-name=random]{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(17 17 21/.97)!important}
+
+/* Rating picker (PU1): a glass popover with white stars (half stars stay), the score under a small "Your rating" label, and a 12px Clear button. */
+:is(html[data-tv],html[data-host=desktop]){
+[data-ui=rating-picker][data-ui=rating-picker]{padding:18px 20px 20px!important;border:0!important;border-radius:19px!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=rating-picker]>div>p:first-child{font-size:12px!important;font-weight:700!important;letter-spacing:.16em;text-transform:uppercase;color:#9a9aa6!important}
+[data-ui=rating-picker]:has([role=slider]:not([aria-valuenow="0"]))>div>p:first-child{font-size:22px!important;letter-spacing:0;text-transform:none;color:#fff!important}
+[data-ui=rating-picker]:has([role=slider]:not([aria-valuenow="0"]))>div>p:first-child::before{content:"Your rating";display:block;margin-bottom:4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9a9aa6}
+[data-ui=rating-picker] [role=slider]{font-size:30px!important;gap:6px;border-radius:12px!important;outline:none!important}
+[data-ui=rating-picker] [role=slider]:focus-visible{box-shadow:0 0 0 2px rgb(14 14 18),0 0 0 4px #fff}
+[data-ui=rating-picker] [role=slider]>button{padding:0!important}
+[data-ui=rating-picker] [role=slider] .text-brand-500{color:#fff!important}
+[data-ui=rating-picker] [role=slider] svg:not(.text-brand-500){color:rgb(255 255 255/.35)!important}
+[data-ui=rating-picker]>div>button{height:40px!important;border-radius:12px!important;font-size:14px!important;font-weight:600!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important;margin-top:16px!important}
+[data-ui=rating-picker]>div>button:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+[data-ui=rating-picker][data-ui=rating-picker]{padding:18px 20px 20px!important;border:0!important;border-radius:19px!important;background:rgb(14 14 18/.8)!important;-webkit-backdrop-filter:blur(30px) saturate(1.7);backdrop-filter:blur(30px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 24px 60px -16px rgb(0 0 0/.85)!important}
+[data-ui=rating-picker]>div>p:first-child{font-size:12px!important;font-weight:700!important;letter-spacing:.16em;text-transform:uppercase;color:#9a9aa6!important}
+[data-ui=rating-picker]:has([role=slider]:not([aria-valuenow="0"]))>div>p:first-child{font-size:22px!important;letter-spacing:0;text-transform:none;color:#fff!important}
+[data-ui=rating-picker]:has([role=slider]:not([aria-valuenow="0"]))>div>p:first-child::before{content:"Your rating";display:block;margin-bottom:4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9a9aa6}
+[data-ui=rating-picker] [role=slider]{font-size:30px!important;gap:6px;border-radius:12px!important;outline:none!important}
+[data-ui=rating-picker] [role=slider]:focus-visible{box-shadow:0 0 0 2px rgb(14 14 18),0 0 0 4px #fff}
+[data-ui=rating-picker] [role=slider]>button{padding:0!important}
+[data-ui=rating-picker] [role=slider] .text-brand-500{color:#fff!important}
+[data-ui=rating-picker] [role=slider] svg:not(.text-brand-500){color:rgb(255 255 255/.35)!important}
+[data-ui=rating-picker]>div>button{height:40px!important;border-radius:12px!important;font-size:14px!important;font-weight:600!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)!important;color:#fff!important;margin-top:16px!important}
+[data-ui=rating-picker]>div>button:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+}
+}
+html[data-tv] [data-ui=rating-picker][data-ui=rating-picker][data-ui=rating-picker]{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(17 17 21/.97)!important}
