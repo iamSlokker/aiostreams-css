@@ -571,3 +571,46 @@ html[data-host=browser]:not([data-tv]){
 }
 }
 html[data-tv] :is([data-ui=item-menu][data-ui=item-menu][data-ui=item-menu],[data-sonner-toast][data-sonner-toast][data-sonner-toast]){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgb(17 17 21/.97)!important}
+
+/* Cast page (C1): the side layout kept, with the photo as a 340px square with 19px corners, a bigger name, and the All / Movies / Shows
+   filter as our glass bar with 12px buttons. */
+:is(html[data-tv],html[data-host=desktop]){
+[data-page=person] [data-ui=page-body][data-ui=page-body]{grid-template-columns:340px minmax(0,1fr)!important;column-gap:40px!important}
+[data-page=person] [data-ui=person-photo][data-ui=person-photo]{width:340px!important;height:340px!important;border-radius:19px!important;box-shadow:0 0 0 1px rgb(255 255 255/.08),0 18px 40px -10px rgb(0 0 0/.7)!important}
+[data-page=person] [data-ui=person-photo] img{object-position:center 20%}
+[data-page=person] [data-ui=person-header][data-ui=person-header]{gap:24px!important}
+[data-page=person] [data-ui=page-title][data-ui=page-title]{font-size:40px!important;letter-spacing:-.01em}
+[data-page=person] [data-ui=person-dates][data-ui=person-dates]{font-size:15px!important;font-weight:500;margin-top:10px!important}
+[data-page=person] [data-ui=person-header] [data-ui=overview][data-ui=overview]{font-size:16px!important;line-height:1.55!important}
+[data-page=person] [data-ui=overview-more]{color:#fff!important;font-weight:600!important}
+[data-page=person] [data-ui=section][data-name=filmography] [data-ui=section-title][data-ui=section-title]{font-size:24px!important}
+[data-page=person] [data-ui=section-title]>span{font-size:16px!important;font-weight:600!important;color:#9a9aa6!important}
+[data-page=person] [data-ui=pill-tabs][data-ui=pill-tabs]{padding:5px!important;gap:4px!important;border-radius:17px!important;background:rgb(14 14 18/.62)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-page=person] [data-ui=pill-tab][data-ui=pill-tab]{height:40px!important;padding:0 18px!important;border-radius:12px!important;font-size:15px!important;color:#b9b9c4!important}
+[data-page=person] [data-ui=pill-tab][data-ui=pill-tab][aria-selected=true]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-page=person] [data-ui=section][data-name=filmography] [data-ui=card-grid][data-ui=card-grid]{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))!important;gap:16px!important;margin-top:22px!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]){
+[data-page=person] [data-ui=page-body][data-ui=page-body]{grid-template-columns:340px minmax(0,1fr)!important;column-gap:40px!important}
+[data-page=person] [data-ui=person-photo][data-ui=person-photo]{width:340px!important;height:340px!important;border-radius:19px!important;box-shadow:0 0 0 1px rgb(255 255 255/.08),0 18px 40px -10px rgb(0 0 0/.7)!important}
+[data-page=person] [data-ui=person-photo] img{object-position:center 20%}
+[data-page=person] [data-ui=person-header][data-ui=person-header]{gap:24px!important}
+[data-page=person] [data-ui=page-title][data-ui=page-title]{font-size:40px!important;letter-spacing:-.01em}
+[data-page=person] [data-ui=person-dates][data-ui=person-dates]{font-size:15px!important;font-weight:500;margin-top:10px!important}
+[data-page=person] [data-ui=person-header] [data-ui=overview][data-ui=overview]{font-size:16px!important;line-height:1.55!important}
+[data-page=person] [data-ui=overview-more]{color:#fff!important;font-weight:600!important}
+[data-page=person] [data-ui=section][data-name=filmography] [data-ui=section-title][data-ui=section-title]{font-size:24px!important}
+[data-page=person] [data-ui=section-title]>span{font-size:16px!important;font-weight:600!important;color:#9a9aa6!important}
+[data-page=person] [data-ui=pill-tabs][data-ui=pill-tabs]{padding:5px!important;gap:4px!important;border-radius:17px!important;background:rgb(14 14 18/.62)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 1px 0 rgb(255 255 255/.12),inset 0 0 0 1px rgb(255 255 255/.08),0 12px 32px -12px rgb(0 0 0/.7)}
+[data-page=person] [data-ui=pill-tab][data-ui=pill-tab]{height:40px!important;padding:0 18px!important;border-radius:12px!important;font-size:15px!important;color:#b9b9c4!important}
+[data-page=person] [data-ui=pill-tab][data-ui=pill-tab][aria-selected=true]{background:rgb(255 255 255/.92)!important;color:#0b0b0f!important}
+[data-page=person] [data-ui=section][data-name=filmography] [data-ui=card-grid][data-ui=card-grid]{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))!important;gap:16px!important;margin-top:22px!important}
+}
+}
+html[data-tv] [data-page=person]{
+[data-ui=page-body][data-ui=page-body][data-ui=page-body]{grid-template-columns:240px minmax(0,1fr)!important;column-gap:32px!important}
+[data-ui=person-photo][data-ui=person-photo][data-ui=person-photo]{width:240px!important;height:240px!important}
+[data-ui=page-title][data-ui=page-title][data-ui=page-title]{font-size:30px!important}
+[data-ui=pill-tabs][data-ui=pill-tabs][data-ui=pill-tabs]{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgb(17 17 21/.9)!important}
+}
