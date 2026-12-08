@@ -49,12 +49,12 @@
 [data-ui=season-poster][data-ui=season-poster]:focus-visible{box-shadow:0 0 0 2px #fff!important}
 [data-ui=season-summary]{margin-top:22px!important;font-size:15px!important}
 /* Episodes: four stills across the row, the number and title, date and runtime, then the first two lines of the synopsis. */
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 4)!important;max-width:none!important}
 /* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
 [data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
 /* More like this: ten posters fill the row exactly (seven on TV) and the row clips the same way, so no part-poster peeks in at the end */
 [data-row=similar] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 10)!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 10)!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -163,12 +163,12 @@ html[data-host=browser]:not([data-tv]){
 [data-ui=season-poster][data-ui=season-poster]:focus-visible{box-shadow:0 0 0 2px #fff!important}
 [data-ui=season-summary]{margin-top:22px!important;font-size:15px!important}
 /* Episodes: four stills across the row, the number and title, date and runtime, then the first two lines of the synopsis. */
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important;max-width:none!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 4)!important;max-width:none!important}
 /* the row clips 8px past the fourth card (room for its ring), so none of the fifth shows; the carousel measures this edge, so the last page still lines up */
 [data-ui=media-row]:has([data-ui=episode-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
 /* More like this: ten posters fill the row exactly (seven on TV) and the row clips the same way, so no part-poster peeks in at the end */
 [data-row=similar] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 10)!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 10)!important}
 [data-ui=episode-title][data-ui=episode-title]{font-size:17px!important}
 [data-ui=episode-meta][data-ui=episode-meta]{font-size:15px!important;font-weight:500}
 [data-ui=episode-synopsis][data-ui=episode-synopsis]{font-size:15px!important;color:#c9c9d2!important;margin-top:8px!important}
@@ -249,8 +249,8 @@ html[data-tv] [data-ui=item-page][data-ui=item-page]{
 :is([data-ui=item-action]:not([data-name=play]),[data-ui=download-button])[data-ui][data-ui]{width:48px!important;height:48px!important}
 [data-ui=item-body]>[data-ui=section][data-name=episodes][data-name=episodes]{margin-top:70px!important}
 [data-ui=season-poster][data-ui=season-poster][data-ui=season-poster][data-ui=season-poster]{height:40px!important;padding:0 16px!important}
-[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 4)!important}
-[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / 7)!important}
+[data-ui=media-row]:has([data-ui=episode-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 4)!important}
+[data-row=similar] [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / 7)!important}
 [data-row=cast][data-row=cast] [data-ui=person-card][data-ui=person-card]{width:110px}
 [data-row=cast][data-row=cast] [data-ui=person-card-image][data-ui=person-card-image]{width:110px!important;height:110px!important}
 }
@@ -880,7 +880,7 @@ html[data-tv] .UI-Modal__content[data-name=versions] :is([data-ui=versions-start
 :is(html[data-tv],html[data-host=desktop]){
 [data-ui=search-results]{--aio-sn:6}
 [data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / var(--aio-sn))!important;max-width:none!important}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / var(--aio-sn))!important;max-width:none!important}
 @media (max-width:1885px){[data-ui=search-results]{--aio-sn:5}}
 @media (max-width:1645px){[data-ui=search-results]{--aio-sn:4}}
 @media (max-width:1405px){[data-ui=search-results]{--aio-sn:3}}
@@ -891,7 +891,7 @@ html[data-tv] .UI-Modal__content[data-name=versions] :is([data-ui=versions-start
 html[data-host=browser]:not([data-tv]){
 [data-ui=search-results]{--aio-sn:6}
 [data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 8px) / var(--aio-sn))!important;max-width:none!important}
+[data-ui=search-results] [data-ui=media-row]:has([data-ui=poster-card]) [data-ui=media-row-item][data-ui=media-row-item][data-ui=media-row-item]{flex-basis:calc((100% - 6px) / var(--aio-sn))!important;max-width:none!important}
 @media (max-width:1885px){[data-ui=search-results]{--aio-sn:5}}
 @media (max-width:1645px){[data-ui=search-results]{--aio-sn:4}}
 @media (max-width:1405px){[data-ui=search-results]{--aio-sn:3}}
@@ -937,8 +937,8 @@ html[data-host=browser]:not([data-tv]){
 :is(html[data-tv],html[data-host=desktop]){
 [data-ui=home-rows][data-ui=home-rows]{--aio-hp:8;--aio-hw:3}
 [data-ui=home-rows][data-ui=home-rows] [data-ui=media-row] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 8px) / var(--aio-hp))!important;max-width:none!important}
-[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=wide] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 8px) / var(--aio-hw))!important;max-width:none!important}
+[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 6px) / var(--aio-hp))!important;max-width:none!important}
+[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=wide] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 6px) / var(--aio-hw))!important;max-width:none!important}
 @media (max-width:1879px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:7}}
 @media (max-width:1639px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:6;--aio-hw:2}}
 @media (max-width:1399px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:5}}
@@ -950,8 +950,8 @@ html[data-host=browser]:not([data-tv]){
 html[data-host=browser]:not([data-tv]){
 [data-ui=home-rows][data-ui=home-rows]{--aio-hp:8;--aio-hw:3}
 [data-ui=home-rows][data-ui=home-rows] [data-ui=media-row] .UI-Carousel__content.UI-Carousel__content{margin-right:-8px!important}
-[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 8px) / var(--aio-hp))!important;max-width:none!important}
-[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=wide] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 8px) / var(--aio-hw))!important;max-width:none!important}
+[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=poster] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 6px) / var(--aio-hp))!important;max-width:none!important}
+[data-ui=home-rows][data-ui=home-rows] [data-ui=media-row][data-shape=wide] [data-ui=media-row-item][data-ui=media-row-item]{flex:0 0 calc((100% - 6px) / var(--aio-hw))!important;max-width:none!important}
 @media (max-width:1879px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:7}}
 @media (max-width:1639px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:6;--aio-hw:2}}
 @media (max-width:1399px){[data-ui=home-rows][data-ui=home-rows]{--aio-hp:5}}
