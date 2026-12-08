@@ -297,3 +297,28 @@ div:has(>[data-ui=player-cover-bar]){height:44px;margin-top:16px!important;paddi
 [data-ui=player-cover-bar]{width:16px!important;height:16px!important;border-width:2px}
 [data-ui=player-cover-status]{font-size:14px!important}
 }
+
+/* Mini player: our glass card. The show in white and the episode in grey (M2 text), Pause and Close as small round glass buttons
+   (M3 controls), and a white progress line. They stay in the row under the picture: the PC app draws the video above the page. */
+:is(html[data-tv],html[data-host=desktop]) [data-ui=mini-player][data-mode=card]{
+&{background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1),0 18px 44px -12px rgb(0 0 0/.85)!important}
+[data-ui=mini-player-strip]{gap:6px!important;padding:0 10px 0 14px!important}
+[data-ui=mini-player-title]>[data-name=name]{font-size:15px!important;font-weight:600!important;color:#fff}
+[data-ui=mini-player-title]>[data-name=detail]:not(.text-red-300){font-size:13px!important;color:#c9c9d2!important;margin-top:1px}
+[data-ui=mini-player-button]{width:34px!important;height:34px!important;font-size:17px!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+[data-ui=mini-player-button]:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f}
+[data-ui=mini-player-progress]{height:3px!important}
+[data-ui=mini-player-progress-fill]{background:#fff!important}
+}
+@media (pointer: fine) and (min-width: 1024px){
+html[data-host=browser]:not([data-tv]) [data-ui=mini-player][data-mode=card]{
+&{background:rgb(14 14 18/.72)!important;-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1),0 18px 44px -12px rgb(0 0 0/.85)!important}
+[data-ui=mini-player-strip]{gap:6px!important;padding:0 10px 0 14px!important}
+[data-ui=mini-player-title]>[data-name=name]{font-size:15px!important;font-weight:600!important;color:#fff}
+[data-ui=mini-player-title]>[data-name=detail]:not(.text-red-300){font-size:13px!important;color:#c9c9d2!important;margin-top:1px}
+[data-ui=mini-player-button]{width:34px!important;height:34px!important;font-size:17px!important;background:rgb(255 255 255/.06)!important;box-shadow:inset 0 0 0 1px rgb(255 255 255/.18)}
+[data-ui=mini-player-button]:is(:hover,:focus-visible){background:rgb(255 255 255/.92)!important;color:#0b0b0f}
+[data-ui=mini-player-progress]{height:3px!important}
+[data-ui=mini-player-progress-fill]{background:#fff!important}
+}
+}
