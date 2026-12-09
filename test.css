@@ -1,6 +1,7 @@
 /* Test bed for work in progress (TV Rail navigation, TV Hero modes). Loaded after aiostreams.css by a second @import in the
    account Custom CSS while testing; finished rules move into aiostreams.css and this file goes back to empty. */
-
-/* TV home: the app scrolls the rows area so the focused card sits 24px below its top, which no longer matches the row slot (part of the
-   row above showed and the card went under the screen). Snapping makes each row land at the top of its slot, as on the PC. */
-html[data-tv] [data-ui=hero-rows]{scroll-snap-type:y mandatory}
+/* TV home: the app scrolls each row so its top sits 24px below the top of the rows area, so the last 24px of the row above showed there
+   (its progress bars) and the row's bottom went under the screen. Rows now start 24px down and are 24px apart, each 24px shorter, so that
+   strip is always empty and every row, the first included, sits in the same place. */
+html[data-tv] [data-ui=hero-rows][data-ui=hero-rows] [data-ui=home-rows][data-ui=home-rows][data-ui=home-rows]{gap:24px!important;padding-top:24px!important}
+html[data-tv] [data-ui=hero-rows][data-ui=hero-rows][data-ui=hero-rows] [data-ui=media-row][data-ui=media-row]{min-height:calc(100cqh - 24px)!important}
