@@ -1,7 +1,2 @@
 /* Test bed for work in progress (TV Rail navigation, TV Hero modes). Loaded after aiostreams.css by a second @import in the
    account Custom CSS while testing; finished rules move into aiostreams.css and this file goes back to empty. */
-/* TV home: the app scrolls each row so its top sits 24px below the top of the rows area, so the last 24px of the row above showed there
-   (its progress bars) and the row's bottom went under the screen. Each row now has 24px of space above it, each 24px shorter, so that
-   strip is always empty and every row, the first included, sits in the same place. */
-html[data-tv] [data-ui=hero-rows][data-ui=hero-rows] [data-ui=home-rows][data-ui=home-rows][data-ui=home-rows]{padding-top:0!important}
-html[data-tv] [data-ui=hero-rows][data-ui=hero-rows][data-ui=hero-rows] [data-ui=media-row][data-ui=media-row]{min-height:calc(100cqh - 24px)!important;margin-top:24px!important}

@@ -1780,7 +1780,9 @@ html[data-tv] [data-ui=dialog][data-name=party][data-name=party][data-name=party
 /* Player Episodes / Chapters strips: the strip is cut 6px outside its whole cards (so no next card peeks in), which also cut the focused still's
    outer glow; the focus ring is drawn inside the still instead. */
 :is(html[data-tv],html[data-host=desktop]) [data-ui=dialog]:is([data-name=episodes],[data-name=chapters]) :is([data-ui=player-episode]:focus-visible [data-ui=episode-image],[data-ui=player-chapter]:focus-visible [data-ui=player-chapter-image])[data-ui]{box-shadow:none!important;outline:2px solid #fff!important;outline-offset:-2px!important}
-/* TV home: with 3 whole wide cards a row (227px tall at 1280x720) the row no longer fit its 296px slot and the cards' bottom edge went 2px
-   under the screen; less padding below the row gives it room again. */
+/* TV home: the app scrolls each row so its top sits 24px below the top of the rows area, so each row gets 24px of empty space above it
+   (and is 24px shorter); otherwise the bottom of the row above shows in that strip. With 3 whole wide cards (227px tall at 1280x720) the
+   row only just fits its slot, so it keeps 12px of padding below. */
 html[data-tv] [data-ui=hero-rows][data-ui=hero-rows] [data-ui=media-row][data-ui=media-row]{padding-bottom:12px!important}
 html[data-tv] [data-ui=hero-rows] [data-ui=home-rows][data-ui=home-rows]{padding-top:0!important}
+html[data-tv] [data-ui=hero-rows][data-ui=hero-rows][data-ui=hero-rows] [data-ui=media-row][data-ui=media-row]{min-height:calc(100cqh - 24px)!important;margin-top:24px!important}
